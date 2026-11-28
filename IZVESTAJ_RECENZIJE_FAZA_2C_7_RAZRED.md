@@ -97,3 +97,11 @@ Nezavisno su proverena 23 zadatka i četiri primera. Postupci za 7-3b i 7-3e pri
 Na desktopu i emuliranom dodiru provereno je po 10 radnih zadataka, horizontalna crta, ćirilica i napredak posle osvežavanja. Preostalih 13 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
 
 Ukupno 322/995 zadataka i 14/49 lekcija. Sledeća je kvadrati-brojeva, prvi zadatak 7-4a.
+
+## Kvadrati prirodnih i racionalnih brojeva
+
+Proverena su 22 zadatka i pet primera. Među ponuđenim pozitivnim brojevima samo 14 ima kvadrat 196. Kod zadataka koji traže sva rešenja jednačine sa pozitivnim kvadratom ključ sadrži oba predznaka. Provereni su i jedinstveno rešenje za nulu, nepostojanje realnog rešenja za negativan kvadrat i svih šest parova rešenja razlomačkih jednačina.
+
+Svih 10 redovnih zadataka rešeno je na desktopu i emuliranom dodirnom ekranu. Provereni su razlomci, ćirilica i napredak posle osvežavanja. Ostalih 12 zadataka provereno je u banci. Za ovu proveru ponovo je korišćen isti Pages build; kod aplikacije identičan je prethodnom commitu za koji je prošlo 127 testova, TypeScript, lint i regresija skladišta.
+
+Ukupno 344/995 zadataka i 15/49 lekcija. Sledeća je realni-brojevi, prvi zadatak 7-5a.
