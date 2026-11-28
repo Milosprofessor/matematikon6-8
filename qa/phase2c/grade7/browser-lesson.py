@@ -50,6 +50,16 @@ with sync_playwright() as pw:
    assert {'A','B','C','3','c'}<=set(svg.locator('text').all_text_contents())
   for id in lesson['work']:
    card=page.locator('.task-card');assert card.get_attribute('data-task-id')==id;t=bank[id]
+   if id=="ow-quad-area-0":
+    svg=card.locator(".precise-diagram svg")
+    assert {"A","B","C","D","3","4","12","?"}<=set(svg.locator("text").all_text_contents())
+    assert svg.locator("path.accent").count()==1 and svg.locator("path:not([class])").count()==2
+    pts=svg.locator("[data-vertex]").evaluate_all("els=>Object.fromEntries(els.map(e=>[e.dataset.vertex,[+e.getAttribute('cx'),+e.getAttribute('cy')]]))")
+    a,b,c,d=(complex(*pts[k]) for k in "ABCD")
+    assert abs(((a-b)/(c-b)).real)<1e-8 and abs(((a-c)/(d-c)).real)<1e-8
+    assert ((b-a)/(c-a)).imag*((d-a)/(c-a)).imag<0
+    assert abs(abs((b-a)/(c-a))-3/5)<1e-8 and abs(abs((d-c)/(c-a))-12/5)<1e-8
+    assert "suprotnih strana prave AC" in card.inner_text()
    check_fraction(card)
    if id==lesson['work'][0] or '[[frac:' in t['solution']:
     if t['kind']=='choice':click(card.locator('.choices button').nth(next(i for i,c in enumerate(t['choices']) if c!=t['answer'])))

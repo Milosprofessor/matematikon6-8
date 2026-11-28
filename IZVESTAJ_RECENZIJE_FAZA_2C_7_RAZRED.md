@@ -46,4 +46,10 @@ Provereno je svih 26 zadataka i četiri primera. Kod o7-st-1 jednake katete od 6
 
 Po 10 redovnih zadataka rešeno je kroz učenički ekran na desktopu i u emulaciji dodira. Provereni su prikaz korena, horizontalni razlomak, ćirilica i napredak posle osvežavanja. Ostalih 16 zadataka provereno je iz banke. Prošlo je 127 testova, Pages build, TypeScript i zasebna regresija skladišta sa sintetičkim podacima šestog razreda. Lint je prijavio šest upozorenja i nula grešaka.
 
-Ukupno 153/995 zadataka i 7/49 lekcija. Sledeća lekcija je pitagora-cetvorougao, prvi zadatak o7-cv-1.
+## Četvorougao
+
+Provereno je svih 20 zadataka i četiri primera. U šest zadataka o površini izričito je naveden položaj B i D sa suprotnih strana prave AC. Izvodi se dužina dijagonale, pa se sabiraju površine. Za prvu varijantu AC=5, a ukupna površina je 6+30=36 kvadratnih jedinica. Raniji prikaz kartice crtao je samo trougao. Sada sadrži četvorougao ABCD, dijagonalu AC, odgovarajuće oznake i markere pravih uglova.
+
+U samoj kartici ow-quad-area-0, na desktopu i u Chromium emulaciji dodira, provereni su oznaka nepoznate AC, oznake 3, 4 i 12, položaj B i D, obe normalnosti i proporcije iz koordinata nacrtanih temena. Za ostalih pet skaliranih varijanti provereni su ulazi istog crteža i egzaktne površine. Na oba prikaza rešeno je po 10 redovnih zadataka uz proveru horizontalnog razlomka, ćirilice i napretka posle osvežavanja. Identifikatori, redosled, opcije i ključevi su očuvani. Prošlo je 127 testova, Pages build, TypeScript i zasebna regresija skladišta. Lint je završio bez grešaka.
+
+Ukupno 173/995 zadataka i 8/49 lekcija. Sledeća lekcija je konstrukcija-iracionalnih-brojeva, prvi zadatak o7-ki-1.

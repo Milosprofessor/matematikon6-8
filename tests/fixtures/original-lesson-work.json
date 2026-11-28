@@ -4446,7 +4446,7 @@
         "math": "∠ABC=90°, AB=8 cm, BC=15 cm",
         "answer": "17",
         "hint": "Posmatraj △ABC.",
-        "solution": "AC²=8²+15²=289, pa je AC=17 cm.",
+        "solution": "a²+b²=c². U trouglu ABC hipotenuza je AC. Zato 8²+15²=AC², pa 64+225=AC² i AC²=289. Pozitivna dužina je AC=[[sqrt:289]]=17 cm.",
         "level": "basic",
         "skill": "Pitagora u četvorouglu"
       },
@@ -4461,7 +4461,7 @@
         ],
         "answer": "AC²=AB²+BC²",
         "hint": "AC je hipotenuza trougla ABC.",
-        "solution": "Tačan je prvi zapis.",
+        "solution": "a²+b²=c². Naspram pravog ugla B je AC, pa je AC²=AB²+BC².",
         "level": "basic",
         "skill": "Pitagora u četvorouglu"
       },
@@ -4515,7 +4515,7 @@
         ],
         "answer": "Treba AC=10.",
         "hint": "Sabiraju se kvadrati, ne dužine.",
-        "solution": "AC=√(6²+8²)=10.",
+        "solution": "a²+b²=c². U trouglu ABC hipotenuza je AC. Zato 6²+8²=AC², pa 36+64=AC² i AC²=100. Pozitivna dužina je AC=[[sqrt:100]]=10 jedinica dužine.",
         "level": "medium",
         "skill": "Pitagora u četvorouglu"
       },
@@ -4525,7 +4525,7 @@
         "math": "∠ACD=90°, AD=5 cm, AC=3 cm",
         "answer": "4",
         "hint": "AD je hipotenuza.",
-        "solution": "AC²+CD²=AD². 3²+CD²=5²; 9+CD²=25; CD²=16. Pozitivna dužina CD=4 cm.",
+        "solution": "a²+b²=c². AC²+CD²=AD². 3²+CD²=5²; 9+CD²=25; CD²=16. Pozitivna dužina CD=4 cm.",
         "level": "medium",
         "skill": "Pitagora u četvorouglu"
       },
@@ -4535,7 +4535,7 @@
         "math": "∠ABC=∠ACD=90°, AB=9 cm, BC=12 cm, CD=8 cm",
         "answer": "17",
         "hint": "Najpre odredi AC.",
-        "solution": "AC=15 cm, zatim AD²=15²+8²=289, pa je AD=17 cm.",
+        "solution": "a²+b²=c². U trouglu ABC hipotenuza je AC. Zato 9²+12²=AC², pa 81+144=AC² i AC²=225. Pozitivna dužina je AC=[[sqrt:225]]=15 cm. a²+b²=c². U trouglu ACD hipotenuza je AD. Zato 15²+8²=AD², pa 225+64=AD² i AD²=289. Pozitivna dužina je AD=[[sqrt:289]]=17 cm.",
         "level": "advanced",
         "skill": "Pitagora u četvorouglu"
       },
@@ -4557,10 +4557,10 @@
       {
         "id": "ow-quad-area-0",
         "prompt": "Odredi površinu četvorougla ABCD.",
-        "math": "∠ABC=∠ACD=90°; AB=3, BC=4, CD=12",
+        "math": "Tačke B i D nalaze se sa suprotnih strana prave AC. ∠ABC=∠ACD=90°; AB=3, BC=4, CD=12",
         "answer": "36",
         "hint": "Odredi AC, pa saberi površine dva pravougla trougla.",
-        "solution": "AC=5. P₁=6, P₂=30, ukupno P=36.",
+        "solution": "a²+b²=c². U pravouglom trouglu ABC hipotenuza je AC. Zato 3²+4²=AC², pa 9+16=AC² i AC²=25. Pozitivna dužina je AC=5 jedinica dužine. B i D leže sa suprotnih strana prave AC, pa sabiramo površine: P₁=[[frac:3·4|2]]=6, P₂=[[frac:5·12|2]]=30. Ukupna površina je 36 kvadratnih jedinica.",
         "level": "advanced",
         "skill": "Pitagora u četvorouglu"
       }

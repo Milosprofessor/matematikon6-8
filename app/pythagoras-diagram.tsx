@@ -17,6 +17,14 @@ export function PythagorasDiagram({diagram,label,caption}:{diagram:Diagram;label
   p=p??(q?1.5*q:9);q=q??(p/1.5);const [A,B,C,D]=fit([[0,0],[p+q,0],[q,-Math.sqrt(p*q)],[q,0]]);
   shape=<><path className="shape" d={polygon([A,C,B])}/><path className="accent" d={line(C,D)}/><Right p={D} a={C} b={B}/><Right p={C} a={A} b={B}/></>;
   labels=<><Vertex p={A} name="A" dx={-18} dy={19}/><Vertex p={B} name="B" dx={18} dy={19}/><Vertex p={C} name="C" dy={-17}/><Vertex p={D} name="D" dy={22}/><Label a={A} b={D} offset={-28}>{l.q??'q'}</Label><Label a={D} b={B} offset={-28}>{l.p??'p'}</Label><Label a={C} b={D} offset={-25}>{l.h??'h'}</Label><Label a={A} b={C}>{l.b??'b'}</Label><Label a={C} b={B}>{l.a??'a'}</Label>{l.c&&<text x="295" y="314">c={l.c}</text>}</>;
+ }else if(v==='quadrilateral'){
+  const ab=numeric(l.AB)??3, bc=numeric(l.BC)??4, ac=Math.hypot(ab,bc), cd=numeric(l.CD)??ac;
+  // Rotate AC through a right angle so that D lies across AC from B.
+  const [A,B,C,D]=fit([[0,0],[0,-ab],[bc,-ab],[bc+ab*cd/ac,-ab+bc*cd/ac]]);
+  shape=<><path className="shape" d={polygon([A,B,C,D])}/><path className="accent" d={line(A,C)}/><Right p={B} a={A} b={C}/>{l.CD&&<Right p={C} a={A} b={D}/>}</>;
+  labels=<><Vertex p={A} name="A" dx={-16} dy={16}/><Vertex p={B} name="B" dx={-16} dy={-8}/><Vertex p={C} name="C" dy={-13}/><Vertex p={D} name="D" dx={16} dy={12}/>
+    <Label a={A} b={B}>{l.AB??'AB'}</Label><Label a={B} b={C}>{l.BC??'BC'}</Label>
+    <Label a={A} b={C} offset={-18}>{l.AC??'AC'}</Label><Label a={C} b={D}>{l.CD??'CD'}</Label><Label a={D} b={A}>{l.AD??'AD'}</Label></>;
  }else if(v==='rectangle'||v==='square'){
   const width=a??(b&&d&&d>b?Math.sqrt(d*d-b*b):v==='square'?1:8),height=v==='square'?width:b??(d&&d>width?Math.sqrt(d*d-width*width):width*.65),[A,B,C,D]=fit([[0,0],[width,0],[width,-height],[0,-height]]);
   shape=<><path className="shape" d={polygon([A,B,C,D])}/><path className="accent" d={line(A,C)}/><Right p={B} a={A} b={C}/></>;
