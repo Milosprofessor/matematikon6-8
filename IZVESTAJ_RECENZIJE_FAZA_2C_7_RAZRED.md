@@ -81,3 +81,11 @@ Proverena su 24 zadatka i četiri primera. U četiri postupka razlomci se sada p
 Na desktopu i emuliranom dodiru provereno je po 10 radnih zadataka, horizontalna crta, decimalni zarez, ćirilica i napredak posle osvežavanja. Preostalih 14 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
 
 Ukupno 276/995 zadataka i 12/49 lekcija. Sledeća je decimalni-zapis, prvi zadatak 7-1a.
+
+## Decimalni zapis racionalnih brojeva
+
+Proverena su 23 zadatka i četiri primera. Nezavisna provera razlikuje konačne zapise, čisto periodične i mešovito periodične zapise i računa indeks cifre u periodu. Svih šest generatorisanih pitanja o cifri koristi mesto sa ostatkom 1 pri deljenju sa 3, pa se svaki put bira prva cifra perioda. U dva postupka razlomci sada imaju horizontalnu crtu. Zadržani su ID-jevi, ključevi i redosled.
+
+Po 10 zadataka rešeno je kroz učenički ekran na desktopu i u emulaciji dodira. Provereni su decimalni zarez, prikaz razlomaka, ćirilica i napredak posle osvežavanja. Preostalih 13 zadataka provereno je iz banke. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
+
+Ukupno 299/995 zadataka i 13/49 lekcija. Sledeća je kvadrat-racionalnog, prvi zadatak 7-3a.

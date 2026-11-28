@@ -25,7 +25,7 @@ export const areaTests: Record<GradeId,Record<string,AreaTestTask[]>> = {
     L(I("t6-10","Izračunaj.","18:(−3)−2·(−5)","4","Deljenje i množenje imaju prednost.","18:(−3)=−6 i 2·(−5)=−10, pa −6−(−10)=−6+10=4.","medium","Brojevni izrazi"),"brojevni-izrazi")
   ],...octoberAreaTests[6]},
   7:{"realni-brojevi":[
-    L(C("t7-1","Izaberi tačan zapis.","[[frac:9|20]]",["0,45","0,9","0,18"],"0,45","Proširi do imenioca 100.","9/20=45/100=0,45.","basic","Decimalni zapis"),"decimalni-zapis"),
+    L(C("t7-1","Izaberi tačan zapis.","[[frac:9|20]]",["0,45","0,9","0,18"],"0,45","Proširi do imenioca 100.","[[frac:9|20]]=[[frac:45|100]]=0,45.","basic","Decimalni zapis"),"decimalni-zapis"),
     L(C("t7-2","Izaberi tačan razlomak.","0,32",["[[frac:8|25]]","[[frac:3|20]]","[[frac:16|25]]"],"[[frac:8|25]]","Zapiši broj u stotim delovima, pa skrati razlomak.","[[frac:32|100]]=[[frac:8|25]].","medium","Decimalni u razlomak"),"decimalni-u-razlomak"),
     L(I("t7-3","Izračunaj.","(−1,6)^2","2,56","Kvadrat je pozitivan.","1,6·1,6=2,56.","medium","Kvadrat racionalnog broja"),"kvadrat-racionalnog"),
     L(C("t7-4","Izaberi iracionalan broj.","",["−2,5","π","[[frac:11|3]]"],"π","Konačan decimalni zapis i razlomak su racionalni.","Broj π pripada iracionalnim brojevima.","basic","Realni brojevi"),"realni-brojevi"),
