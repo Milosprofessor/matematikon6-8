@@ -65,3 +65,11 @@ Provereno je svih 14 zadataka i dva primera. U postupcima se bira najduža stran
 Po 10 redovnih zadataka rešeno je na desktopu i u emulaciji dodira, uz proveru ćirilice i učeničkog napretka posle osvežavanja. Četiri dodatna zadatka proverena su iz banke. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta sa sintetičkim podacima.
 
 Oblast Pitagorina teorema je završena: 207/207 zadataka i 10/10 lekcija. Ukupno 207/995 zadataka i 10/49 lekcija sedmog razreda. Prva preostala lekcija u redosledu banke je kratko-obnavljanje-6, prvi zadatak 7r-1.
+
+## Kratko obnavljanje
+
+Provereno je 45 zadataka i četiri primera. Radni niz obnavlja pravila za znak, imenioce i zagrade pre jednačine i složenijeg izraza. Svih šest poređenja ima odgovor <, a svih šest razlika apsolutnih vrednosti rezultat 5. To su predvidljivi obrasci za vežbanje. Ključevi su računski tačni. U urađenom primeru 3/4 − 1/6 zajednički imenilac je 12, a rezultat 7/12.
+
+Kroz učenički ekran provereno je 10 zadataka na svakom od dva prikaza, uključujući horizontalne razlomke, ćirilicu i napredak posle osvežavanja. Ostalih 35 zadataka provereno je iz banke. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
+
+Ukupno 252/995 zadataka i 11/49 lekcija. Sledeća je decimalni-u-razlomak, prvi zadatak 7-2a.
