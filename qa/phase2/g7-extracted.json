@@ -3175,12 +3175,12 @@
     "a²+b²=c² ⇒ γ=90°"
    ],
    "examples": [
-    "Trougao sa stranicama 5, 6 i 8 postoji, ali 25+36≠64, pa nijedan ugao nije prav."
+    "Proveravamo a²+b²=c² za najdužu stranicu c=8. Trougao postoji jer 5+6>8. Levo je 5²+6²=25+36=61, desno 8²=64. Pošto je 61≠64, trougao nije pravougli."
    ],
    "solved": {
     "question": "Da li su dužine 7, 24 i 25 cm stranice pravouglog trougla?",
     "steps": [
-     "7+24>25.",
+     "Proveravamo a²+b²=c². Najduža stranica je 25 cm, a trougao postoji jer 7+24>25.",
      "7²+24²=49+576=625=25².",
      "Ugao naspram stranice od 25 cm je prav."
     ]
@@ -20478,7 +20478,7 @@
    "prompt": "Da li je trougao pravougli?",
    "math": "3, 4, 5",
    "hint": "Uporedi 9+16 sa 25.",
-   "solution": "Jednakost važi, zato je ugao naspram 5 prav.",
+   "solution": "Proveravamo a²+b²=c². Važi 3+4>5 i 3²+4²=9+16=25=5². Po obratu teoreme ugao naspram 5 je prav.",
    "taskType": "provera",
    "answer": "Da",
    "kind": "choice",
@@ -20525,7 +20525,7 @@
    "prompt": "Koliko iznosi odstupanje?",
    "math": "6²+8²−11²",
    "hint": "Izračunaj svaki kvadrat.",
-   "solution": "36+64−121=−21, pa trougao nije pravougli.",
+   "solution": "Proveravamo a²+b²=c². Za 6, 8 i 11 važi 6+8>11. Razlika je 6²+8²−11²=36+64−121=−21. Nije nula, pa trougao nije pravougli.",
    "taskType": "odstupanje",
    "answer": "-21",
    "kind": "input",
@@ -20567,7 +20567,7 @@
    "prompt": "Koji je ugao prav?",
    "math": "AB=10, AC=8, BC=6",
    "hint": "Upari ugao sa naspramnom stranicom.",
-   "solution": "6²+8²=10² i AB je naspram temena C.",
+   "solution": "Proveravamo a²+b²=c² za najdužu stranicu AB. Važi 6+8>10 i 6²+8²=36+64=100=10². Po obratu teoreme ugao naspram AB, kod C, jeste prav.",
    "taskType": "naspramni-ugao",
    "answer": "Ugao C",
    "kind": "choice",
@@ -20591,7 +20591,7 @@
    "prompt": "Majstor meri stranice rama 30 i 40 cm. Kolika dijagonala u cm potvrđuje prav ugao između njih?",
    "math": "",
    "hint": "Izračunaj koren zbira kvadrata.",
-   "solution": "900+1600=2500=50².",
+   "solution": "a²+b²=c². Za pravi ugao mora važiti 30²+40²=c². Zato 900+1600=c² i c²=2500. Pozitivna dijagonala je c=[[sqrt:2500]]=50 cm. Ta jednakost po obratu potvrđuje pravi ugao.",
    "taskType": "okvir",
    "answer": "50",
    "kind": "input",
@@ -20610,7 +20610,7 @@
    "prompt": "Da li trougao sa stranicama 1,5 cm, 20 mm i 2,5 cm ima prav ugao?",
    "math": "",
    "hint": "Izjednači jedinice.",
-   "solution": "20 mm=2 cm, a 2,25+4=6,25=2,5².",
+   "solution": "Proveravamo a²+b²=c². Najpre 20 mm=2 cm, a 1,5+2>2,5. Zatim 1,5²+2²=2,25+4=6,25=2,5². Ugao naspram stranice 2,5 cm je prav.",
    "taskType": "jedinice",
    "answer": "Da",
    "kind": "choice",
@@ -20681,7 +20681,7 @@
    "prompt": "Koja trojka je pravougla?",
    "math": "",
    "hint": "Uporedi kvadrate.",
-   "solution": "81+1600=1681=41².",
+   "solution": "Proveravamo a²+b²=c². Za 9, 40 i 41 važi 9+40>41 i 9²+40²=81+1600=1681=41². Za druge dve trojke 25+25≠64 i 9+16≠36.",
    "taskType": "provera",
    "answer": "9, 40, 41",
    "kind": "choice",
@@ -20704,7 +20704,7 @@
    "prompt": "Čemu je jednak kvadrat najduže strane trougla sa katetama 7 i 24?",
    "math": "",
    "hint": "Saberi kvadrate kateta.",
-   "solution": "49+576=625.",
+   "solution": "a²+b²=c². Zato 7²+24²=c² i 49+576=c². Traženi kvadrat je c²=625.",
    "taskType": "kvadrat-hipotenuze",
    "answer": "625",
    "kind": "input",
@@ -20744,7 +20744,7 @@
    "prompt": "Kolika je kateta ako je druga 20, a hipotenuza 29?",
    "math": "",
    "hint": "Oduzmi kvadrate poznatih stranica.",
-   "solution": "a²+b²=c². 20²+b²=29²; 400+b²=841; b²=441; pozitivna kateta b=21.",
+   "solution": "a²+b²=c². 20²+b²=29²; 400+b²=841; b²=441; pozitivna kateta b=[[sqrt:441]]=21 jedinica dužine.",
    "taskType": "nepoznata-kateta",
    "answer": "21",
    "kind": "input",

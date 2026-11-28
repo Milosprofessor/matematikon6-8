@@ -58,4 +58,10 @@ Provereno je svih 20 zadataka i četiri primera. Postupak za √5 opisuje konstr
 
 Na desktopu i emuliranom dodirnom ekranu rešeno je po 10 radnih zadataka. Potvrđeni su ćirilica i napredak posle osvežavanja. Preostalih 10 zadataka provereno je iz banke. ID-jevi, redosled i ključevi su očuvani. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta sa sintetičkim podacima.
 
-Ukupno 193/995 zadataka i 9/49 lekcija. Sledeća lekcija je pitagora-obrat, prvi zadatak pitagora-obrat-1.
+## Obrat Pitagorine teoreme
+
+Provereno je svih 14 zadataka i dva primera. U postupcima se bira najduža stranica i proverava postojanje trougla pre zaključivanja iz tačne jednakosti kvadrata. Provereni su i degenerisani slučaj, pretvaranje jedinica, koordinatni primer, slične trojke i razlika između približne i tačne jednakosti. Primer rama izvodi pozitivnu dijagonalu od 50 cm pre zaključka o uglu.
+
+Po 10 redovnih zadataka rešeno je na desktopu i u emulaciji dodira, uz proveru ćirilice i učeničkog napretka posle osvežavanja. Četiri dodatna zadatka proverena su iz banke. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta sa sintetičkim podacima.
+
+Oblast Pitagorina teorema je završena: 207/207 zadataka i 10/10 lekcija. Ukupno 207/995 zadataka i 10/49 lekcija sedmog razreda. Prva preostala lekcija u redosledu banke je kratko-obnavljanje-6, prvi zadatak 7r-1.
