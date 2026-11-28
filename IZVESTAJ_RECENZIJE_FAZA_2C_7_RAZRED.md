@@ -73,3 +73,11 @@ Provereno je 45 zadataka i četiri primera. Radni niz obnavlja pravila za znak, 
 Kroz učenički ekran provereno je 10 zadataka na svakom od dva prikaza, uključujući horizontalne razlomke, ćirilicu i napredak posle osvežavanja. Ostalih 35 zadataka provereno je iz banke. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
 
 Ukupno 252/995 zadataka i 11/49 lekcija. Sledeća je decimalni-u-razlomak, prvi zadatak 7-2a.
+
+## Decimalni zapis i razlomak
+
+Proverena su 24 zadatka i četiri primera. U četiri postupka razlomci se sada prikazuju sa horizontalnom crtom. Ključevi za pozitivne, negativne i periodične brojeve provereni su tačnom racionalnom aritmetikom. U šest jednačina o nepoznatom sabirku uvek se dobija 3/10; učenik može prepoznati obrazac. Istorijski ključevi i redosled su očuvani.
+
+Na desktopu i emuliranom dodiru provereno je po 10 radnih zadataka, horizontalna crta, decimalni zarez, ćirilica i napredak posle osvežavanja. Preostalih 14 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
+
+Ukupno 276/995 zadataka i 12/49 lekcija. Sledeća je decimalni-zapis, prvi zadatak 7-1a.

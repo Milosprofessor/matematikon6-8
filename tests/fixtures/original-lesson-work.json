@@ -2664,7 +2664,7 @@
         "math": "−[[frac:7|2]]",
         "answer": "-3,5",
         "hint": "Podeli 7 sa 2 i zadrži znak.",
-        "solution": "−7/2=−3,5.",
+        "solution": "−[[frac:7|2]]=−3,5.",
         "level": "basic",
         "skill": "Razlomak u decimalni"
       },
@@ -2704,7 +2704,7 @@
         "math": "−[[frac:7|8]]",
         "answer": "-0,875",
         "hint": "Podeli 7 sa 8 i zadrži znak.",
-        "solution": "−7/8=−0,875.",
+        "solution": "−[[frac:7|8]]=−0,875.",
         "level": "medium",
         "skill": "Razlomak u decimalni"
       },
