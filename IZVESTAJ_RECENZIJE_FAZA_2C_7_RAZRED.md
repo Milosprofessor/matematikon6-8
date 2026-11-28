@@ -89,3 +89,11 @@ Proverena su 23 zadatka i četiri primera. Nezavisna provera razlikuje konačne 
 Po 10 zadataka rešeno je kroz učenički ekran na desktopu i u emulaciji dodira. Provereni su decimalni zarez, prikaz razlomaka, ćirilica i napredak posle osvežavanja. Preostalih 13 zadataka provereno je iz banke. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
 
 Ukupno 299/995 zadataka i 13/49 lekcija. Sledeća je kvadrat-racionalnog, prvi zadatak 7-3a.
+
+## Kvadrat racionalnog broja
+
+Nezavisno su proverena 23 zadatka i četiri primera. Postupci za 7-3b i 7-3e prikazuju kvadriranje brojioca i imenioca horizontalnim razlomkom. Provereni su znak negativne osnove u zagradi, razlika između −3² i (−3)², poređenje kvadrata, površina i šest varijanti izraza sa poništavanjem jednakih kvadrata. Identifikatori i ključevi su očuvani.
+
+Na desktopu i emuliranom dodiru provereno je po 10 radnih zadataka, horizontalna crta, ćirilica i napredak posle osvežavanja. Preostalih 13 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
+
+Ukupno 322/995 zadataka i 14/49 lekcija. Sledeća je kvadrati-brojeva, prvi zadatak 7-4a.

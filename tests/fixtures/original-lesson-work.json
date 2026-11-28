@@ -2820,7 +2820,7 @@
         ],
         "answer": "[[frac:16|25]]",
         "hint": "Kvadriraj oba dela razlomka.",
-        "solution": "4^2/5^2=16/25.",
+        "solution": "[[frac:4²|5²]]=[[frac:16|25]].",
         "level": "basic",
         "skill": "Kvadrat razlomka"
       },
