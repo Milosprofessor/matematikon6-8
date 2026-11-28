@@ -4969,7 +4969,7 @@
         ],
         "answer": "1 i 2",
         "hint": "Traži zbir kvadrata 5.",
-        "solution": "1²+2²=5.",
+        "solution": "a²+b²=c². Za katete 1 i 2 važi 1²+2²=c². Zato 1+4=c² i c²=5. Pozitivna dužina je c=[[sqrt:5]] jedinica.",
         "level": "basic",
         "skill": "Konstrukcija korena"
       },
@@ -4983,7 +4983,7 @@
         ],
         "answer": "Tačno",
         "hint": "Izračunaj 2²+2².",
-        "solution": "4+4=8, pa je c=√8.",
+        "solution": "a²+b²=c². Za katete 2 i 2 važi 2²+2²=c². Zato 4+4=c² i c²=8. Pozitivna dužina je c=[[sqrt:8]] jedinica.",
         "level": "basic",
         "skill": "Konstrukcija korena"
       },
@@ -5013,7 +5013,7 @@
         ],
         "answer": "√13",
         "hint": "Saberi kvadrate kateta.",
-        "solution": "c²=4+9=13, pa je c=√13.",
+        "solution": "a²+b²=c². Za katete 2 i 3 važi 2²+3²=c². Zato 4+9=c² i c²=13. Pozitivna dužina je c=[[sqrt:13]] jedinica.",
         "level": "medium",
         "skill": "Konstrukcija korena"
       },
@@ -5028,7 +5028,7 @@
         ],
         "answer": "Prenesi je šestarom na brojnu pravu.",
         "hint": "Dužinu prenosimo bez promene.",
-        "solution": "Šestar prenosi konstruisanu dužinu na brojnu pravu.",
+        "solution": "Otvor šestara jednak hipotenuzi prenesi od nule na pozitivnu polupravu i označi tačku [[sqrt:10]].",
         "level": "medium",
         "skill": "Konstrukcija korena"
       },
@@ -5043,7 +5043,7 @@
         ],
         "answer": "Daju √10.",
         "hint": "Saberi 1² i 3².",
-        "solution": "1+9=10, pa je hipotenuza √10.",
+        "solution": "a²+b²=c². Za katete 1 i 3 važi 1²+3²=c². Zato 1+9=c² i c²=10. Pozitivna dužina je c=[[sqrt:10]] jedinica.",
         "level": "medium",
         "skill": "Konstrukcija korena"
       },
@@ -5058,7 +5058,7 @@
         ],
         "answer": "2 i 3",
         "hint": "Uporedi zbir kvadrata sa susednim kvadratima.",
-        "solution": "2²<5<3², pa je hipotenuza između 2 i 3.",
+        "solution": "a²+b²=c². Zato 1²+2²=c², pa 1+4=c² i c²=5. Pozitivna dužina je c=[[sqrt:5]] jedinica. 2²<5<3², pa je hipotenuza između 2 i 3.",
         "level": "medium",
         "skill": "Konstrukcija korena"
       },
@@ -5073,7 +5073,7 @@
         ],
         "answer": "√8",
         "hint": "Brojevi su oblika √(1+n²).",
-        "solution": "Dobijamo √2, √5, √10…, ne √8.",
+        "solution": "a²+b²=c². Za katete 1 i n važi 1+n²=c². Da je c=[[sqrt:8]], bilo bi 1+n²=8 i n²=7. Kako je 4<7<9, takav prirodan broj n ne postoji.",
         "level": "medium",
         "skill": "Konstrukcija korena"
       },
@@ -5088,7 +5088,7 @@
         ],
         "answer": "1 i 4",
         "hint": "Traži a²+b²=17.",
-        "solution": "1²+4²=17.",
+        "solution": "a²+b²=c². Za katete 1 i 4 važi 1²+4²=c². Zato 1+16=c² i c²=17. Pozitivna dužina je c=[[sqrt:17]] jedinica.",
         "level": "medium",
         "skill": "Konstrukcija korena"
       },
@@ -5103,7 +5103,7 @@
         ],
         "answer": "[[sqrt:6]]",
         "hint": "Kvadrat već konstruisane duži je poznat.",
-        "solution": "c²=5+1=6; c=[[sqrt:6]].",
+        "solution": "a²+b²=c². Zamenom dobijamo ([[sqrt:5]])²+1²=c², pa 5+1=c² i c²=6. Pozitivna dužina je c=[[sqrt:6]] jedinica.",
         "level": "advanced",
         "skill": "Konstrukcija korena"
       }

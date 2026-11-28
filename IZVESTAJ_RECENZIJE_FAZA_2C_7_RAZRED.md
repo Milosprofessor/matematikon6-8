@@ -52,4 +52,10 @@ Provereno je svih 20 zadataka i četiri primera. U šest zadataka o površini iz
 
 U samoj kartici ow-quad-area-0, na desktopu i u Chromium emulaciji dodira, provereni su oznaka nepoznate AC, oznake 3, 4 i 12, položaj B i D, obe normalnosti i proporcije iz koordinata nacrtanih temena. Za ostalih pet skaliranih varijanti provereni su ulazi istog crteža i egzaktne površine. Na oba prikaza rešeno je po 10 redovnih zadataka uz proveru horizontalnog razlomka, ćirilice i napretka posle osvežavanja. Identifikatori, redosled, opcije i ključevi su očuvani. Prošlo je 127 testova, Pages build, TypeScript i zasebna regresija skladišta. Lint je završio bez grešaka.
 
-Ukupno 173/995 zadataka i 8/49 lekcija. Sledeća lekcija je konstrukcija-iracionalnih-brojeva, prvi zadatak o7-ki-1.
+## Konstrukcija iracionalnih brojeva
+
+Provereno je svih 20 zadataka i četiri primera. Postupak za √5 opisuje konstrukciju normalnih kateta iz zajedničke tačke, spajanje krajeva, izvođenje hipotenuze i prenos šestarom iz nule na pozitivnu polupravu. Za šest intervala proverene su stroge granice između susednih kvadrata. Za šest produžavanja konstrukcije nezavisno je izračunat novi podkoreni broj. Kod zadatka o √8 objašnjeno je zašto prirodan broj n ne može zadovoljiti n²=7.
+
+Na desktopu i emuliranom dodirnom ekranu rešeno je po 10 radnih zadataka. Potvrđeni su ćirilica i napredak posle osvežavanja. Preostalih 10 zadataka provereno je iz banke. ID-jevi, redosled i ključevi su očuvani. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta sa sintetičkim podacima.
+
+Ukupno 193/995 zadataka i 9/49 lekcija. Sledeća lekcija je pitagora-obrat, prvi zadatak pitagora-obrat-1.

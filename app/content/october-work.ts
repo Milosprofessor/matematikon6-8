@@ -168,8 +168,8 @@ register("specijalni-pravougli-trouglovi",[
 ]);
 register("konstrukcija-iracionalnih-brojeva",[
  v=>Q("rootconstruct","tool",v,"Čime prenosiš konstruisanu duž na brojnu pravu?","",["Šestarom","Uglomerom","Zaokruživanjem broja"],"Šestarom","Potrebno je preneti dužinu bez približnog merenja.","Otvor šestara jednak dužini prenosi se od nule.","basic","Konstrukcija korena"),
- v=>{const a=v+2;return Q("rootconstruct","locate",v,"Između kojih celih brojeva je preneta duž?","Katete su 1 i "+a+".",[a+" i "+(a+1),(a-1)+" i "+a,(a+1)+" i "+(a+2)],a+" i "+(a+1),"Uporedi zbir kvadrata sa susednim kvadratima.",a+"²<"+(a*a+1)+"<"+(a+1)+"², pa je hipotenuza između "+a+" i "+(a+1)+".","medium","Konstrukcija korena","method")},
- v=>{const a=v+2;return Q("rootconstruct","extend",v,"Odredi novu hipotenuzu.","Katete su [[sqrt:"+(a*a+1)+"]] i 1.",["[[sqrt:"+(a*a+2)+"]]","[[sqrt:"+(a*a+1)+"]]","[[sqrt:"+(a*a+3)+"]]"],"[[sqrt:"+(a*a+2)+"]]","Kvadrat već konstruisane duži je poznat.","c²="+(a*a+1)+"+1="+(a*a+2)+"; c=[[sqrt:"+(a*a+2)+"]].","advanced","Konstrukcija korena","method")}
+ v=>{const a=v+2;return Q("rootconstruct","locate",v,"Između kojih celih brojeva je preneta duž?","Katete su 1 i "+a+".",[a+" i "+(a+1),(a-1)+" i "+a,(a+1)+" i "+(a+2)],a+" i "+(a+1),"Uporedi zbir kvadrata sa susednim kvadratima.",`a²+b²=c². Zato 1²+${a}²=c², pa 1+${a*a}=c² i c²=${a*a+1}. Pozitivna dužina je c=[[sqrt:${a*a+1}]] jedinica. `+a+"²<"+(a*a+1)+"<"+(a+1)+"², pa je hipotenuza između "+a+" i "+(a+1)+".","medium","Konstrukcija korena","method")},
+ v=>{const a=v+2;return Q("rootconstruct","extend",v,"Odredi novu hipotenuzu.","Katete su [[sqrt:"+(a*a+1)+"]] i 1.",["[[sqrt:"+(a*a+2)+"]]","[[sqrt:"+(a*a+1)+"]]","[[sqrt:"+(a*a+3)+"]]"],"[[sqrt:"+(a*a+2)+"]]","Kvadrat već konstruisane duži je poznat.",`a²+b²=c². Zamenom dobijamo ([[sqrt:${a*a+1}]])²+1²=c², pa ${a*a+1}+1=c² i c²=${a*a+2}. Pozitivna dužina je c=[[sqrt:${a*a+2}]] jedinica.`,"advanced","Konstrukcija korena","method")}
 ]);
 
 register("pojam-stepena",[
