@@ -208,3 +208,11 @@ U kartici stepen-proizvoda-7 formulisan je kontraprimer a=b=1 bez pozivanja na r
 U sve četiri lekcije provereno je po 10 kartica na desktopu i emuliranom dodiru, sa ćirilicom i nastavkom rada posle osvežavanja. Posebno su otvoreni postupci na tri ispravljene kartice. Preostali zadaci provereni su u banci. Izvoz odgovara sadržaju aplikacije i svi ID-jevi, ključevi i redosled su zadržani. Prošlo je 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zajednička regresija skladišta.
 
 Ukupno 678/995 zadataka i 31/49 lekcija. Sledeća je dijagonale-mnogougla, prvi zadatak dijagonale-mnogougla-1.
+
+## Mnogouglovi, površine i centri trougla
+
+Pregledano je 85 zadataka: dijagonale 14, uglovi i konveksnost 19, pravilni mnogouglovi 16, površine 17 i centri trougla 19. Ključ je nezavisno dobijen brojanjem nesusednih parova, triangulacijom, uglovima i odnosima, računanjem površina i primenom podudarnosti. Provereni su primeri i stavke iz polugodišnje, godišnje i izazov provere. U s7-povrsina-9 sada je navedeno zašto su 5 cm i tražena visina katete, a poluprečnik hipotenuza. Postupak počinje od a²+b²=c². Ponovni izvoz iz aplikacije pokazuje da su ključevi, ID-jevi i redosled očuvani, uz samo tu namernu izmenu.
+
+Sve redovne kartice (po 10 za svaku lekciju) prošle su na desktopu i emuliranom dodiru, uz ćirilicu i obnavljanje napretka. Ostali zadaci provereni su u banci. Prošlo je svih 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zasebna regresija skladišta.
+
+Ukupno 763/995 zadataka i 36/49 lekcija. Sledeća je s7-monomi, prvi zadatak s7-monomi-1.

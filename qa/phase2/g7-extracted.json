@@ -23497,7 +23497,7 @@
    "prompt": "Tetiva kružnice duga je 10 cm. Poluprečnik je 13 cm. Izračunaj rastojanje centra od tetive u cm.",
    "math": "",
    "hint": "Spoji centar sa sredinom tetive.",
-   "solution": "a²+b²=c². Zamenom 5²+h²=13², pa 25+h²=169 i h²=144. Pozitivna dužina je h=12 cm.",
+   "solution": "a²+b²=c². Normala iz centra kružnice polovi tetivu, pa su katete 5 cm i h, a hipotenuza je poluprečnik od 13 cm. Zamenom 5²+h²=13², pa 25+h²=169 i h²=144. Pozitivna dužina je h=12 cm.",
    "kind": "input",
    "answer": "12",
    "taskType": "kateta",
