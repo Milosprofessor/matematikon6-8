@@ -1544,7 +1544,7 @@ export const grade7PlanAdditions:Lesson[] = [
         ],
         "answer": "5:2=15:6",
         "hint": "Možeš obrnuti obe razmere.",
-        "solution": "5/2=15/6.",
+        "solution": "Obrnemo obe razmere: [[frac:5|2]]=[[frac:15|6]], jer je 5·6=2·15=30.",
         "level": "medium",
         "skill": "Proporcija",
         "practiceOnly": true,
@@ -1561,7 +1561,7 @@ export const grade7PlanAdditions:Lesson[] = [
         "kind": "input",
         "answer": "4",
         "hint": "Koristi unakrsni proizvod.",
-        "solution": "3x=0,6·20=12, pa je x=4.",
+        "solution": "Mora biti x≠0. Unakrsnim množenjem dobijamo 3x=0,6·20=12, pa je x=4. Provera: 0,6:4=0,15=3:20.",
         "level": "advanced",
         "skill": "Proporcija",
         "practiceOnly": true,
@@ -1761,7 +1761,7 @@ export const grade7PlanAdditions:Lesson[] = [
         ],
         "answer": "a=2x,b=3x,c=6x",
         "hint": "Svaki član je broj delova puta x.",
-        "solution": "Tačan je prvi zapis.",
+        "solution": "Ako jedan deo označimo sa x, veličine imaju redom dva, tri i šest delova: a=2x, b=3x, c=6x.",
         "level": "medium",
         "skill": "Produžena proporcija",
         "practiceOnly": true,
@@ -1884,7 +1884,7 @@ export const grade7PlanAdditions:Lesson[] = [
     "rules": [
       "Prepoznaj ukupan broj delova.",
       "Pazi da li je dat zbir, razlika ili jedan deo.",
-      "Proveri da zbir dobijenih delova odgovara početnoj veličini."
+      "Proveri zadati zbir ili razliku i proveri da li dobijeni delovi imaju traženi odnos."
     ],
     "formulas": [
       "x=[[frac:ukupno|zbir odnosa]]"

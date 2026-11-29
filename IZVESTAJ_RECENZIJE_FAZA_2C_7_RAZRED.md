@@ -182,3 +182,19 @@ Na desktopu i emuliranom dodiru provereno je po 10 kartica, uključujući polož
 Prošlo je svih 128 testova, Worker i Pages build, TypeScript, lint bez grešaka i zasebna regresija skladišta sa sintetičkim podacima. Fizički telefon i školska tabla nisu testirani.
 
 Ukupno 543/995 zadataka i 24/49 lekcija. Sledeća je proporcije, prvi zadatak o7-pr-1.
+
+## Proporcije
+
+Provereno je svih 19 zadataka i oba primera. Potvrđeni su isti redosled veličina, unakrsni proizvodi, obrt obe razmere, pretvaranje metara u centimetre i isključenje nultog imenioca. U o7-pr-5 razlomci su horizontalni, a o7-pr-6 sada navodi x≠0 i proverava dobijenu vrednost u obe razmere.
+
+## Produžena proporcija
+
+Provereno je 20 zadataka i oba primera. Provereni su zajednički deo, zbir i razlika, uglovi trougla i spajanje dve razmere usklađivanjem zajedničkog člana. U o7-pp-5 postupak sada objašnjava zajednički deo i zapis a=2x, b=3x, c=6x bez pozivanja na redni broj opcije.
+
+## Primene produžene proporcije
+
+Provereno je 19 zadataka i oba primera. Nezavisna provera pokriva podelu novca, učenika i mase, količinu mešavine, obim i procentualno izdvajanje. U pravilu se sada proverava baš podatak koji je zadat (zbir ili razlika) i dobijeni odnos.
+
+Za svaku od tri lekcije po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru, uz ćirilicu i očuvanje napretka; ostale kartice proverene su u banci. Izvoz iz koda potvrdio je očuvanje svih 995 ID-jeva, redosleda i ključeva. Promene su ograničene na tri postupka i jedno pravilo. Prošlo je svih 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zajednička regresija skladišta sa sintetičkim podacima.
+
+Ukupno 601/995 zadataka i 27/49 lekcija. Sledeća još nerecenzirana lekcija je pojam-stepena, prvi zadatak o7-ps-1. Pitagorina teorema iz ranijeg dela redosleda već je završena.
