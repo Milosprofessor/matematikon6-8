@@ -38,9 +38,9 @@ export const areaTests: Record<GradeId,Record<string,AreaTestTask[]>> = {
   ],...octoberAreaTests[7]},
   8:{"slicnost":[
     L(C("t8-1","Odredi razmeru.","35 cm : 1,4 m",["1:4","4:1","1:5"],"1:4","1,4 m=140 cm.","35:140=1:4.","basic","Razmera duži"),"razmera-duzi"),
-    L(C("t8-2","Koji par je nesamerljiv?","",["4 cm i 10 cm","a i 3a","a i a√5"],"a i a√5","Traži iracionalnu razmeru.","Razmera 1/√5 je iracionalna.","medium","Samerljive duži"),"samerljive-duzi"),
+    L(C("t8-2","Koji par je nesamerljiv?","a>0",["4 cm i 10 cm","a i 3a","a i a√5"],"a i a√5","Traži iracionalnu razmeru.","Razmera [[frac:1|√5]] je iracionalna.","medium","Samerljive duži"),"samerljive-duzi"),
     L(I("t8-3","Odredi x.","6:15=x:25","10","Koristi unakrsni proizvod.","15x=150, pa je x=10.","medium","Proporcionalnost"),"proporcionalnost"),
-    L(I("t8-4","Odredi AN.","MN∥BC, AM=6, AB=9, AC=15","10","AM/AB=AN/AC.","6/9=AN/15, pa je AN=10.","medium","Talesova teorema"),"talesova-teorema"),
+    L(I("t8-4","U trouglu ABC su M između A i B i N između A i C. Odredi AN.","MN∥BC, AM=6, AB=9, AC=15","10","Uporedi odgovarajuće odsečke na dva kraka.","[[frac:6|9]]=[[frac:AN|15]], pa je AN=10.","medium","Talesova teorema"),"talesova-teorema"),
     L(C("t8-5","Da li su trouglovi slični?","Stranice: 4, 5, 6 i 8, 10, 12",["Da","Ne","Nema dovoljno podataka"],"Da","Uporedi sve tri stranice.","Sve odgovarajuće stranice su u razmeri 1:2.","basic","Slični trouglovi"),"slicni-trouglovi"),
     L(I("t8-6","Odredi x.","△ABC∼△DEF, AB=5, DE=15, BC=7, EF=x","21","Koeficijent je 3.","x=7·3=21.","medium","Slični trouglovi"),"slicni-trouglovi"),
     L(C("t8-7","Koji stav primenjujemo?","Dve proporcionalne stranice i jednak zahvaćeni ugao.",["UU","SUS","SSS"],"SUS","Prati date elemente.","Stav je SUS.","basic","Stavovi sličnosti"),"stavovi-slicnosti"),

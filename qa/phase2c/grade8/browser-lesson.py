@@ -1,0 +1,104 @@
+"""Stvarni statički UI na desktopu i emuliranom dodiru; samo sintetički profili."""
+import functools, http.server, json, os, pathlib, re, sys, threading
+from playwright.sync_api import sync_playwright
+
+root=pathlib.Path(__file__).resolve().parents[3]
+data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
+bank={t['id']:t for t in data['bank']}
+lessons=data['lessons'][:5]
+if len(sys.argv)==2:
+    lessons=[l for l in lessons if l['id']==sys.argv[1]]
+    assert lessons,sys.argv
+class Silent(http.server.SimpleHTTPRequestHandler):
+    def log_message(self,*args):pass
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(root/'dist/pages')))
+threading.Thread(target=srv.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{srv.server_port}/#/lekcija/8/'
+key='matematikon68-progress-v1-8'
+
+def pythagoras(text):
+    normalized=''.join(text.split()).replace('^2','²')
+    assert 'a²+b²=c²' in normalized, text
+def stacked(loc):
+    for geo in loc.locator('.frac:visible').evaluate_all("""els=>els.map(el=>[...el.children].map(child=>{
+      const r=child.getBoundingClientRect();return [r.y,r.height,getComputedStyle(child).borderBottomWidth]
+    }))"""):
+        (ty,th,bar),(by,bh,_)=geo
+        assert th>0 and bh>0 and ty<by and float(bar[:-2])>0,geo
+with sync_playwright() as pw:
+    browser=pw.chromium.launch(executable_path=os.environ['QA_CHROME'],args=['--no-sandbox','--disable-dev-shm-usage'])
+    for l in lessons:
+        out=pathlib.Path(__file__).parent/l['id']
+        out.mkdir(exist_ok=True)
+        rows=[]
+        for width,height,touch in [(1366,768,False),(390,844,True)]:
+            ctx=browser.new_context(viewport={'width':width,'height':height},has_touch=touch,is_mobile=touch)
+            page=ctx.new_page()
+            errors=[]
+            page.on('pageerror',lambda e: errors.append(str(e)))
+            page.add_init_script("localStorage.setItem('matematikon68-script','latn')")
+            page.goto(base+l['area']+'/'+l['id']);page.locator('.task-card').wait_for()
+            def click(loc):loc.tap() if touch else loc.click()
+            section=page.locator('.learn-column')
+            examples=section.locator('details').filter(has=page.locator('summary',has_text='Primer sa postupkom'))
+            assert examples.count()==1, (l['id'],section.locator('summary').all_text_contents())
+            if examples.get_attribute('open') is None:click(examples.locator('summary'))
+            assert not re.search(r'\[\[frac:|undefined|NaN',section.inner_text())
+            if l['id']=='kratko-obnavljanje-7':pythagoras(examples.inner_text())
+            if l['id'] in ('samerljive-duzi','talesova-teorema'):
+                assert examples.locator('.frac:visible').count()>=2
+                stacked(examples)
+            for i,id in enumerate(l['work']):
+                card=page.locator('.task-card')
+                assert card.get_attribute('data-task-id')==id,(l['id'],id,card.get_attribute('data-task-id'))
+                t=bank[id]
+                if id=='8-4k': assert card.locator('.precise-diagram').count()==0
+                if id in ('8-4a','8-4g','8-4i','8-4j','sw-tales-remaining-0'):
+                    svg=card.locator('.precise-diagram svg')
+                    vertices=svg.locator('[data-vertex]').evaluate_all(
+                        "els=>Object.fromEntries(els.map(e=>[e.dataset.vertex,[+e.getAttribute('cx'),+e.getAttribute('cy')]]))")
+                    def z(k):return complex(*vertices[k])
+                    if id=='8-4i':
+                        origin=svg.locator('circle.accent-dot')
+                        vertices['O']=[float(origin.get_attribute(k)) for k in ('cx','cy')]
+                        assert abs(((z('A')-z('B'))/(z('C')-z('D'))).imag)<1e-7
+                        assert abs(abs(z('A')-z('O'))/abs(z('O')-z('C'))-.5)<1e-7
+                    else:
+                        o,a,b,c,d='OABCD' if id in ('8-4g','8-4j') else 'AMNBC'
+                        assert abs(((z(a)-z(b))/(z(c)-z(d))).imag)<1e-7
+                        if id=='8-4g':assert abs(abs(z(a)-z(o))/abs(z(c)-z(o))-1/3)<1e-7
+                    caption=card.locator('figcaption').inner_text()
+                    assert 'OA:OC=OB:OD' not in caption
+                if id in ('8r-3','8r-4','sw-r7-area-0','sw-r7-triangle-0','sw-r7-perimeter-0','8-1i','8-2h','8-4c'):
+                    assert 'Upiši samo broj' in card.inner_text()
+                solution_check=i==0 or id in ('8r-3','8r-4','sw-r7-error-0','sw-r7-triangle-0','8-4a','8-4k') or '[[frac:' in t['solution']
+                if solution_check:
+                    if t['kind']=='choice':click(card.locator('.choices button').nth(next(i for i,c in enumerate(t['choices']) if c!=t['answer'])))
+                    else:card.locator('input').fill('9999')
+                    for _ in range(2):click(card.get_by_role('button',name='Proveri',exact=True))
+                    assert card.locator('.feedback.bad').count()==1
+                    click(card.get_by_role('button',name='Nagoveštaj'))
+                    click(card.get_by_role('button',name='Prikaži postupak'))
+                    if '[['+'frac:' in t['solution']:
+                        card.locator('.frac:visible').first.wait_for()
+                        stacked(card)
+                    if id in ('8r-4','sw-r7-triangle-0'):pythagoras(card.inner_text())
+                    if id=='sw-r7-error-0':assert 'kvadrat desne je 25' in card.inner_text()
+                if t['kind']=='choice':click(card.locator('.choices button').nth(t['choices'].index(t['answer'])))
+                else:card.locator('input').fill(t['answer'])
+                click(card.get_by_role('button',name='Proveri',exact=True))
+                assert card.locator('.feedback.good').count()==1,id
+                rows.append({'id':id,'width':width,'level':t['level'],'status':'pass'})
+                if i+1<len(l['work']):click(page.get_by_role('button',name='Sledeći zadatak'))
+            page.wait_for_function("(a)=>JSON.parse(localStorage.getItem(a[0])||'{}').knowledgeAttempts?.length===a[1]",arg=[key,len(l['work'])])
+            page.reload()
+            page.locator('.feedback.good').wait_for()
+            click(page.locator('.script-switch button').first)
+            assert re.search('[А-Яа-я]',page.locator('h1').inner_text())
+            assert not errors, errors
+            rows.append({'width':width,'lesson':l['id'],'progress_reload':True,'cyrillic':True,'status':'pass'})
+            ctx.close()
+        (out/'browser.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+        print(l['id'],len(rows),flush=True)
+    browser.close()
+srv.shutdown()

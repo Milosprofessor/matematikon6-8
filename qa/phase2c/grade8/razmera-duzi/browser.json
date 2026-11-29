@@ -1,0 +1,136 @@
+[
+  {
+    "id": "8-1a",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-1f",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-1k",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-1b",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1g",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1h",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1i",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1e",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "8-1j",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "sw-ratio-total-0",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 1366,
+    "lesson": "razmera-duzi",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  },
+  {
+    "id": "8-1a",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-1f",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-1k",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-1b",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1g",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1h",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1i",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-1e",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "8-1j",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "sw-ratio-total-0",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 390,
+    "lesson": "razmera-duzi",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  }
+]

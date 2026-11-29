@@ -15,6 +15,7 @@ export function taskWithVisual(lessonId:string,original:Task):Task{
  const l={...('labels' in (task.diagram??{})?(task.diagram as {labels?:Record<string,string>}).labels??{}:{}),...labelsFrom(task)};let diagram:TaskDiagram|undefined=task.diagram;
  for(const m of task.math.matchAll(/∠([ABCDEF])=(\d+)°/g))l['angle'+m[1]]=m[2]+'°';
  for(const m of task.math.matchAll(/O_(ABC|DEF)\s*=\s*(\d+(?:[.,]\d+)?)/g))l['perimeter'+m[1]]=m[2];
+ if(task.id==='8-4k')return {...task,diagram:undefined}; // Construction drawing would reveal the requested next step.
  if(lessonId==='talesova-teorema'){
   const variant=/pomoćnom kraku|deli duž/.test(task.math+' '+task.prompt)?'division':/dijagonal/.test(task.math)?'trapezoid':/AB∥CD/.test(task.math)?'rays':'triangle';
   const target=task.prompt.match(/Odredi (A[MN]|[MN]C|O[ABCD])/);if(target)l[target[1]]='?';

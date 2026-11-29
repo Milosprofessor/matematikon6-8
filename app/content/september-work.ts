@@ -145,14 +145,14 @@ register("svojstva-korena",[
 // Grade 8: geometry retains the curriculum order, including prior-year roots.
 register("kratko-obnavljanje-7",[
  v=>Q("r7-compare",v,"Uporedi.",`${root((v+3)**2)} __ ${v+2}`,comparisons,">","Odredi koren potpunog kvadrata.",`${root((v+3)**2)}=${v+3}>${v+2}.`,"basic","Realni brojevi"),
- v=>N("r7-area",v,"Odredi površinu paralelograma.",`a=${v+4} cm, h_a=3 cm`,3*(v+4),"Površina je proizvod stranice i odgovarajuće visine.",`P=a·h_a=${3*(v+4)} cm².`,"medium","Površina"),
- v=>Q("r7-error",v,"Pronađi grešku.",`${root(9+v)}+${root(16+v)}=${root(25+2*v)}`,["Koren zbira nije zbir korena.","Jednakost važi za sve nenegativne brojeve.","Koren se uvek deli."],"Koren zbira nije zbir korena.","Svojstvo proizvoda ne važi za sabiranje.","Levi zbir je veći: pri kvadriranju pojavljuje se i pozitivan dvostruki proizvod.","medium","Kvadratni koren","rule"),
- v=>N("r7-triangle",v,"Odredi katetu pravouglog trougla.",`c=${5*(v+1)} cm, a=${3*(v+1)} cm`,4*(v+1),"Prepoznaj hipotenuzu i postavi Pitagorinu teoremu.",`Katete su a i b, hipotenuza c. a²+b²=c². ${3*(v+1)}²+b²=${5*(v+1)}²; ${9*(v+1)**2}+b²=${25*(v+1)**2}; b²=${25*(v+1)**2}−${9*(v+1)**2}=${16*(v+1)**2}; b=${4*(v+1)} cm jer je pozitivna.`,"advanced","Pitagorina teorema"),
+ v=>N("r7-area",v,"Odredi površinu paralelograma u cm². Upiši samo broj.",`a=${v+4} cm, h_a=3 cm`,3*(v+4),"Površina je proizvod stranice i odgovarajuće visine.",`P=a·h_a=${3*(v+4)} cm².`,"medium","Površina"),
+ v=>Q("r7-error",v,"Pronađi grešku.",`${root(9+v)}+${root(16+v)}=${root(25+2*v)}`,["Koren zbira nije zbir korena.","Jednakost važi za sve nenegativne brojeve.","Koren se uvek deli."],"Koren zbira nije zbir korena.","Svojstvo proizvoda ne važi za sabiranje.",`Obe strane su pozitivne. Kvadrat leve strane je ${25+2*v}+2·${root(9+v)}·${root(16+v)}, a kvadrat desne je ${25+2*v}. Zato je leva strana veća.`,"medium","Kvadratni koren","rule"),
+ v=>N("r7-triangle",v,"Odredi katetu pravouglog trougla u cm. Upiši samo broj.",`c=${5*(v+1)} cm, a=${3*(v+1)} cm`,4*(v+1),"Prepoznaj hipotenuzu i postavi Pitagorinu teoremu.",`Katete su a i b, hipotenuza c. a²+b²=c². ${3*(v+1)}²+b²=${5*(v+1)}²; ${9*(v+1)**2}+b²=${25*(v+1)**2}; b²=${25*(v+1)**2}−${9*(v+1)**2}=${16*(v+1)**2}; b=${4*(v+1)} cm jer je pozitivna.`,"advanced","Pitagorina teorema"),
  v=>Q("r7-root",v,"Pojednostavi.",root(2*(v+2)**2),[`${v+2}${root(2)}`,`${(v+2)**2}${root(2)}`,`${v+2}${root(3)}`],`${v+2}${root(2)}`,"Izdvoji potpuni kvadrat.",`${root(2*(v+2)**2)}=${root(`${(v+2)**2}·2`)}=${v+2}${root(2)}.`,"advanced","Kvadratni koren"),
- v=>N("r7-perimeter",v,"Odredi obim pravougaonika.",`d=${5*(v+1)} cm, a=${3*(v+1)} cm`,14*(v+1),"Prvo Pitagorinom teoremom odredi drugu stranicu.",`Katete su stranice a i b, hipotenuza je dijagonala d. a²+b²=d². ${3*(v+1)}²+b²=${5*(v+1)}²; ${9*(v+1)**2}+b²=${25*(v+1)**2}; b²=${25*(v+1)**2}−${9*(v+1)**2}=${16*(v+1)**2}; b=${4*(v+1)} cm jer je pozitivna. O=2(a+b)=2·(${3*(v+1)}+${4*(v+1)})=${14*(v+1)} cm.`,"advanced","Pitagorina teorema")
+ v=>N("r7-perimeter",v,"Odredi obim pravougaonika u cm. Upiši samo broj.",`d=${5*(v+1)} cm, a=${3*(v+1)} cm`,14*(v+1),"Prvo Pitagorinom teoremom odredi drugu stranicu.",`Katete su stranice a i b, hipotenuza je dijagonala d. a²+b²=d². ${3*(v+1)}²+b²=${5*(v+1)}²; ${9*(v+1)**2}+b²=${25*(v+1)**2}; b²=${25*(v+1)**2}−${9*(v+1)**2}=${16*(v+1)**2}; b=${4*(v+1)} cm jer je pozitivna. O=2(a+b)=2·(${3*(v+1)}+${4*(v+1)})=${14*(v+1)} cm.`,"advanced","Pitagorina teorema")
 ]);
 register("razmera-duzi",[
- v=>N("ratio-total",v,"Odredi kraću duž.",`a:b=2:3 i a+b=${5*(v+3)} cm`,2*(v+3),"Ukupna dužina odgovara pet jednakih delova.",`Jedan deo je ${v+3} cm; kraća duž je ${2*(v+3)} cm.`,"advanced","Razmera")
+ v=>N("ratio-total",v,"Odredi dužinu kraće duži u cm. Upiši samo broj.",`a:b=2:3 i a+b=${5*(v+3)} cm`,2*(v+3),"Ukupna dužina odgovara pet jednakih delova.",`Jedan deo je ${v+3} cm; kraća duž je ${2*(v+3)} cm.`,"advanced","Razmera")
 ]);
 register("samerljive-duzi",[
  v=>N("measure-units",v,"Odredi broj jednakih delova kraće duži.",`Zajednička mera je ${v+2} mm. Duži su ${3*(v+2)} mm i ${5*(v+2)} mm.`,3,"Podeli kraću duž zajedničkom merom.",`${3*(v+2)}:${v+2}=3.`,"medium","Zajednička mera"),
@@ -163,7 +163,7 @@ register("proporcionalnost",[
  v=>N("proportion-sum",v,"Odredi x.",`x:y=3:4 i x+y=${7*(v+2)}`,3*(v+2),"Zbir ima sedam jednakih delova.",`Jedan deo je ${v+2}; x=${3*(v+2)}.`,"advanced","Postavljanje proporcije")
 ]);
 register("talesova-teorema",[
- v=>N("tales-remaining",v,"Odredi NC.",`MN∥BC, AM=${v+2}, AB=${2*(v+2)}, AC=${4*(v+2)}`,2*(v+2),"Odredi AN, pa ga oduzmi od AC.",`AN=AC·AM:AB=${2*(v+2)}; NC=${2*(v+2)}.`,"medium","Talesova teorema","method",{type:"tales",variant:"triangle"})
+ v=>N("tales-remaining",v,"U trouglu ABC su M između A i B i N između A i C. Odredi NC.",`MN∥BC, AM=${v+2}, AB=${2*(v+2)}, AC=${4*(v+2)}`,2*(v+2),"Odredi AN, pa ga oduzmi od AC.",`Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=${4*(v+2)}·${v+2}:${2*(v+2)}=${2*(v+2)}. Oduzmi AN od AC: NC=${4*(v+2)}−${2*(v+2)}=${2*(v+2)}.`,"medium","Talesova teorema","method",{type:"tales",variant:"triangle"})
 ]);
 register("slicni-trouglovi",[
  v=>N("similar-angle",v,"Odredi ∠F.",`△ABC∼△DEF, ∠A=${35+v}°, ∠B=${65+v}°`,80-2*v,"C i F su odgovarajuća temena.",`∠F=∠C=180°−${35+v}°−${65+v}°=${80-2*v}°.`,"medium","Odgovarajući uglovi"),

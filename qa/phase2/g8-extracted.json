@@ -11,10 +11,10 @@
     "Površinu biraj prema poznatim elementima."
    ],
    "formulas": [
-    "a^2+b^2=c^2",
-    "P=[[frac:a·h_a|2]]",
-    "P=a·h_a",
-    "P=[[frac:(a+b)·h|2]]"
+    "a²+b²=c² (pravougli trougao)",
+    "P=[[frac:a·h_a|2]] (trougao)",
+    "P=a·h_a (paralelogram)",
+    "P=[[frac:(a+b)·h|2]] (trapez)"
    ],
    "examples": [
     "√49−3=4",
@@ -24,9 +24,9 @@
    "solved": {
     "question": "Odredi hipotenuzu ako su katete 6 cm i 8 cm.",
     "steps": [
-     "c^2=6^2+8^2.",
-     "c^2=36+64=100.",
-     "c=10 cm."
+     "U pravouglom trouglu važi a²+b²=c², gde je c hipotenuza.",
+     "6²+8²=c², pa je 36+64=c².",
+     "c²=100; c=10 cm jer je dužina pozitivna."
     ]
    },
    "month": "september",
@@ -42,7 +42,7 @@
      "formulas": [],
      "visualIndexes": [],
      "table": false,
-     "note": "Koren zbira uglavnom nije zbir korena; površinu izrazi kvadratnom jedinicom."
+     "note": "Za dva pozitivna broja kvadratni koren zbira manji je od zbira njihovih kvadratnih korena. Ako je jedan broj nula, tada su izrazi jednaki. Površinu izrazi kvadratnom jedinicom."
     },
     {
      "title": "Figura, uglovi i površina",
@@ -57,7 +57,7 @@
     },
     {
      "title": "Pravougli trougao i Pitagorina teorema",
-     "text": "Pitagorina teorema važi samo za pravougli trougao. Označi pravi ugao, hipotenuzu i potrebnu visinu; uskladi jedinice. Za katetu oduzmi kvadrate, za hipotenuzu ih saberi, pa uzmi pozitivan koren.",
+     "text": "Pitagorina teorema važi samo za pravougli trougao. Označi pravi ugao, hipotenuzu i potrebnu visinu; uskladi jedinice. Počni od a²+b²=c²: zameni dužine, izračunaj kvadrate, pa reši jednačinu i uzmi pozitivan koren.",
      "definition": false,
      "formulas": [
       "a²+b²=c²"
@@ -276,9 +276,9 @@
    "solved": {
     "question": "Da li su duži 8 cm i 12 cm samerljive?",
     "steps": [
-     "Njihova razmera je 8/12.",
-     "8/12=2/3 je racionalan broj.",
-     "Duži su samerljive."
+     "Njihova razmera je [[frac:8|12]]=[[frac:2|3]], racionalan broj.",
+     "Duž dužine 4 cm staje tačno dva puta u prvu i tri puta u drugu duž.",
+     "Zato su duži samerljive."
     ]
    },
    "month": "september",
@@ -398,7 +398,7 @@
    "intro": "Četiri duži su proporcionalne ako su razmere prvog i drugog para jednake.",
    "rules": [
     "Članovi proporcije moraju biti u odgovarajućem redosledu.",
-    "Proizvod spoljašnjih članova jednak je proizvodu unutrašnjih.",
+    "Proizvod spoljašnjih članova jednak je proizvodu unutrašnjih. U razmerama a:b i c:d imenioci b i d nisu nula.",
     "Nepoznati član dobijamo iz unakrsnog proizvoda."
    ],
    "formulas": [
@@ -521,7 +521,7 @@
    "title": "Talesova teorema",
    "intro": "Paralelne prave na kracima ugla odsecaju proporcionalne duži. Crtež pomaže da pravilno uparimo stranice.",
    "rules": [
-    "Najpre označi paralelne prave.",
+    "U trouglu ABC tačka M je na stranici AB, a tačka N na stranici AC, obe između krajeva. Najpre označi paralelne prave MN i BC.",
     "Upari duži na istim kracima ugla.",
     "Zapiši proporciju pre računanja."
    ],
@@ -534,11 +534,11 @@
     "Paralela deli krake ugla u istoj razmeri."
    ],
    "solved": {
-    "question": "MN ∥ BC, AM=3, AB=9, AC=12. Odredi AN.",
+    "question": "U trouglu ABC su M između A i B i N između A i C. MN ∥ BC, AM=3, AB=9, AC=12. Odredi AN.",
     "steps": [
-     "Zapiši AM/AB=AN/AC.",
-     "3/9=AN/12.",
-     "AN=4."
+     "Po Talesovoj teoremi [[frac:AM|AB]]=[[frac:AN|AC]].",
+     "Zameni poznato: [[frac:3|9]]=[[frac:AN|12]].",
+     "3·12=9·AN, pa je AN=4."
     ]
    },
    "diagram": "tales",
@@ -4813,12 +4813,12 @@
   },
   {
    "id": "8r-3",
-   "prompt": "Odredi površinu trougla.",
+   "prompt": "Odredi površinu trougla u cm². Upiši samo broj.",
    "math": "a=8 cm, h_a=5 cm",
    "kind": "input",
    "answer": "20",
-   "hint": "P=(a·h_a)/2.",
-   "solution": "P=(8·5)/2=20 cm².",
+   "hint": "Pomnoži stranicu i odgovarajuću visinu, pa podeli sa 2.",
+   "solution": "P=[[frac:a·h_a|2]]=[[frac:8·5|2]]=20 cm².",
    "level": "medium",
    "skill": "Površina",
    "taskType": "povrsina-trougla",
@@ -4831,12 +4831,12 @@
   },
   {
    "id": "8r-4",
-   "prompt": "Odredi hipotenuzu.",
-   "math": "a=5 cm, b=12 cm",
+   "prompt": "Odredi hipotenuzu u cm. Upiši samo broj.",
+   "math": "Katete: a=5 cm, b=12 cm",
    "kind": "input",
    "answer": "13",
-   "hint": "Primeni Pitagorinu teoremu.",
-   "solution": "c²=25+144=169, pa je c=13 cm.",
+   "hint": "Počni od a²+b²=c², gde je c hipotenuza.",
+   "solution": "a²+b²=c². Zamenom dobijamo 5²+12²=c², pa 25+144=c². Kako je c²=169 i c>0, sledi c=13 cm.",
    "level": "medium",
    "skill": "Pitagorina teorema",
    "taskType": "hipotenuza",
@@ -5012,7 +5012,7 @@
   },
   {
    "id": "sw-r7-area-0",
-   "prompt": "Odredi površinu paralelograma.",
+   "prompt": "Odredi površinu paralelograma u cm². Upiši samo broj.",
    "math": "a=4 cm, h_a=3 cm",
    "kind": "input",
    "answer": "12",
@@ -5035,7 +5035,7 @@
   },
   {
    "id": "sw-r7-area-1",
-   "prompt": "Odredi površinu paralelograma.",
+   "prompt": "Odredi površinu paralelograma u cm². Upiši samo broj.",
    "math": "a=5 cm, h_a=3 cm",
    "kind": "input",
    "answer": "15",
@@ -5057,7 +5057,7 @@
   },
   {
    "id": "sw-r7-area-2",
-   "prompt": "Odredi površinu paralelograma.",
+   "prompt": "Odredi površinu paralelograma u cm². Upiši samo broj.",
    "math": "a=6 cm, h_a=3 cm",
    "kind": "input",
    "answer": "18",
@@ -5079,7 +5079,7 @@
   },
   {
    "id": "sw-r7-area-3",
-   "prompt": "Odredi površinu paralelograma.",
+   "prompt": "Odredi površinu paralelograma u cm². Upiši samo broj.",
    "math": "a=7 cm, h_a=3 cm",
    "kind": "input",
    "answer": "21",
@@ -5101,7 +5101,7 @@
   },
   {
    "id": "sw-r7-area-4",
-   "prompt": "Odredi površinu paralelograma.",
+   "prompt": "Odredi površinu paralelograma u cm². Upiši samo broj.",
    "math": "a=8 cm, h_a=3 cm",
    "kind": "input",
    "answer": "24",
@@ -5123,7 +5123,7 @@
   },
   {
    "id": "sw-r7-area-5",
-   "prompt": "Odredi površinu paralelograma.",
+   "prompt": "Odredi površinu paralelograma u cm². Upiši samo broj.",
    "math": "a=9 cm, h_a=3 cm",
    "kind": "input",
    "answer": "27",
@@ -5155,7 +5155,7 @@
    ],
    "answer": "Koren zbira nije zbir korena.",
    "hint": "Svojstvo proizvoda ne važi za sabiranje.",
-   "solution": "Levi zbir je veći: pri kvadriranju pojavljuje se i pozitivan dvostruki proizvod.",
+   "solution": "Obe strane su pozitivne. Kvadrat leve strane je 25+2·[[sqrt:9]]·[[sqrt:16]], a kvadrat desne je 25. Zato je leva strana veća.",
    "level": "medium",
    "skill": "Kvadratni koren",
    "taskType": "r7-error",
@@ -5183,7 +5183,7 @@
    ],
    "answer": "Koren zbira nije zbir korena.",
    "hint": "Svojstvo proizvoda ne važi za sabiranje.",
-   "solution": "Levi zbir je veći: pri kvadriranju pojavljuje se i pozitivan dvostruki proizvod.",
+   "solution": "Obe strane su pozitivne. Kvadrat leve strane je 27+2·[[sqrt:10]]·[[sqrt:17]], a kvadrat desne je 27. Zato je leva strana veća.",
    "level": "medium",
    "skill": "Kvadratni koren",
    "taskType": "r7-error",
@@ -5210,7 +5210,7 @@
    ],
    "answer": "Koren zbira nije zbir korena.",
    "hint": "Svojstvo proizvoda ne važi za sabiranje.",
-   "solution": "Levi zbir je veći: pri kvadriranju pojavljuje se i pozitivan dvostruki proizvod.",
+   "solution": "Obe strane su pozitivne. Kvadrat leve strane je 29+2·[[sqrt:11]]·[[sqrt:18]], a kvadrat desne je 29. Zato je leva strana veća.",
    "level": "medium",
    "skill": "Kvadratni koren",
    "taskType": "r7-error",
@@ -5237,7 +5237,7 @@
    ],
    "answer": "Koren zbira nije zbir korena.",
    "hint": "Svojstvo proizvoda ne važi za sabiranje.",
-   "solution": "Levi zbir je veći: pri kvadriranju pojavljuje se i pozitivan dvostruki proizvod.",
+   "solution": "Obe strane su pozitivne. Kvadrat leve strane je 31+2·[[sqrt:12]]·[[sqrt:19]], a kvadrat desne je 31. Zato je leva strana veća.",
    "level": "medium",
    "skill": "Kvadratni koren",
    "taskType": "r7-error",
@@ -5264,7 +5264,7 @@
    ],
    "answer": "Koren zbira nije zbir korena.",
    "hint": "Svojstvo proizvoda ne važi za sabiranje.",
-   "solution": "Levi zbir je veći: pri kvadriranju pojavljuje se i pozitivan dvostruki proizvod.",
+   "solution": "Obe strane su pozitivne. Kvadrat leve strane je 33+2·[[sqrt:13]]·[[sqrt:20]], a kvadrat desne je 33. Zato je leva strana veća.",
    "level": "medium",
    "skill": "Kvadratni koren",
    "taskType": "r7-error",
@@ -5291,7 +5291,7 @@
    ],
    "answer": "Koren zbira nije zbir korena.",
    "hint": "Svojstvo proizvoda ne važi za sabiranje.",
-   "solution": "Levi zbir je veći: pri kvadriranju pojavljuje se i pozitivan dvostruki proizvod.",
+   "solution": "Obe strane su pozitivne. Kvadrat leve strane je 35+2·[[sqrt:14]]·[[sqrt:21]], a kvadrat desne je 35. Zato je leva strana veća.",
    "level": "medium",
    "skill": "Kvadratni koren",
    "taskType": "r7-error",
@@ -5308,7 +5308,7 @@
   },
   {
    "id": "sw-r7-triangle-0",
-   "prompt": "Odredi katetu pravouglog trougla.",
+   "prompt": "Odredi katetu pravouglog trougla u cm. Upiši samo broj.",
    "math": "c=5 cm, a=3 cm",
    "kind": "input",
    "answer": "4",
@@ -5331,7 +5331,7 @@
   },
   {
    "id": "sw-r7-triangle-1",
-   "prompt": "Odredi katetu pravouglog trougla.",
+   "prompt": "Odredi katetu pravouglog trougla u cm. Upiši samo broj.",
    "math": "c=10 cm, a=6 cm",
    "kind": "input",
    "answer": "8",
@@ -5353,7 +5353,7 @@
   },
   {
    "id": "sw-r7-triangle-2",
-   "prompt": "Odredi katetu pravouglog trougla.",
+   "prompt": "Odredi katetu pravouglog trougla u cm. Upiši samo broj.",
    "math": "c=15 cm, a=9 cm",
    "kind": "input",
    "answer": "12",
@@ -5375,7 +5375,7 @@
   },
   {
    "id": "sw-r7-triangle-3",
-   "prompt": "Odredi katetu pravouglog trougla.",
+   "prompt": "Odredi katetu pravouglog trougla u cm. Upiši samo broj.",
    "math": "c=20 cm, a=12 cm",
    "kind": "input",
    "answer": "16",
@@ -5397,7 +5397,7 @@
   },
   {
    "id": "sw-r7-triangle-4",
-   "prompt": "Odredi katetu pravouglog trougla.",
+   "prompt": "Odredi katetu pravouglog trougla u cm. Upiši samo broj.",
    "math": "c=25 cm, a=15 cm",
    "kind": "input",
    "answer": "20",
@@ -5419,7 +5419,7 @@
   },
   {
    "id": "sw-r7-triangle-5",
-   "prompt": "Odredi katetu pravouglog trougla.",
+   "prompt": "Odredi katetu pravouglog trougla u cm. Upiši samo broj.",
    "math": "c=30 cm, a=18 cm",
    "kind": "input",
    "answer": "24",
@@ -5604,7 +5604,7 @@
   },
   {
    "id": "sw-r7-perimeter-0",
-   "prompt": "Odredi obim pravougaonika.",
+   "prompt": "Odredi obim pravougaonika u cm. Upiši samo broj.",
    "math": "d=5 cm, a=3 cm",
    "kind": "input",
    "answer": "14",
@@ -5627,7 +5627,7 @@
   },
   {
    "id": "sw-r7-perimeter-1",
-   "prompt": "Odredi obim pravougaonika.",
+   "prompt": "Odredi obim pravougaonika u cm. Upiši samo broj.",
    "math": "d=10 cm, a=6 cm",
    "kind": "input",
    "answer": "28",
@@ -5649,7 +5649,7 @@
   },
   {
    "id": "sw-r7-perimeter-2",
-   "prompt": "Odredi obim pravougaonika.",
+   "prompt": "Odredi obim pravougaonika u cm. Upiši samo broj.",
    "math": "d=15 cm, a=9 cm",
    "kind": "input",
    "answer": "42",
@@ -5671,7 +5671,7 @@
   },
   {
    "id": "sw-r7-perimeter-3",
-   "prompt": "Odredi obim pravougaonika.",
+   "prompt": "Odredi obim pravougaonika u cm. Upiši samo broj.",
    "math": "d=20 cm, a=12 cm",
    "kind": "input",
    "answer": "56",
@@ -5693,7 +5693,7 @@
   },
   {
    "id": "sw-r7-perimeter-4",
-   "prompt": "Odredi obim pravougaonika.",
+   "prompt": "Odredi obim pravougaonika u cm. Upiši samo broj.",
    "math": "d=25 cm, a=15 cm",
    "kind": "input",
    "answer": "70",
@@ -5715,7 +5715,7 @@
   },
   {
    "id": "sw-r7-perimeter-5",
-   "prompt": "Odredi obim pravougaonika.",
+   "prompt": "Odredi obim pravougaonika u cm. Upiši samo broj.",
    "math": "d=30 cm, a=18 cm",
    "kind": "input",
    "answer": "84",
@@ -5988,7 +5988,7 @@
   },
   {
    "id": "8-1i",
-   "prompt": "Dopuni tabelu.",
+   "prompt": "Odredi b u cm. Upiši samo broj.",
    "math": "a=18 cm, a:b=3:2, b=__ cm",
    "kind": "input",
    "answer": "12",
@@ -6082,7 +6082,7 @@
   },
   {
    "id": "sw-ratio-total-0",
-   "prompt": "Odredi kraću duž.",
+   "prompt": "Odredi dužinu kraće duži u cm. Upiši samo broj.",
    "math": "a:b=2:3 i a+b=15 cm",
    "kind": "input",
    "answer": "6",
@@ -6117,7 +6117,7 @@
   },
   {
    "id": "sw-ratio-total-1",
-   "prompt": "Odredi kraću duž.",
+   "prompt": "Odredi dužinu kraće duži u cm. Upiši samo broj.",
    "math": "a:b=2:3 i a+b=20 cm",
    "kind": "input",
    "answer": "8",
@@ -6151,7 +6151,7 @@
   },
   {
    "id": "sw-ratio-total-2",
-   "prompt": "Odredi kraću duž.",
+   "prompt": "Odredi dužinu kraće duži u cm. Upiši samo broj.",
    "math": "a:b=2:3 i a+b=25 cm",
    "kind": "input",
    "answer": "10",
@@ -6185,7 +6185,7 @@
   },
   {
    "id": "sw-ratio-total-3",
-   "prompt": "Odredi kraću duž.",
+   "prompt": "Odredi dužinu kraće duži u cm. Upiši samo broj.",
    "math": "a:b=2:3 i a+b=30 cm",
    "kind": "input",
    "answer": "12",
@@ -6219,7 +6219,7 @@
   },
   {
    "id": "sw-ratio-total-4",
-   "prompt": "Odredi kraću duž.",
+   "prompt": "Odredi dužinu kraće duži u cm. Upiši samo broj.",
    "math": "a:b=2:3 i a+b=35 cm",
    "kind": "input",
    "answer": "14",
@@ -6253,7 +6253,7 @@
   },
   {
    "id": "sw-ratio-total-5",
-   "prompt": "Odredi kraću duž.",
+   "prompt": "Odredi dužinu kraće duži u cm. Upiši samo broj.",
    "math": "a:b=2:3 i a+b=40 cm",
    "kind": "input",
    "answer": "16",
@@ -6288,7 +6288,7 @@
   {
    "id": "8-2a",
    "prompt": "Koji par je samerljiv?",
-   "math": "",
+   "math": "a>0",
    "kind": "choice",
    "choices": [
     "a i a√2",
@@ -6297,7 +6297,7 @@
    ],
    "answer": "5 cm i 8 cm",
    "hint": "Proveri da li je razmera racionalna.",
-   "solution": "5/8 je racionalan broj.",
+   "solution": "Razmera [[frac:5|8]] je racionalna; 1 cm je zajednička mera.",
    "level": "basic",
    "skill": "Samerljivost",
    "taskType": "prepoznavanje-samerljivih",
@@ -6320,7 +6320,7 @@
    ],
    "answer": "Nesamerljive su.",
    "hint": "Dijagonala je a√2.",
-   "solution": "Razmera a√2/a=√2 je iracionalna.",
+   "solution": "Za stranicu a>0 dijagonala je a√2, pa je [[frac:a√2|a]]=√2 iracionalan broj.",
    "level": "medium",
    "skill": "Nesamerljive duži",
    "taskType": "model-nesamerljivosti",
@@ -6343,7 +6343,7 @@
    ],
    "answer": "Da",
    "hint": "Skrati zajednički činilac √2.",
-   "solution": "(3√2)/(9√2)=1/3, pa su samerljive.",
+   "solution": "[[frac:3√2|9√2]]=[[frac:1|3]], pa su duži samerljive.",
    "level": "advanced",
    "skill": "Samerljivost",
    "lesson": "samerljive-duzi",
@@ -6364,7 +6364,7 @@
    ],
    "answer": "Da",
    "hint": "Skrati √5.",
-   "solution": "Njihova razmera je 4/10=2/5.",
+   "solution": "Skrati √5 i dobijaš [[frac:4|10]]=[[frac:2|5]], racionalan broj.",
    "level": "medium",
    "skill": "Samerljivost",
    "lesson": "samerljive-duzi",
@@ -6376,7 +6376,7 @@
   {
    "id": "8-2e",
    "prompt": "Koji par je nesamerljiv?",
-   "math": "",
+   "math": "a>0",
    "kind": "choice",
    "choices": [
     "3a i 7a",
@@ -6385,7 +6385,7 @@
    ],
    "answer": "a i a√7",
    "hint": "Razmera sadrži iracionalan broj.",
-   "solution": "Razmera je 1/√7, pa su duži nesamerljive.",
+   "solution": "Razmera [[frac:1|√7]] je iracionalna, pa su duži nesamerljive.",
    "level": "advanced",
    "skill": "Nesamerljive duži",
    "lesson": "samerljive-duzi",
@@ -6445,7 +6445,7 @@
   },
   {
    "id": "8-2h",
-   "prompt": "Odredi najveću zajedničku meru.",
+   "prompt": "Odredi najveću zajedničku meru u cm. Upiši samo broj.",
    "math": "18 cm i 24 cm",
    "kind": "input",
    "answer": "6",
@@ -6890,7 +6890,7 @@
    "kind": "input",
    "answer": "24",
    "hint": "7x=14·12.",
-   "solution": "x=168/7=24.",
+   "solution": "Iz 7x=168 sledi x=[[frac:168|7]]=24.",
    "level": "advanced",
    "skill": "Proporcija",
    "lesson": "proporcionalnost",
@@ -6906,7 +6906,7 @@
    "kind": "input",
    "answer": "20",
    "hint": "9x=12·15.",
-   "solution": "x=180/9=20.",
+   "solution": "Iz 9x=180 sledi x=[[frac:180|9]]=20.",
    "level": "medium",
    "skill": "Proporcija",
    "lesson": "proporcionalnost",
@@ -6927,7 +6927,7 @@
    ],
    "answer": "32",
    "hint": "5x=8·20.",
-   "solution": "x=32.",
+   "solution": "Dobijamo 5x=160, pa je x=[[frac:160|5]]=32.",
    "level": "advanced",
    "skill": "Proporcija",
    "lesson": "proporcionalnost",
@@ -6978,7 +6978,7 @@
   },
   {
    "id": "8-3h",
-   "prompt": "Koji red tabele je proporcionalan prvom?",
+   "prompt": "Da li su dati redovi a i b proporcionalni? Izaberi odgovarajući zaključak.",
    "math": "a: 2, 4, 6; b: 3, 6, 9",
    "kind": "choice",
    "choices": [
@@ -6987,7 +6987,7 @@
     "Nijedan"
    ],
    "answer": "a i b",
-   "hint": "Proveri razmere b:a.",
+   "hint": "Proveri razmere odgovarajućih članova b:a.",
    "solution": "3:2=6:4=9:6, pa su redovi proporcionalni.",
    "level": "medium",
    "skill": "Proporcionalnost",
@@ -7369,12 +7369,12 @@
   },
   {
    "id": "8-4a",
-   "prompt": "Odredi x.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi x.",
    "math": "MN∥BC, AM=4, AB=10, AC=15, AN=x",
    "kind": "input",
    "answer": "6",
    "hint": "Upari AM sa AB i AN sa AC.",
-   "solution": "4/10=x/15, pa je x=6.",
+   "solution": "[[frac:4|10]]=[[frac:x|15]], pa je 10x=60 i x=6.",
    "level": "basic",
    "skill": "Talesova teorema",
    "taskType": "trougao-nepoznata-duz",
@@ -7397,7 +7397,7 @@
   },
   {
    "id": "8-4b",
-   "prompt": "Izaberi tačnu proporciju.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Izaberi tačnu proporciju.",
    "math": "MN∥BC",
    "kind": "choice",
    "choices": [
@@ -7426,12 +7426,12 @@
   },
   {
    "id": "8-4c",
-   "prompt": "Odredi MN.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi MN u cm. Upiši samo broj.",
    "math": "MN∥BC, AM:AB=2:5, BC=20 cm",
    "kind": "input",
    "answer": "8",
    "hint": "Ista razmera važi za MN i BC.",
-   "solution": "MN/20=2/5, pa je MN=8 cm.",
+   "solution": "[[frac:MN|20]]=[[frac:2|5]], pa je 5·MN=40 i MN=8 cm.",
    "level": "advanced",
    "skill": "Talesova teorema",
    "diagram": {
@@ -7451,12 +7451,12 @@
   },
   {
    "id": "8-4d",
-   "prompt": "Odredi AN.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi AN.",
    "math": "MN∥BC, AM=5, AB=8, AC=16",
    "kind": "input",
    "answer": "10",
    "hint": "AM/AB=AN/AC.",
-   "solution": "5/8=AN/16, pa je AN=10.",
+   "solution": "[[frac:5|8]]=[[frac:AN|16]], pa je AN=10.",
    "level": "medium",
    "skill": "Talesova teorema",
    "diagram": {
@@ -7478,7 +7478,7 @@
   },
   {
    "id": "8-4e",
-   "prompt": "Odredi razmeru.",
+   "prompt": "Tačka M je između A i B. Odredi razmeru AM:AB.",
    "math": "MN∥BC, AM=6, MB=3",
    "kind": "choice",
    "choices": [
@@ -7539,7 +7539,7 @@
   },
   {
    "id": "8-4g",
-   "prompt": "Odredi OD.",
+   "prompt": "Tačke A i C leže na prvom kraku ugla s temenom O, a B i D na drugom. A je između O i C, a B između O i D. Odredi OD.",
    "math": "AB∥CD, OA=3, OC=9, OB=4",
    "kind": "input",
    "answer": "12",
@@ -7602,7 +7602,7 @@
   {
    "id": "8-4i",
    "prompt": "Odredi OD.",
-   "math": "AB∥CD, dijagonale seku u O; AO=3, OC=6, BO=4",
+   "math": "ABCD je trapez, AB∥CD i dijagonale se seku u O; AO=3, OC=6, BO=4",
    "kind": "input",
    "answer": "8",
    "hint": "U trapezu važi AO:OC=BO:OD.",
@@ -7632,7 +7632,7 @@
   },
   {
    "id": "8-4j",
-   "prompt": "Izaberi tačnu proporciju.",
+   "prompt": "Tačke A i C su na jednom kraku ugla s temenom O, a B i D na drugom. A je između O i C, a B između O i D. Izaberi tačnu proporciju.",
    "math": "AB∥CD",
    "kind": "choice",
    "choices": [
@@ -7679,12 +7679,6 @@
    "taskType": "konstrukcijski-postupak",
    "errorCategory": "method",
    "practiceOnly": true,
-   "diagram": {
-    "type": "tales",
-    "variant": "division",
-    "orientation": 0,
-    "labels": {}
-   },
    "lesson": "talesova-teorema",
    "area": "slicnost",
    "sources": [
@@ -7729,12 +7723,12 @@
   },
   {
    "id": "sw-tales-remaining-0",
-   "prompt": "Odredi NC.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi NC.",
    "math": "MN∥BC, AM=2, AB=4, AC=8",
    "kind": "input",
    "answer": "4",
    "hint": "Odredi AN, pa ga oduzmi od AC.",
-   "solution": "AN=AC·AM:AB=4; NC=4.",
+   "solution": "Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=8·2:4=4. Oduzmi AN od AC: NC=8−4=4.",
    "level": "medium",
    "skill": "Talesova teorema",
    "taskType": "tales-remaining",
@@ -7763,12 +7757,12 @@
   },
   {
    "id": "sw-tales-remaining-1",
-   "prompt": "Odredi NC.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi NC.",
    "math": "MN∥BC, AM=3, AB=6, AC=12",
    "kind": "input",
    "answer": "6",
    "hint": "Odredi AN, pa ga oduzmi od AC.",
-   "solution": "AN=AC·AM:AB=6; NC=6.",
+   "solution": "Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=12·3:6=6. Oduzmi AN od AC: NC=12−6=6.",
    "level": "medium",
    "skill": "Talesova teorema",
    "taskType": "tales-remaining",
@@ -7796,12 +7790,12 @@
   },
   {
    "id": "sw-tales-remaining-2",
-   "prompt": "Odredi NC.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi NC.",
    "math": "MN∥BC, AM=4, AB=8, AC=16",
    "kind": "input",
    "answer": "8",
    "hint": "Odredi AN, pa ga oduzmi od AC.",
-   "solution": "AN=AC·AM:AB=8; NC=8.",
+   "solution": "Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=16·4:8=8. Oduzmi AN od AC: NC=16−8=8.",
    "level": "medium",
    "skill": "Talesova teorema",
    "taskType": "tales-remaining",
@@ -7829,12 +7823,12 @@
   },
   {
    "id": "sw-tales-remaining-3",
-   "prompt": "Odredi NC.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi NC.",
    "math": "MN∥BC, AM=5, AB=10, AC=20",
    "kind": "input",
    "answer": "10",
    "hint": "Odredi AN, pa ga oduzmi od AC.",
-   "solution": "AN=AC·AM:AB=10; NC=10.",
+   "solution": "Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=20·5:10=10. Oduzmi AN od AC: NC=20−10=10.",
    "level": "medium",
    "skill": "Talesova teorema",
    "taskType": "tales-remaining",
@@ -7862,12 +7856,12 @@
   },
   {
    "id": "sw-tales-remaining-4",
-   "prompt": "Odredi NC.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi NC.",
    "math": "MN∥BC, AM=6, AB=12, AC=24",
    "kind": "input",
    "answer": "12",
    "hint": "Odredi AN, pa ga oduzmi od AC.",
-   "solution": "AN=AC·AM:AB=12; NC=12.",
+   "solution": "Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=24·6:12=12. Oduzmi AN od AC: NC=24−12=12.",
    "level": "medium",
    "skill": "Talesova teorema",
    "taskType": "tales-remaining",
@@ -7895,12 +7889,12 @@
   },
   {
    "id": "sw-tales-remaining-5",
-   "prompt": "Odredi NC.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi NC.",
    "math": "MN∥BC, AM=7, AB=14, AC=28",
    "kind": "input",
    "answer": "14",
    "hint": "Odredi AN, pa ga oduzmi od AC.",
-   "solution": "AN=AC·AM:AB=14; NC=14.",
+   "solution": "Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=28·7:14=14. Oduzmi AN od AC: NC=28−14=14.",
    "level": "medium",
    "skill": "Talesova teorema",
    "taskType": "tales-remaining",
@@ -10438,7 +10432,7 @@
   {
    "id": "t8-2",
    "prompt": "Koji par je nesamerljiv?",
-   "math": "",
+   "math": "a>0",
    "kind": "choice",
    "choices": [
     "4 cm i 10 cm",
@@ -10447,7 +10441,7 @@
    ],
    "answer": "a i a√5",
    "hint": "Traži iracionalnu razmeru.",
-   "solution": "Razmera 1/√5 je iracionalna.",
+   "solution": "Razmera [[frac:1|√5]] je iracionalna.",
    "level": "medium",
    "skill": "Samerljive duži",
    "lessonId": "samerljive-duzi",
@@ -10478,12 +10472,12 @@
   },
   {
    "id": "t8-4",
-   "prompt": "Odredi AN.",
+   "prompt": "U trouglu ABC su M između A i B i N između A i C. Odredi AN.",
    "math": "MN∥BC, AM=6, AB=9, AC=15",
    "kind": "input",
    "answer": "10",
-   "hint": "AM/AB=AN/AC.",
-   "solution": "6/9=AN/15, pa je AN=10.",
+   "hint": "Uporedi odgovarajuće odsečke na dva kraka.",
+   "solution": "[[frac:6|9]]=[[frac:AN|15]], pa je AN=10.",
    "level": "medium",
    "skill": "Talesova teorema",
    "lessonId": "talesova-teorema",

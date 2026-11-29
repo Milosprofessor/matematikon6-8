@@ -919,10 +919,10 @@ export const learningByLesson:Record<string,LessonLearning> = {
     ],
     "steps": [
       "Označi pravi ugao, hipotenuzu i potrebnu visinu; uskladi jedinice.",
-      "Za katetu oduzmi kvadrate, za hipotenuzu ih saberi, pa uzmi pozitivan koren."
+      "Počni od a²+b²=c²: zameni dužine, izračunaj kvadrate, pa reši jednačinu i uzmi pozitivan koren."
     ],
     "why": "Osnovica i odgovarajuća visina određuju površinu; ista stranica ne predstavlja uvek i visinu.",
-    "caution": "Koren zbira uglavnom nije zbir korena; površinu izrazi kvadratnom jedinicom.",
+    "caution": "Za dva pozitivna broja kvadratni koren zbira manji je od zbira njihovih kvadratnih korena. Ako je jedan broj nula, tada su izrazi jednaki. Površinu izrazi kvadratnom jedinicom.",
     "extraFormulas": [
       "a²+b²=c²",
       "P_trougla=[[frac:ah_a|2]]",

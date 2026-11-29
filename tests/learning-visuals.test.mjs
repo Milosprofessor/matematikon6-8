@@ -18,8 +18,29 @@ const parallel=(a,b,c,d)=>Math.abs((b[0]-a[0])*(d[1]-c[1])-(b[1]-a[1])*(d[0]-c[0
 test('svih 86 aktivnih lekcija imaju objašnjen cilj, postupak, razlog i čestu grešku u oba pisma',()=>{
  assert.equal(all.filter(x=>!/^s[678]-/.test(x.lesson.id)).length,86);for(const {lesson:l} of all){const content=learningByLesson[l.id];assert.ok(content?.idea.length&&content.steps.length&&content.why&&content.caution,l.id);for(const script of ['latn','cyrl']){const html=render(LessonLearningContent,{lesson:l},script);assert.doesNotMatch(html,/\[\[(?:frac|sqrt):|NaN|undefined/);assert.doesNotMatch(html,/sourcePages|Udžbenik|Operativni plan/);assert.match(html,/learning-compact/);}}
 });
+// Ovi tekstualni detalji su ciljano ispravljeni u Fazi 2C. ID, redosled, ključ, nivo i izbori ostaju zaštićeni.
+const grade8AuditFields={
+ '8r-3':['prompt', 'hint', 'solution'],
+ '8r-4':['prompt', 'math', 'hint', 'solution'],
+ 'sw-r7-area-0':['prompt'],
+ 'sw-r7-error-0':['solution'],
+ 'sw-r7-triangle-0':['prompt'],
+ 'sw-r7-perimeter-0':['prompt'],
+ '8-1i':['prompt'],
+ 'sw-ratio-total-0':['prompt'],
+ '8-2a':['math', 'solution'],
+ '8-2b':['solution'],
+ '8-2h':['prompt'],
+ '8-3h':['prompt', 'hint'],
+ '8-4b':['prompt'],
+ '8-4a':['prompt', 'solution'],
+ '8-4g':['prompt'],
+ '8-4j':['prompt'],
+ 'sw-tales-remaining-0':['prompt', 'solution'],
+ '8-4i':['math']
+};
 test('zadaci čuvaju ID, nivo i tok rada uz dokumentovane matematičke ispravke audita',()=>{
- let count=0;for(const original of fixture){const current=all.find(x=>x.grade.id===original.grade&&x.lesson.id===original.lessonId);if(!current)continue;const tasks=lessonWorkTasks(current.lesson.id,tasksForLesson(current.lesson.id,current.lesson.tasks));assert.deepEqual(tasks.map(t=>t.id),original.tasks.map(t=>t.id));for(let i=0;i<10;i++){const expected=original.tasks[i],actual=tasks[i];for(const key of Object.keys(expected)){if(expected.id==='o8-pro-3'&&['math','hint','solution'].includes(key))continue;assert.deepEqual(actual[key],expected[key],expected.id+'/'+key);}count++;}}assert.equal(count,590);
+ let count=0;for(const original of fixture){const current=all.find(x=>x.grade.id===original.grade&&x.lesson.id===original.lessonId);if(!current)continue;const tasks=lessonWorkTasks(current.lesson.id,tasksForLesson(current.lesson.id,current.lesson.tasks));assert.deepEqual(tasks.map(t=>t.id),original.tasks.map(t=>t.id));for(let i=0;i<10;i++){const expected=original.tasks[i],actual=tasks[i];for(const key of Object.keys(expected)){if(grade8AuditFields[expected.id]?.includes(key))continue;if(expected.id==='o8-pro-3'&&['math','hint','solution'].includes(key))continue;assert.deepEqual(actual[key],expected[key],expected.id+'/'+key);}count++;}}assert.equal(count,590);
 });
 test('objašnjenja i vizuelizacije 7. razreda ne uvode koren pre lekcije o korenu',()=>{
  const g=grades.find(g=>g.id===7),lessons=g.areas.flatMap(a=>a.lessons),at=lessons.findIndex(l=>l.id==='kvadratni-koren');for(const l of lessons.slice(0,at)){const c=learningByLesson[l.id];assert.doesNotMatch(JSON.stringify([c.aim,c.idea,c.steps,c.why,c.caution,c.extraFormulas,lessonVisuals(l.id)]),/koren|sqrt:|√/i,l.id);}
@@ -64,7 +85,7 @@ test('nove lekcije ostaju na 10 zadataka, a podaci učenika i algoritam znanja o
 });
 test('baza čuva redosled i crteže uz nezavisno testirane ispravke audita faze 1',()=>{
  const protectedData=all.filter(({lesson:l})=>["september","october"].includes(l.month)).map(({grade:g,area:a,lesson:l})=>({grade:g.id,area:a.id,month:l.month??a.month??'september',id:l.id,pool:tasksForLesson(l.id,l.tasks).filter(t=>!t.id.startsWith('dop-')),work:lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)),visuals:lessonVisuals(l.id)}));
- assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'fcc190fd8e60e736d0e00c825b9c38db353d65d2482617b2d9ac1245c6bfd596');
+ assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'baea2aecc6e9ae48c6e93f358e68e01fcf49741423362f4b58c986585f924ff2');
 });
 test('proporcionalnost i grafik prikazuju podatke i uslove stvarnih kartica',()=>{
  const work=id=>{const {lesson:l}=all.find(x=>x.lesson.id===id);return new Map(lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)).map(t=>[t.id,t]));};
@@ -233,4 +254,20 @@ test('recenzija Trougla: geometrijska podudarnost oznaka i oblika, stroge granic
  const iso=pool.find(t=>t.id==='o6-osu-3');assert.equal(iso.diagram.labels.c,'c');const [,b,c]=measured(iso);close(b,c);
  for(const t of pool.filter(t=>t.id.startsWith('ow-sideangle-combine-'))){const [a,b,c]=measured(t);close(b-a,15);assert.ok(c>b&&b>a);}
  const ineq=lesson('nejednakost-trougla');assert.match(ineq.intro,/ako i samo ako/);assert.equal(tasksForLesson(ineq.id,ineq.tasks).find(t=>t.id==='o6-nt-2').diagram,undefined);
+});
+
+
+test('recenzija 8. razreda: uslovi Pitagore i Talesa su na kartici, konstrukcija ne otkriva odgovor',()=>{
+ const lesson=id=>all.find(x=>x.lesson.id===id).lesson;
+ const tasks=id=>{const l=lesson(id);return new Map(lessonWorkTasks(id,tasksForLesson(id,l.tasks)).map(t=>[t.id,t]));};
+ const recap=lesson('kratko-obnavljanje-7');
+ assert.match(recap.solved.steps[0],/a²\+b²=c²/);
+ const r=tasks(recap.id);
+ assert.match(r.get('8r-3').solution,/frac:8·5\|2/);
+ assert.match(r.get('8r-4').solution,/^a²\+b²=c².*5²\+12²=c²/);
+ assert.match(r.get('sw-r7-error-0').solution,/kvadrat desne je 25/);
+ const t=tasks('talesova-teorema');
+ assert.match(t.get('8-4a').prompt,/M između A i B i N između A i C/);
+ assert.match(t.get('8-4j').prompt,/A je između O i C, a B između O i D/);
+ assert.equal(t.get('8-4k').diagram,undefined);
 });
