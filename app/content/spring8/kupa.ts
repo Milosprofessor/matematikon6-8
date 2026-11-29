@@ -22,7 +22,7 @@ export default unit({
   ],
   "worked": [
     {
-      "question": "Poluprečnik je 3 cm, H=4 cm. Nađi ukupnu površinu.",
+      "question": "Prava kružna kupa ima poluprečnik osnove 3 cm i visinu H=4 cm. Odredi ukupnu površinu.",
       "steps": [
         "a²+b²=c². Katete su r i H, pa s²=9+16=25 i s=5 cm.",
         "P=πr²+πrs=9π+15π=24π cm²."
@@ -45,7 +45,7 @@ export default unit({
   ]
 }, [
   ["Koji oblik nastaje razvijanjem omotača prave kružne kupe?",["Kružni isečak","Pravougaonik","Ceo krug"],"Raseci omotač po jednoj izvodnici.","Ivice reza idu od vrha do krajeva luka. Čine dva poluprečnika isečka."],
-  ["Koji element opisuje hipotenuza rotirajućeg trougla dok obilazi osu?",["Omotač","Osnovu","Visinu"],"Prati krajeve hipotenuze.","Jedan kraj miruje u vrhu, a drugi opisuje kružnicu osnove. Duž između njih prelazi preko omotača."],
+  ["Pravougli trougao rotira oko jedne katete. Koji deo kupe opisuje hipotenuza pri punom obrtu?",["Omotač","Osnovu","Visinu"],"Prati krajeve hipotenuze.","Jedan kraj miruje u vrhu, a drugi opisuje kružnicu osnove. Duž između njih prelazi preko omotača."],
   ["Ako je r=6 cm, dužina luka u mreži u cm, tačno?","12π","Luk prati celu ivicu osnove.","O=2πr=12π cm."],
   ["Kupa sa r=2 cm i s=7 cm ima omotač u cm², tačno?","14π","Pomnoži r, s i π.","M=πrs=14π cm²."],
   ["Izvodnica je 10 cm, r=6 cm. Nađi H u cm.","8","Prepolovi osni presek.","Katete polovine osnog preseka su r i H, hipotenuza s. r²+H²=s²; 6²+H²=10²; 36+H²=100; H²=100−36=64. Kako je H>0, H=8 cm."],
@@ -59,6 +59,6 @@ export default unit({
   ["Omotač ima luk 8π cm i poluprečnik isečka 12 cm. Ugao isečka u stepenima?","120","Uporedi luk sa obimom celog kruga.","Pun obim je 24π cm. Luk je trećina, pa je ugao 120°."],
   ["Ako je visina kupe 9 cm, a osnova 12 cm², kolika je zapremina u cm³?","36","Površina osnove je već data.","V=B·H:3=12·9:3=36 cm³."],
   ["Kupa ima omotač 40π cm² i izvodnicu 10 cm. Prečnik osnove u cm?","8","Iz omotača izračunaj r.","M=πrs daje r=4 cm, pa je d=8 cm."],
-  ["Peščana kupa ima r=3 m i H=2 m. Tačna površina tla koju bi pokrio taj pesak u sloju debljine 0,5 m u m²?","12π","Ukupna zapremina ostaje ista.","V=π·9·2:3=6π m³. Za sloj visine 0,5 m važi B=6π:0,5=12π m²."]
+  ["Peščana kupa ima r=3 m i H=2 m. Koliku površinu u m² tačno pokriva isti pesak u ravnomernom sloju debljine 0,5 m, ako je zapremina peska očuvana?","12π","Ukupna zapremina ostaje ista.","V=π·9·2:3=6π m³. Za sloj visine 0,5 m važi B=6π:0,5=12π m²."]
 ], ["mreža","rotacija","luk","omotač","visina","zapremina","površina","poređenje","isečak","izvodnica"],
   ["Kupa ima površinu osnove 49π cm² i H=6 cm. Zapremina u cm³, tačno?","98π","Površina osnove već je izračunata.","V=B·H:3=49π·6:3=98π cm³."]);

@@ -6,7 +6,7 @@ here=pathlib.Path(__file__).resolve().parent
 root=here.parents[2]
 d=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 area=sys.argv[1] if len(sys.argv)>1 else 'slicnost'
-last={'slicnost':'slicnost-pravougli','tacka-prava-ravan':'poliedar','linearne-jednacine':'slozene-nejednacine'}[area]
+last={'slicnost':'slicnost-pravougli','tacka-prava-ravan':'poliedar','linearne-jednacine':'slozene-nejednacine','prizma':'prizma-zapremina','piramida':'piramida-elementi'}[area]
 pool={t['id']:t for t in d['bank'] if 'test:'+area in t['sources']}
 assert len(pool)==10
 key='matematikon68-progress-v1-8'

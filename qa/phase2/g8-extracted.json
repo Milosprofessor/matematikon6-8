@@ -4144,7 +4144,7 @@
      ]
     },
     {
-     "question": "Akvarijum ima unutrašnji prečnik 4 dm i visinu vode 5 dm. Koliko litara vode ima?",
+     "question": "Uspravan akvarijum u obliku valjka ima unutrašnji prečnik 4 dm. Voda je duboka 5 dm. Koliko litara vode ima?",
      "steps": [
       "Poluprečnik je 2 dm. Zapremina vode V=πr²H=20π dm³.",
       "Kako je 1 dm³=1 l, tačno je 20π l. Uz π≈3,14 dobijaš približno 62,8 l."
@@ -4260,7 +4260,7 @@
    ],
    "worked": [
     {
-     "question": "Poluprečnik je 3 cm, H=4 cm. Nađi ukupnu površinu.",
+     "question": "Prava kružna kupa ima poluprečnik osnove 3 cm i visinu H=4 cm. Odredi ukupnu površinu.",
      "steps": [
       "a²+b²=c². Katete su r i H, pa s²=9+16=25 i s=5 cm.",
       "P=πr²+πrs=9π+15π=24π cm²."
@@ -4282,7 +4282,7 @@
     }
    ],
    "solved": {
-    "question": "Poluprečnik je 3 cm, H=4 cm. Nađi ukupnu površinu.",
+    "question": "Prava kružna kupa ima poluprečnik osnove 3 cm i visinu H=4 cm. Odredi ukupnu površinu.",
     "steps": [
      "a²+b²=c². Katete su r i H, pa s²=9+16=25 i s=5 cm.",
      "P=πr²+πrs=9π+15π=24π cm²."
@@ -4404,7 +4404,7 @@
      ]
     },
     {
-     "question": "Koliko zapremine zauzima polulopta prečnika 12 dm?",
+     "question": "Kolika je zapremina polulopte prečnika 12 dm?",
      "steps": [
       "Poluprečnik je 6 dm. V cele lopte je 4π·216:3=288π dm³.",
       "Polulopta zauzima polovinu, odnosno 144π dm³."
@@ -22566,7 +22566,7 @@
    "prompt": "Šta je omotač valjka posle razvijanja?",
    "math": "",
    "hint": "Prati dve kružne ivice pri odmotavanju.",
-   "solution": "Obe se razvijaju u jednake paralelne duži dužine 2πr.",
+   "solution": "Dve kružne ivice omotača razviju se u paralelne duži dužine 2πr. Preostale dve stranice imaju dužinu H.",
    "kind": "choice",
    "answer": "Pravougaonik",
    "choices": [
@@ -22640,7 +22640,7 @@
    "id": "s8-valjak-6",
    "skill": "Valjak od rotacije do mreže i zapremine",
    "level": "medium",
-   "prompt": "Cev unutrašnjeg poluprečnika 3 dm duga je 2 dm. Koliko litara stane, tačno?",
+   "prompt": "Unutrašnjost posude je valjak poluprečnika 3 dm i visine 2 dm. Koliko litara tečnosti tačno staje?",
    "math": "",
    "hint": "Za zapreminu koristi unutrašnje mere.",
    "solution": "V=πr²H=9π·2=18π dm³=18π l.",
@@ -22784,7 +22784,7 @@
    "id": "s8-valjak-16",
    "skill": "Valjak od rotacije do mreže i zapremine",
    "level": "advanced",
-   "prompt": "Voda iz punog valjka poluprečnika 2 dm i visine 9 dm preliva se u valjak poluprečnika 3 dm. Nivo vode u dm ako ništa ne iscuri?",
+   "prompt": "Voda iz punog valjka poluprečnika 2 dm i visine 9 dm prespe se u praznu uspravnu posudu oblika valjka, poluprečnika 3 dm. Bez gubitka i prelivanja, kolika je visina vode u dm?",
    "math": "",
    "hint": "Zapremina vode se čuva.",
    "solution": "Prvi valjak sadrži 36π dm³. U drugom je B=9π dm², pa H=36π:(9π)=4 dm.",
@@ -22825,7 +22825,7 @@
    "id": "s8-kupa-2",
    "skill": "Kupa, izvodnica i kružni isečak",
    "level": "basic",
-   "prompt": "Koji element opisuje hipotenuza rotirajućeg trougla dok obilazi osu?",
+   "prompt": "Pravougli trougao rotira oko jedne katete. Koji deo kupe opisuje hipotenuza pri punom obrtu?",
    "math": "",
    "hint": "Prati krajeve hipotenuze.",
    "solution": "Jedan kraj miruje u vrhu, a drugi opisuje kružnicu osnove. Duž između njih prelazi preko omotača.",
@@ -23046,7 +23046,7 @@
    "id": "s8-kupa-16",
    "skill": "Kupa, izvodnica i kružni isečak",
    "level": "advanced",
-   "prompt": "Peščana kupa ima r=3 m i H=2 m. Tačna površina tla koju bi pokrio taj pesak u sloju debljine 0,5 m u m²?",
+   "prompt": "Peščana kupa ima r=3 m i H=2 m. Koliku površinu u m² tačno pokriva isti pesak u ravnomernom sloju debljine 0,5 m, ako je zapremina peska očuvana?",
    "math": "",
    "hint": "Ukupna zapremina ostaje ista.",
    "solution": "V=π·9·2:3=6π m³. Za sloj visine 0,5 m važi B=6π:0,5=12π m².",
@@ -23200,7 +23200,7 @@
    "id": "s8-lopta-8",
    "skill": "Lopta, sfera i ravni preseci",
    "level": "medium",
-   "prompt": "Ravan je 12 cm od centra, R=13 cm. Poluprečnik preseka u cm?",
+   "prompt": "Lopta ima poluprečnik R=13 cm, a ravan je 12 cm udaljena od njenog centra. Koliki je poluprečnik preseka u cm?",
    "math": "",
    "hint": "Spoji centar lopte sa tačkom na ivici preseka.",
    "solution": "Katete su rastojanje d i poluprečnik preseka ρ, hipotenuza R. d²+ρ²=R²; 12²+ρ²=13²; 144+ρ²=169; ρ²=169−144=25. Kako je ρ>0, ρ=5 cm.",
@@ -23313,7 +23313,7 @@
    "id": "s8-lopta-16",
    "skill": "Lopta, sfera i ravni preseci",
    "level": "advanced",
-   "prompt": "Voda sasvim prekrije punu kuglu poluprečnika 3 dm u uspravnom valjku sa B=12π dm². Porast nivoa u dm bez prelivanja?",
+   "prompt": "Puna kugla poluprečnika 3 dm potpuno je uronjena u vodu u uspravnom valjku čija osnova ima površinu 12π dm². Za koliko dm poraste nivo vode ako se voda nije prelila?",
    "math": "",
    "hint": "Istisnuta zapremina jednaka je zapremini kugle.",
    "solution": "Kugla zauzima 4π·27:3=36π dm³. Porast je 36π:(12π)=3 dm.",
@@ -23449,7 +23449,7 @@
    "id": "s8-tela-7",
    "skill": "Pet tela, složeni oblici i merne jedinice",
    "level": "medium",
-   "prompt": "Dve kocke ivice 2 cm spojene su celim stranama. Spoljašnja površina u cm²?",
+   "prompt": "Dve kocke ivice 2 cm dodiruju se celom jednom stranom, bez preklapanja zapremina. Kolika je ukupna spoljašnja površina u cm²?",
    "math": "",
    "hint": "Obe dodirne strane su skrivene.",
    "solution": "Zbir površina je 48 cm². Oduzmi 2·4=8 cm² da dobiješ 40 cm².",
@@ -23598,7 +23598,7 @@
    "id": "s8-godina-4",
    "skill": "Godišnja sistematizacija i istraživanje ambalaže",
    "level": "basic",
-   "prompt": "U planu merenja mase i zapremine čime meriš kapacitet?",
+   "prompt": "Kojim instrumentom meriš zapreminu tečnosti koja staje u datu posudu?",
    "math": "",
    "hint": "Odaberi spravu sa odgovarajućim jedinicama.",
    "solution": "Podeoci u ml ili l omogućavaju očitavanje zapremine.",
@@ -23788,7 +23788,7 @@
    "id": "s8-tela-16",
    "skill": "Pet tela, složeni oblici i merne jedinice",
    "level": "advanced",
-   "prompt": "Kocka ivice 6 cm ima kroz celu visinu kružni otvor poluprečnika 1 cm. Koliki je koeficijent uz π u zapremini uklonjenog materijala u cm³?",
+   "prompt": "Kroz kocku ivice 6 cm izbušen je cilindričan otvor poluprečnika 1 cm. Osa otvora je normalna na osnovu, a otvor prolazi kroz celu visinu, bez sečenja bočnih strana. Upiši koeficijent uz π u zapremini uklonjenog materijala u cm³.",
    "math": "",
    "hint": "Izbušeni deo ima oblik valjka.",
    "solution": "Otvor ima osnovu π cm² i visinu 6 cm pa je uklonjeno 6π cm³.",
@@ -24482,7 +24482,7 @@
    "prompt": "Valjak r=2 dm i H=6 dm zatvoren je dvema poluloptama. Ukupna zapremina u dm³ kao koeficijent uz π?",
    "math": "",
    "hint": "Dve polulopte čine loptu.",
-   "solution": "Valjak ima 24π dm³, lopta 32π:3 dm³. Koeficijent je 24+32:3=104/3.",
+   "solution": "Valjak ima 24π dm³, lopta 32π:3 dm³. Koeficijent je 24+[[frac:32|3]]=[[frac:104|3]].",
    "kind": "input",
    "answer": "104/3",
    "taskType": "s8-tela-provera",
@@ -24520,7 +24520,7 @@
    "id": "s8-godina-12",
    "skill": "Godišnja sistematizacija i istraživanje ambalaže",
    "level": "medium",
-   "prompt": "Ako se dužine svih stranica kvadra uvećaju dva puta, zapremina raste koliko puta?",
+   "prompt": "Ako se sve tri dimenzije kvadra udvostruče, koliko puta se uveća njegova zapremina?",
    "math": "",
    "hint": "Posmatraj tri dimenzije.",
    "solution": "Svaki od tri činioca dobija faktor 2, zajedno 8.",
@@ -24816,7 +24816,7 @@
    "id": "s8-godisnja-8",
    "skill": "Završna provera osmog razreda",
    "level": "advanced",
-   "prompt": "Kocka ivice 8 cm uroni se potpuno u pravougaonu posudu unutrašnje osnove 16 cm puta 16 cm. Nivo poraste koliko cm?",
+   "prompt": "Kocka ivice 8 cm potpuno je uronjena u vodu u posudi oblika kvadra, unutrašnje osnove 16 cm puta 16 cm. Za koliko cm poraste nivo ako se voda ne prelije?",
    "math": "",
    "hint": "Istisnuta zapremina jednaka je zapremini kocke.",
    "solution": "V=512 cm³, B=256 cm². Visina sloja je 512:256=2 cm.",
@@ -25199,7 +25199,7 @@
    "prompt": "Koji je deo sata 24 minuta? Unesi razlomak.",
    "math": "",
    "hint": "Uporedi sa 60 minuta.",
-   "solution": "24/60 se skraćuje sa 12 na 2/5.",
+   "solution": "Sat ima 60 minuta: [[frac:24|60]]=[[frac:2|5]] skraćivanjem sa 12.",
    "kind": "input",
    "answer": "2/5",
    "lessonId": "q-zapisi",
@@ -25560,10 +25560,10 @@
    "id": "s8-simB-3",
    "skill": "Autorski probni test B",
    "level": "basic",
-   "prompt": "Broj 0,375 zapiši kao skraćen razlomak.",
+   "prompt": "Broj 0,375 zapiši kao nesvodljiv razlomak.",
    "math": "",
    "hint": "Polazi od hiljaditih delova.",
-   "solution": "375/1000 podeljeno sa 125 u brojiocu i imeniocu daje 3/8.",
+   "solution": "Podeli brojilac i imenilac razlomka [[frac:375|1000]] sa 125. Dobijaš [[frac:3|8]].",
    "kind": "input",
    "answer": "3/8",
    "lessonId": "q-zapisi",
@@ -25722,7 +25722,7 @@
    "prompt": "Lopta prečnika 4 dm zauzima koliko dm³? Unesi koeficijent uz π.",
    "math": "",
    "hint": "Poluprečnik je 2 dm.",
-   "solution": "V=4π·8:3. Koeficijent je 32/3.",
+   "solution": "V=[[frac:4·π·8|3]]=[[frac:32|3]]π dm³. Koeficijent je [[frac:32|3]].",
    "kind": "input",
    "answer": "32/3",
    "lessonId": "s8-lopta",
@@ -25927,7 +25927,7 @@
    "prompt": "Od trake duge 2 m odsečeno je 3/4 m. Koliko metara ostaje?",
    "math": "",
    "hint": "Zapiši obe dužine u četvrtinama.",
-   "solution": "2=8/4. Preostaje 5/4 m=1,25 m.",
+   "solution": "2=[[frac:8|4]]. Preostaje [[frac:8|4]]−[[frac:3|4]]=[[frac:5|4]] m, odnosno 1,25 m.",
    "kind": "input",
    "answer": "1,25",
    "lessonId": "q-zapisi",

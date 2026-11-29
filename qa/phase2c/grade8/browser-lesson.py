@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[3]
 data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 bank={t['id']:t for t in data['bank']}
-lessons=data['lessons'][:34]
+lessons=data['lessons']
 if len(sys.argv)>1:
     lessons=[l for l in lessons if l['id'] in sys.argv[1:]]
     assert lessons,sys.argv
@@ -82,6 +82,32 @@ with sync_playwright() as pw:
                     lab.get_by_role('combobox',name='Metoda').select_option('eliminacija')
                     for _ in range(2):click(lab.get_by_role('button',name='Sledeći korak'))
                     assert 'Tačan par je (3; 1)' in lab.inner_text()
+            if l['id'] in ('s8-valjak','s8-kupa','s8-lopta'):
+                lab=section.locator('section.e8-lab')
+                model=lab.get_by_role('img',name='Prostorni model prema izabranim dimenzijama')
+                options=lab.get_by_role('combobox',name='Prikaz')
+                options.select_option('presek')
+                assert model.locator('polygon').count()>2
+                lab.get_by_role('heading',name='Trougao u ravni preseka').wait_for()
+                if l['id']=='s8-lopta':
+                    lab.get_by_role('slider',name='Poluprečnik (cm)',exact=True).fill('5')
+                    slider=lab.get_by_role('slider',name='Rastojanje ravni (% poluprečnika)')
+                    slider.fill('60')
+                    assert '4 cm' in lab.get_by_role('img',name='Katete su vodoravna i uspravna duž').text_content()
+                    click(lab.get_by_role('checkbox',name='Presek sfere (kružnica)'))
+                    assert 'Presek sfere je kružnica.' in lab.inner_text()
+                    slider.fill('100')
+                    assert 'Presek je jedna tačka.' in lab.inner_text()
+                else:
+                    options.select_option('mreža')
+                    assert lab.locator('svg[aria-label*="Mreža valjka"], svg[aria-label*="tangentna kružna osnova"]').count()==1
+                options.select_option('rotacija')
+                animation=lab.get_by_role('slider',name='Tok animacije (%)')
+                animation.fill('50');before=model.locator('polygon').last.get_attribute('points')
+                animation.fill('100')
+                assert before!=model.locator('polygon').last.get_attribute('points')
+                assert 'cm³' in lab.inner_text()
+
 
             assert not re.search(r'\[\[frac:|undefined|NaN',section.inner_text())
             if l['id'] in ('kratko-obnavljanje-7','prizma-mreza'):pythagoras(examples.inner_text())

@@ -22,7 +22,7 @@ const godisnja: Entry[] = [
   ["s8-zapremina","medium","Piramida nad osnovom od 45 cm² ima V=150 cm³. Visina u cm?","10","Pomnoži zapreminu sa tri.","H=3V:B=450:45=10 cm."],
   ["s8-model","medium","Dva sendviča i sok koštaju 570 dinara, jedan sendvič i sok 335. Cena soka u dinarima?","100","Oduzmi račune.","2x+y=570 i x+y=335 daju x=235 i y=100. Oba računa odgovaraju cenama."],
   ["s8-funkcija","advanced","Prava prolazi kroz (−2; 1) i (4; 10). Ordinata za x=8?","16","Nađi promenu po jedinici.","k=9:6=1,5. Od x=4 do 8 porast ordinate je 4·1,5=6. Ordinata je 16."],
-  ["s8-tela","advanced","Kocka ivice 8 cm uroni se potpuno u pravougaonu posudu unutrašnje osnove 16 cm puta 16 cm. Nivo poraste koliko cm?","2","Istisnuta zapremina jednaka je zapremini kocke.","V=512 cm³, B=256 cm². Visina sloja je 512:256=2 cm."]
+  ["s8-tela","advanced","Kocka ivice 8 cm potpuno je uronjena u vodu u posudi oblika kvadra, unutrašnje osnove 16 cm puta 16 cm. Za koliko cm poraste nivo ako se voda ne prelije?","2","Istisnuta zapremina jednaka je zapremini kocke.","V=512 cm³, B=256 cm². Visina sloja je 512:256=2 cm."]
 ];
 
 const problemska: Entry[] = [

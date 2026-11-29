@@ -27,10 +27,10 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 | Svođenje na linearnu jednačinu | 18 | 5 |
 | Linearne nejednačine | 26 | 1 |
 | Složenije linearne nejednačine | 15 | 2 |
-| Pojam, vrste i elementi prizme | 14 | 0 |
-| Mreža i površina prave prizme | 15 | 0 |
-| Zapremina prave prizme i primene | 16 | 0 |
-| Pojam i vrste piramide | 14 | 0 |
+| Pojam, vrste i elementi prizme | 14 | 4 |
+| Mreža i površina prave prizme | 15 | 3 |
+| Zapremina prave prizme i primene | 16 | 3 |
+| Pojam i vrste piramide | 14 | 10 |
 | Dijagonale, preseci i osnove pravih prizmi | 22 | 11 |
 | Visine, mreža i površina piramide | 21 | 10 |
 | Zapremina piramide | 19 | 8 |
@@ -38,7 +38,13 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 | Nula, znak i tok funkcije | 22 | 11 |
 | Sistemi linearnih jednačina | 23 | 12 |
 | Modelovanje sistemima | 22 | 11 |
-| **Ukupno** | **769 / 908** | **112** |
+| Valjak | 20 | 9 |
+| Kupa | 21 | 10 |
+| Lopta i sfera | 22 | 11 |
+| Geometrijska tela i merenje | 26 | 15 |
+| Godišnja sistematizacija | 18 | 7 |
+| Obnavljanje ranijih razreda u dijagnostici i simulacijama | 32 | 32 |
+| **Ukupno** | **908 / 908** | **216** |
 
 ## Matematički i metodički nalazi
 
@@ -92,11 +98,22 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 - Provereni su jedinstveno rešenje, paralelne i poklopljene prave, identitet, kontradikcija, uređeni par i tačan racionalan unos. U jednoj eliminaciji eksplicitno su dodati množioci i zamena u obe početne jednačine.
 - Modeli razlikuju račun od smislenog rešenja. Provereni su cene, broj predmeta, uzrast, učinak i maseni udeo. U laboratoriji provereni su konstantna nula, promena nagiba i odsečka, tabela, zadatak iz grafika i pet vrsta sistema. Na učeničkom ekranu prošle su četiri mini-provere i dve provere oblasti (24 kartice); rezultati i postupci su ostali posle osvežavanja.
 
+## Obrtna tela, sistematizacija i priprema za završni ispit
+
+- Valjak: unutrašnje mere, prečnik naspram poluprečnika, pravougaoni osni presek i razvijeni omotač. U zadacima pretakanja uslov su uspravne posude i očuvana zapremina. Razlikuju se tačni rezultati uz π i približni decimalni rezultati.
+- Kupa: rotacija pravouglog trougla oko katete, kružni isečak, sačuvan luk i izvodnica. Provereni su odnos zapremina 1:3 i površina sloja peska pri očuvanoj zapremini.
+- Lopta i sfera: veliki krug naspram kružnice, dodirna tačka, veza d²+ρ²=R² i kubni faktor zapremine. U prostornoj laboratoriji provereni su osni preseci, mreže, rotacije, presek sfere i granični slučaj tangentne ravni.
+- Završni zadaci: spojevi površina ne računaju se dvaput, a kod cilindričnog otvora navedeni su pravac i potpuni prolaz. Provereni su kvadratne/kubne jedinice, litri, razmera, modeli, sistematizacija, aritmetika i statistika iz ranijih razreda.
+- Dijagnostika i sve tri autorske simulacije rešene su kroz ekran učenika. U simulacijama su provereni tajmer, skriveni nagoveštaji, nastavak započetog rada nakon osvežavanja, tri zahteva za pola boda i sačuvani rezultat i postupak nakon predaje. Autorske simulacije nisu zvaničan ispit.
+
 ## Dokazi i ograničenja
 
-- Nezavisna provera: `python qa/phase2c/grade8/verify-uvod.py` (Fraction, celobrojni račun, SymPy). Uz `verify-slicnost.py`, `verify-prostor.py`, `verify-jednacine.py`, `verify-cvrsta-tela-uvod.py`, `verify-prizme-piramide.py` i `verify-funkcije-sistemi.py` obuhvata 769 ključeva, sve generisane varijante iz ovih lekcija i 112 stavki iz provera. Provereni su i teorija i prikazani primeri. Na učeničkom ekranu provere oblasti Sličnost, Tačka, prava i ravan i Linearne jednačine završene su sa po 10/10. Sva tri rezultata ostaju posle osvežavanja (`browser-slicnost-check.py`). Stavke iz godišnje provere i autorskih simulacija za ove lekcije proverene su matematički u banci, ne u celim tim proverama.
+- Osam skripti `verify-*.py` u `qa/phase2c/grade8` nezavisno proveravaju svih 908 ključeva: 876 stavki vezanih za 39 lekcija osmog razreda i 32 u obnavljanju ranijih razreda. Provereni su i teorija, razrađeni primeri i tri dodatna zahteva za po pola boda. U 216 jedinstvenih stavki postoji bar jedan redovni izvor provere.
+- Na lokalnom učeničkom ekranu svih pet ranijih provera oblasti prošlo je sa po 10/10. Prošle su i sve 23 prolećne provere (96 kartica), dijagnostika (10/10) i tri autorske simulacije (svaka 20/20, sa podstavkama). Rezultati ostaju posle osvežavanja. Skripte i pojedinačni dokazi su u `qa/phase2c/grade8`.
 - Lokalni Pages UI: `QA_CHROME=/putanja/do/chromium python qa/phase2c/grade8/browser-lesson.py`. Deset redovnih kartica po lekciji, na desktopu i u emulaciji dodira (1366×768 i 390×844). Provereni su pogrešan/tačan odgovor, nagoveštaj, postupak, razlomak, ćirilica, paralelnost i čuvanje napretka posle osvežavanja. Sintetički profili, bez učeničkih podataka. Nisu testirani fizički telefon, školska tabla ni čitač ekrana.
-- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Banka lekcija posle funkcija i sistema nije menjana i raniji sadržaj recenziranih lekcija nije menjan. Očuvani su ključevi i šema napretka.
-- Worker build, Pages build, 136/136 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
+- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Sve izmene su ograničene na osmi razred, njegove provere i QA. Očuvani su ključevi i šema napretka.
+- Worker build, Pages build, 137/137 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
 
-**Sledeće:** `s8-valjak`, zadatak `s8-valjak-1`. Ukupno u Fazi 2C: 2683/2822 zadatka i 128/133 lekcija. Preostaje 107 stavki za pet lekcija i 32 stavke iz ranijih razreda u dijagnostici i simulacijama.
+## Status Faze 2C
+
+**Završeno: svih 908 zadataka i svih 39 lekcija osmog razreda.** Zajedno sa šestim (919 zadataka, 45 lekcija) i sedmim (995 zadataka, 49 lekcija), Faza 2C obuhvata **2822/2822 zadatka i 133/133 lekcije**. Ovo je recenzija radne verzije, ne javna objava niti odluka o v1.0. Nacrt PR-a #6 ostaje na bazi Faze 1. Pre odluke o objavi potrebno je pregledati oba PR-a i proveriti ponašanje na stvarnoj školskoj tabli, telefonu i sa čitačem ekrana.

@@ -19,7 +19,7 @@ const dijagnoza: Entry[] = [
 const simA: Entry[] = [
   ["deljivost5","basic","Koliki je ostatak pri deljenju broja 137 sa 9?",["2","3","1","0"],"Nađi najveći višekratnik broja 9 do 137.","9·15=135 i 137−135=2."],
   ["q-zbir-razlika","basic","Termometar se pomerio od −6 do +5 stepeni. Porast u stepenima?","11","Izračunaj razliku krajnje i početne temperature.","5−(−6)=11."],
-  ["q-zapisi","basic","Koji je deo sata 24 minuta? Unesi razlomak.","2/5","Uporedi sa 60 minuta.","24/60 se skraćuje sa 12 na 2/5."],
+  ["q-zapisi","basic","Koji je deo sata 24 minuta? Unesi razlomak.","2/5","Uporedi sa 60 minuta.","Sat ima 60 minuta: [[frac:24|60]]=[[frac:2|5]] skraćivanjem sa 12."],
   ["s6-procenti","medium","Jakna je posle popusta od 20% plaćena 3600 dinara. Početna cena?","4500","Plaćeno je 80% cene.","0,8x=3600 daje x=4500 dinara."],
   ["svodjenje-jednacina","basic","Pet puta jedan broj umanjeno za 4 daje 31. Koji je broj?",["7","5","8","6"],"Napiši jednačinu.","5x−4=31 daje 5x=35 i x=7."],
   ["s8-funkcija","medium","Prava na grafiku ima nagib −2 i prolazi kroz (−1; 8). Odredi njen odsečak na y-osi.","6","Uvrsti koordinate.","U y=−2x+n zameni (x; y)=(−1; 8). Dobijaš 8=2+n, pa je n=6."],
@@ -42,7 +42,7 @@ const simA: Entry[] = [
 const simB: Entry[] = [
   ["deljivost5","basic","Najveći zajednički delilac brojeva 36 i 48?","12","Rastavi na proste činioce.","36=2²·3² i 48=2⁴·3. Zajednički deo je 2²·3=12."],
   ["q-zbir-razlika","basic","Izračunaj −8+3·4.",["4","−20","−4","20"],"Pomnoži pre sabiranja.","3·4=12 pa −8+12=4."],
-  ["q-zapisi","basic","Broj 0,375 zapiši kao skraćen razlomak.","3/8","Polazi od hiljaditih delova.","375/1000 podeljeno sa 125 u brojiocu i imeniocu daje 3/8."],
+  ["q-zapisi","basic","Broj 0,375 zapiši kao nesvodljiv razlomak.","3/8","Polazi od hiljaditih delova.","Podeli brojilac i imenilac razlomka [[frac:375|1000]] sa 125. Dobijaš [[frac:3|8]]."],
   ["s6-procenti","medium","Cena raste za 10% pa se nova cena smanjuje za 10%. Koliko dinara ostaje od početnih 900 dinara?","891","Drugi procenat ima novu osnovicu.","Posle rasta cena je 990, zatim opada za 99 na 891 dinar."],
   ["svodjenje-jednacina","basic","Reši 4(x+1)=28.","6","Prvo podeli obe strane sa četiri.","x+1=7 pa x=6."],
   ["s8-funkcija","medium","Dužina opruge je 9 cm bez tereta i 15 cm sa 3 kg. Uz linearnu zavisnost nađi dužinu za 5 kg u cm.","19","Pronađi izduženje po kilogramu.","(15−9):3=2 cm po kg. Dužina za 5 kg je 9+10=19 cm."],
@@ -51,7 +51,7 @@ const simB: Entry[] = [
   ["s7-uglovi","basic","Koliko stepeni iznosi zbir unutrašnjih uglova petougla?",["540","360","720","1080"],"Iz jednog temena podeli petougao na trouglove.","Tri trougla daju 3·180°=540°."],
   ["s8-piramida","basic","Piramida ima pet temena ukupno. Koliko stranica ima osnova?","4","Izdvoji jedno teme kao vrh.","Preostala četiri temena pripadaju četvorouglu."],
   ["s8-valjak","medium","Omotač valjka ima 72π cm², a r=4 cm. Visina u cm?","9","Koristi M=2πrH.","72π=8πH pa H=9 cm."],
-  ["s8-lopta","medium","Lopta prečnika 4 dm zauzima koliko dm³? Unesi koeficijent uz π.","32/3","Poluprečnik je 2 dm.","V=4π·8:3. Koeficijent je 32/3."],
+  ["s8-lopta","medium","Lopta prečnika 4 dm zauzima koliko dm³? Unesi koeficijent uz π.","32/3","Poluprečnik je 2 dm.","V=[[frac:4·π·8|3]]=[[frac:32|3]]π dm³. Koeficijent je [[frac:32|3]]."],
   ["s8-prizma","advanced","Dijagonala kvadra je 26 cm. Ivica visine je 24 cm, jedna ivica osnove 8 cm. Druga ivica osnove u cm?","6","Spusti prostornu dijagonalu na osnovu.","U dijagonalnom preseku katete su d i H, hipotenuza D. d²+H²=D²; d²+24²=26²; d²+576=676; d²=676−576=100. Kako je d>0, d=10 cm. U osnovi su katete a i b, hipotenuza d. a²+b²=d²; 8²+b²=10²; 64+b²=100; b²=100−64=36. Kako je b>0, b=6 cm."],
   ["s8-tela","basic","Pretvori 780 ml u litre.",["0,78","7,8","0,078","78"],"Hiljadu mililitara je litar.","780:1000=0,78 l."],
   ["s6-merenje","basic","Koliko cm² ima pravougaonik stranica 1 dm i 8 cm?","80","Svedi obe dužine na cm.","1 dm=10 cm. Površina je 10·8=80 cm²."],
@@ -65,7 +65,7 @@ const simB: Entry[] = [
 const simC: Entry[] = [
   ["deljivost5","basic","Koja najmanja cifra umesto zvezdice čini broj 4★2 deljivim sa 3?",["0","1","2","4"],"Proveri zbir cifara.","4+0+2=6 je deljivo sa 3, a 0 je najmanja cifra."],
   ["q-zbir-razlika","basic","Od broja −7 oduzmi broj −12.","5","Oduzimanje negativnog broja menja se u sabiranje.","−7−(−12)=−7+12=5."],
-  ["q-zapisi","basic","Od trake duge 2 m odsečeno je 3/4 m. Koliko metara ostaje?","1,25","Zapiši obe dužine u četvrtinama.","2=8/4. Preostaje 5/4 m=1,25 m."],
+  ["q-zapisi","basic","Od trake duge 2 m odsečeno je 3/4 m. Koliko metara ostaje?","1,25","Zapiši obe dužine u četvrtinama.","2=[[frac:8|4]]. Preostaje [[frac:8|4]]−[[frac:3|4]]=[[frac:5|4]] m, odnosno 1,25 m."],
   ["s6-procenti","medium","Roba od 1250 dinara poskupi na 1500 dinara. Procenat povećanja?","20","Uporedi razliku sa starom cenom.","Povećanje 250 podeljeno sa 1250 je 0,2 odnosno 20%."],
   ["svodjenje-jednacina","basic","Reši x:3+2=9.","21","Prvo izdvoji količnik.","x:3=7. Množenjem sa 3 dobijaš x=21."],
   ["s8-funkcija","medium","U tabeli su parovi (0; −4) i (2; 2). Nađi nulu te linearne funkcije.","4/3","Izračunaj nagib.","Nagib je 6:2=3. Pravilo y=3x−4 daje nulu x=[[frac:4|3]]."],

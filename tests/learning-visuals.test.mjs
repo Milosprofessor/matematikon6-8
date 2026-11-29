@@ -388,3 +388,11 @@ test('prolećne funkcije i sistemi: nagib iz dve tačke, nenegativan broj poziva
  assert.match(tasks('s8-znak').get('s8-znak-10').prompt,/najmanji nenegativan ceo broj/);
  assert.match(tasks('s8-model').get('s8-model-9').prompt,/masenim udelom/);
 });
+
+test('za završna tela zadatak navodi oblik posude i granice primenljivosti',()=>{
+ const task=(id,tid)=>{const {lesson:l}=all.find(x=>x.lesson.id===id);return [...tasksForLesson(id,l.tasks),...(l.areaQuestions??[])].find(t=>t.id===tid);};
+ assert.match(task('s8-valjak','s8-valjak-6').prompt,/Unutrašnjost posude je valjak/);
+ assert.match(task('s8-kupa','s8-kupa-2').prompt,/rotira oko jedne katete/);
+ assert.match(task('s8-lopta','s8-lopta-16').prompt,/potpuno je uronjena.*nije prelila/);
+ assert.match(task('s8-tela','s8-tela-16').prompt,/normalna na osnovu.*bez sečenja bočnih strana/);
+});
