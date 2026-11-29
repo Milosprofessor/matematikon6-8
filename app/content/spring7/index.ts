@@ -24,7 +24,7 @@ function area(id:string,title:string,lessons:Lesson[],previous:string):Area {
 }
 // The figure supplies the measurements for this task in both scripts.
 const measuredPlot=sinteza.tasks[6];
-measuredPlot.prompt="Parcela na slici je pravougaonik. Kolika je dužina njegove dijagonale u metrima?";
+measuredPlot.prompt="Parcela je pravougaonik sa stranicama 3 m i 4 m, kao na slici. Kolika je dužina njegove dijagonale u metrima?";
 measuredPlot.diagram={type:"pythagoras",variant:"rectangle",labels:{a:"3 m",b:"4 m",d:"?"}};
 export const spring7Areas=[
   area("geometrija","Mnogougao i značajne tačke",[uglovi,pravilni,povrsina,centri],"dijagonale-mnogougla"),

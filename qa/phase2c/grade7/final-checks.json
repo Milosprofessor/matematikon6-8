@@ -1,0 +1,177 @@
+[
+  {
+    "check": "s7-algebra",
+    "tasks": 13,
+    "score": 13,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-centri-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-cinioci-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-geometrija",
+    "tasks": 9,
+    "score": 9,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-godisnja",
+    "tasks": 10,
+    "score": 10,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-identiteti-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-isecci-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-izazov",
+    "tasks": 10,
+    "score": 10,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-jednacine-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-krug",
+    "tasks": 9,
+    "score": 9,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-kruznica-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-luk-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-monomi-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-podaci-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-polinomi-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-polugodiste",
+    "tasks": 10,
+    "score": 10,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-povrsina-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-pravilni-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-procena-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-proizvod-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-rotacija-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-sinteza-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-statistika",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-uglovi-mini",
+    "tasks": 3,
+    "score": 3,
+    "stored": true,
+    "solutions": true
+  },
+  {
+    "check": "s7-zavrsnica",
+    "tasks": 5,
+    "score": 5,
+    "stored": true,
+    "solutions": true
+  }
+]

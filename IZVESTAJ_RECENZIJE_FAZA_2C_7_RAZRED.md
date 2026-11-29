@@ -224,3 +224,15 @@ Pregledana su 104 zadatka i 18 urađenih primera: monomi 18, polinomi 16, proizv
 Za svaku od šest lekcija po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru. Provereni su ćirilica, obnavljanje napretka, razvijeni i faktorisani odgovori. Ostali zadaci provereni su u banci. Izvoz iz koda se poklapa sa svih 995 zapisa; postojeći ID-jevi i ključevi su sačuvani. Prošlo je svih 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zasebna regresija skladišta.
 
 Ukupno 867/995 zadataka i 42/49 lekcija. Sledeća je s7-kruznica, prvi zadatak s7-kruznica-1.
+
+## Krug, rotacija, obrada podataka i završna sistematizacija
+
+Provereno je preostalih 128 zadataka i 21 urađen primer: kružnica 18, obim i luk 18, površina i isečci 18, rotacija 20, obrada podataka 20, procena i greška 17, sistematizacija 17. Nezavisna provera obuhvata tačne izraze s π, ugao i dužinu luka, rotaciju oko proizvoljnog centra, ponderisani prosek, medijanu, granice greške i kombinovane zadatke. U s7-polugodiste-9 preciziran je raspored manjih polukrugova, u s7-podaci-8 prikazan je horizontalni razlomak srednje ocene, a s7-sinteza-7 ima opis poznatih stranica dostupan bez čitanja slike. Provereni izvoz ima iste ID-jeve, redosled i ključeve.
+
+Svih sedam lekcija prošlo je na desktopu i emuliranom dodiru, po 10 redovnih kartica, uz ćirilicu i obnavljanje napretka. Zasebno su kroz učenički ekran završene sve 25 prolećnih provera (17 mini-provera, pet provera oblasti i tri završne provere): ukupno 120 kartica sa tačnim rezultatom, prikazanim rešenjima i sačuvanim bodovima. U godišnjoj proveri testiran je i nastavak nakon osvežavanja. Dokazi su u qa/phase2c/grade7/final-checks.json. Ponovo su prošli svi računski skriptovi verify-*.py za sedmi razred, svih 129 programskih testova, Worker i Pages build, TypeScript, lint (nula grešaka, šest upozorenja) i regresija skladišta sa sintetičkim podacima.
+
+## Zaključak faze 2C za sedmi razred
+
+Sadržajna matematička i metodička recenzija sedmog razreda završena je: 995/995 jedinstvenih zadataka i 49/49 lekcija. Evidencija učeničkog toka postoji za svih 49 lekcija. Zajedno sa završenim šestim razredom to je 1.914 od 2.822 zadatka i 94 od 133 lekcije u sistematskoj recenziji. Osmi razred (908 zadataka i 39 lekcija) nije deo ovog završenog prolaza. Ako se zasebno odobri nastavak osmog, prva lekcija po banci je kratko-obnavljanje-7, prvi zadatak 8r-1.
+
+Nema spajanja grana, javne objave ili odluke da je platforma spremna za stabilan v1.0. Provera dodira je emulirana; fizički školski uređaj, čitač ekrana i rad sa učenicima nisu potvrdili nalaze. Za poseban prolaz ostaju ponašanje zajedničkog ocenjivača za zahtevani oblik/jedinicu, uporedivost rezultata provera različitog obuhvata i pedagoška raznovrsnost pojedinih generisanih porodica.
