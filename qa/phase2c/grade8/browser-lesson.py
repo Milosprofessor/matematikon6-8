@@ -5,9 +5,9 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[3]
 data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 bank={t['id']:t for t in data['bank']}
-lessons=data['lessons'][:5]
-if len(sys.argv)==2:
-    lessons=[l for l in lessons if l['id']==sys.argv[1]]
+lessons=data['lessons'][:9]
+if len(sys.argv)>1:
+    lessons=[l for l in lessons if l['id'] in sys.argv[1:]]
     assert lessons,sys.argv
 class Silent(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
@@ -45,7 +45,7 @@ with sync_playwright() as pw:
             if examples.get_attribute('open') is None:click(examples.locator('summary'))
             assert not re.search(r'\[\[frac:|undefined|NaN',section.inner_text())
             if l['id']=='kratko-obnavljanje-7':pythagoras(examples.inner_text())
-            if l['id'] in ('samerljive-duzi','talesova-teorema'):
+            if l['id'] in ('samerljive-duzi','talesova-teorema','stavovi-slicnosti','primene-slicnosti','slicnost-pravougli'):
                 assert examples.locator('.frac:visible').count()>=2
                 stacked(examples)
             for i,id in enumerate(l['work']):
@@ -69,6 +69,17 @@ with sync_playwright() as pw:
                         if id=='8-4g':assert abs(abs(z(a)-z(o))/abs(z(c)-z(o))-1/3)<1e-7
                     caption=card.locator('figcaption').inner_text()
                     assert 'OA:OC=OB:OD' not in caption
+                if id in ('o8-sp-1','o8-sp-2','sw-right-reverse-0'):
+                    svg=card.locator('.precise-diagram svg')
+                    pts=svg.locator('[data-vertex]').evaluate_all(
+                        "els=>Object.fromEntries(els.map(e=>[e.dataset.vertex,[+e.getAttribute('cx'),+e.getAttribute('cy')]]))")
+                    a,b,c,d=(complex(*pts[k]) for k in 'ABCD')
+                    assert abs(abs(c-d)**2-abs(a-d)*abs(b-d))<1e-7
+                    if id=='o8-sp-1':
+                        assert abs(abs(b-d)/abs(a-d)-4/25)<1e-7
+                        assert '10' not in svg.locator('text').all_text_contents()
+                if id=='8-7f':assert 'ravnom tlu' in card.inner_text()
+                if id=='8-7i':assert 'objekta koji model predstavlja' in card.inner_text()
                 if id in ('8r-3','8r-4','sw-r7-area-0','sw-r7-triangle-0','sw-r7-perimeter-0','8-1i','8-2h','8-4c'):
                     assert 'Upiši samo broj' in card.inner_text()
                 solution_check=i==0 or id in ('8r-3','8r-4','sw-r7-error-0','sw-r7-triangle-0','8-4a','8-4k') or '[[frac:' in t['solution']

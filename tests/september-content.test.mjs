@@ -116,7 +116,10 @@ test("8. razred ne koristi proporcije i stavove sličnosti pre njihove lekcije",
   const ratioTasks=ratio.tasks.filter(task=>["8-1a","8-1b"].includes(task.id));
   assert.ok(ratioTasks.every(task=>/skraćenu razmeru/i.test(task.prompt)),"ekvivalentna neskraćena razmera ne sme biti drugi tačan odgovor");
   const sss=tasksForLesson("stavovi-slicnosti",byId("stavovi-slicnosti").tasks).find(task=>task.id==="8-6h");
-  assert.equal(sss.math,"3:6=4:8=5:10","SSS primer mora koristiti stranice koje grade trougao");
+  assert.equal(sss.math,"Razmere tri para stranica: 3:6=4:8=5:10");
+  const [a,d,b,e,c,f]=sss.math.match(/\d+/g).map(Number);
+  assert.ok(a+b>c && d+e>f,"SSS primer mora koristiti stranice koje grade trougao");
+  assert.ok(a*e===b*d && a*f===c*d,"SSS mora imati tri jednake razmere");
 });
 
 test("tekst i crtež zadatka o indirektnom merenju koriste iste oznake",()=>{

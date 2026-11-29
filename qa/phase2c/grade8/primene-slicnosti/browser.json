@@ -1,0 +1,136 @@
+[
+  {
+    "id": "8-7a",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-7f",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-7h",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-7g",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-7i",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-7j",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "sw-apply-scale-0",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-7k",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "8-7l",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "sw-apply-shadowreverse-0",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 1366,
+    "lesson": "primene-slicnosti",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  },
+  {
+    "id": "8-7a",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-7f",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-7h",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "8-7g",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-7i",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-7j",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "sw-apply-scale-0",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "8-7k",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "8-7l",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "sw-apply-shadowreverse-0",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 390,
+    "lesson": "primene-slicnosti",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  }
+]

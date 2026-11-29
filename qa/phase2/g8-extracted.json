@@ -678,11 +678,11 @@
    ],
    "formulas": [
     "△ABC ∼ △A₁B₁C₁",
-    "[[frac:AB|A₁B₁]]=[[frac:BC|B₁C₁]]=[[frac:CA|C₁A₁]]=k"
+    "[[frac:A₁B₁|AB]]=[[frac:B₁C₁|BC]]=[[frac:C₁A₁|CA]]=k"
    ],
    "examples": [
     "Ako je △ABC∼△DEF, tada A odgovara D, B odgovara E, a C odgovara F.",
-    "Ako je k=2, svaka stranica prvog trougla je dvostruka od odgovarajuće stranice drugog.",
+    "Ako je k=2 od prvog trougla ka drugom, stranice drugog su dvostruko duže od odgovarajućih stranica prvog.",
     "Obimi sličnih trouglova imaju istu razmeru kao odgovarajuće stranice."
    ],
    "solved": {
@@ -827,8 +827,8 @@
    "solved": {
     "question": "Stranice trouglova su 3,4,5 i 6,8,10. Dokaži sličnost.",
     "steps": [
-     "3/6=1/2.",
-     "4/8=1/2 i 5/10=1/2.",
+     "Dužine 3, 4 i 5 čine trougao jer je 3+4>5; i 6, 8 i 10 čine trougao.",
+     "[[frac:3|6]]=[[frac:4|8]]=[[frac:5|10]]=[[frac:1|2]].",
      "Sve tri razmere su jednake, pa su trouglovi slični po SSS."
     ]
    },
@@ -950,7 +950,7 @@
     "Proveri da li je rezultat realan."
    ],
    "formulas": [
-    "[[frac:visina|senka]] = konstanta",
+    "[[frac:h₁|s₁]]=[[frac:h₂|s₂]] (isto vreme i ravno tlo)",
     "dužina na planu : stvarna dužina = razmera"
    ],
    "examples": [
@@ -959,9 +959,9 @@
     "Model u razmeri 1:20 je 20 puta manji."
    ],
    "solved": {
-    "question": "Štap visine 1,5 m baca senku 2 m. Senka drveta je 8 m. Odredi visinu drveta.",
+    "question": "Na ravnom tlu štap visine 1,5 m i drvo su uspravni. U isto vreme senke su 2 m i 8 m. Odredi visinu drveta.",
     "steps": [
-     "Zapiši proporciju 1,5/2=h/8.",
+     "Sunčevi zraci daju jednake uglove, pa iz sličnosti sledi [[frac:1,5|2]]=[[frac:h|8]].",
      "2h=1,5·8=12.",
      "h=6 m."
     ]
@@ -1080,7 +1080,7 @@
    "title": "Sličnost i pravougli trougao",
    "intro": "Visina na hipotenuzu deli pravougli trougao na dva manja trougla slična početnom i međusobno slična.",
    "rules": [
-    "Pažljivo upari odgovarajuće stranice.",
+    "U pravouglom trouglu ABC, ∠C=90°, D je podnožje visine na AB. Za a=BC i b=AC njihove projekcije su p=BD i q=AD.",
     "Kateta je geometrijska sredina hipotenuze i svoje projekcije.",
     "Visina je geometrijska sredina delova hipotenuze."
    ],
@@ -1096,11 +1096,11 @@
     "p=5, q=20 ⇒ c=25 i h=10."
    ],
    "solved": {
-    "question": "Visina deli hipotenuzu na delove 9 cm i 16 cm. Odredi visinu.",
+    "question": "Visina na hipotenuzu deli je na odsečke p=9 cm i q=16 cm. Odredi visinu.",
     "steps": [
-     "Koristi h²=pq.",
-     "h²=9·16=144.",
-     "h=12 cm."
+     "Iz sličnosti manjih pravouglih trouglova sledi [[frac:p|h]]=[[frac:h|q]], pa je h²=pq.",
+     "Zamenom dobijamo h²=9·16=144.",
+     "Pošto je h>0, h=12 cm."
     ]
    },
    "diagram": "similarity",
@@ -7955,7 +7955,7 @@
    "kind": "input",
    "answer": "12",
    "hint": "Razmera drugog i prvog trougla je 9:6.",
-   "solution": "x=8·9/6=12.",
+   "solution": "BC odgovara EF. Zato je [[frac:EF|8]]=[[frac:9|6]], pa je x=8·[[frac:9|6]]=12.",
    "level": "medium",
    "skill": "Odgovarajuće stranice",
    "taskType": "nepoznata-stranica",
@@ -8072,7 +8072,7 @@
   {
    "id": "8-5g",
    "prompt": "Odredi koeficijent sličnosti.",
-   "math": "AB=5 cm, DE=15 cm; k=DE:AB",
+   "math": "△ABC∼△DEF; AB=5 cm, DE=15 cm; k=DE:AB",
    "kind": "input",
    "answer": "3",
    "hint": "Podeli odgovarajuće stranice istim redosledom.",
@@ -8099,8 +8099,8 @@
   },
   {
    "id": "8-5h",
-   "prompt": "Odredi obim većeg trougla.",
-   "math": "k=2,5; obim manjeg je 18 cm",
+   "prompt": "Odredi obim većeg trougla u cm. Upiši samo broj.",
+   "math": "Kod sličnih trouglova, razmera obima većeg prema manjem je k=2,5; obim manjeg je 18 cm",
    "kind": "input",
    "answer": "45",
    "hint": "Obimi imaju isti koeficijent kao stranice.",
@@ -8204,7 +8204,7 @@
   },
   {
    "id": "sw-similar-angle-0",
-   "prompt": "Odredi ∠F.",
+   "prompt": "Odredi veličinu ugla ∠F u stepenima. Upiši samo broj.",
    "math": "△ABC∼△DEF, ∠A=35°, ∠B=65°",
    "kind": "input",
    "answer": "80",
@@ -8235,7 +8235,7 @@
   },
   {
    "id": "sw-similar-angle-1",
-   "prompt": "Odredi ∠F.",
+   "prompt": "Odredi veličinu ugla ∠F u stepenima. Upiši samo broj.",
    "math": "△ABC∼△DEF, ∠A=36°, ∠B=66°",
    "kind": "input",
    "answer": "78",
@@ -8265,7 +8265,7 @@
   },
   {
    "id": "sw-similar-angle-2",
-   "prompt": "Odredi ∠F.",
+   "prompt": "Odredi veličinu ugla ∠F u stepenima. Upiši samo broj.",
    "math": "△ABC∼△DEF, ∠A=37°, ∠B=67°",
    "kind": "input",
    "answer": "76",
@@ -8295,7 +8295,7 @@
   },
   {
    "id": "sw-similar-angle-3",
-   "prompt": "Odredi ∠F.",
+   "prompt": "Odredi veličinu ugla ∠F u stepenima. Upiši samo broj.",
    "math": "△ABC∼△DEF, ∠A=38°, ∠B=68°",
    "kind": "input",
    "answer": "74",
@@ -8325,7 +8325,7 @@
   },
   {
    "id": "sw-similar-angle-4",
-   "prompt": "Odredi ∠F.",
+   "prompt": "Odredi veličinu ugla ∠F u stepenima. Upiši samo broj.",
    "math": "△ABC∼△DEF, ∠A=39°, ∠B=69°",
    "kind": "input",
    "answer": "72",
@@ -8355,7 +8355,7 @@
   },
   {
    "id": "sw-similar-angle-5",
-   "prompt": "Odredi ∠F.",
+   "prompt": "Odredi veličinu ugla ∠F u stepenima. Upiši samo broj.",
    "math": "△ABC∼△DEF, ∠A=40°, ∠B=70°",
    "kind": "input",
    "answer": "70",
@@ -8607,7 +8607,7 @@
   {
    "id": "8-6b",
    "prompt": "Koji stav primenjujemo?",
-   "math": "AB/DE=AC/DF i ∠A=∠D",
+   "math": "[[frac:AB|DE]]=[[frac:AC|DF]] i ∠A=∠D",
    "kind": "choice",
    "choices": [
     "UU",
@@ -8637,7 +8637,7 @@
    ],
    "answer": "Da",
    "hint": "Izračunaj tri razmere.",
-   "solution": "4/8=6/12=9/18=1/2.",
+   "solution": "Oba trougla postoje: 4+6>9 i 8+12>18. [[frac:4|8]]=[[frac:6|12]]=[[frac:9|18]]=[[frac:1|2]], pa važi SSS.",
    "level": "advanced",
    "skill": "SSS",
    "lesson": "stavovi-slicnosti",
@@ -8751,7 +8751,7 @@
   {
    "id": "8-6h",
    "prompt": "Odredi stav sličnosti.",
-   "math": "3:6=4:8=5:10",
+   "math": "Razmere tri para stranica: 3:6=4:8=5:10",
    "kind": "choice",
    "choices": [
     "UU",
@@ -9031,12 +9031,12 @@
   },
   {
    "id": "8-7b",
-   "prompt": "Odredi visinu drveta.",
+   "prompt": "Uspravan štap i drvo na ravnom tlu bacaju senke u isto vreme. Odredi visinu drveta u m. Upiši samo broj.",
    "math": "Štap: 2 m, senka 3 m; senka drveta 12 m",
    "kind": "input",
    "answer": "8",
    "hint": "Visina/senka je ista.",
-   "solution": "2/3=h/12, pa je h=8 m.",
+   "solution": "[[frac:2|3]]=[[frac:h|12]], odakle je 3h=24 i h=8 m.",
    "level": "medium",
    "skill": "Senke",
    "lesson": "primene-slicnosti",
@@ -9084,12 +9084,12 @@
   },
   {
    "id": "8-7e",
-   "prompt": "Odredi visinu zgrade.",
+   "prompt": "Senke su merene u isto vreme na ravnom tlu. Odredi visinu uspravne zgrade u m. Upiši samo broj.",
    "math": "Čovek 1,8 m baca senku 1,2 m; senka zgrade je 10 m",
    "kind": "input",
    "answer": "15",
    "hint": "Visina/senka je ista.",
-   "solution": "1,8/1,2=h/10, pa je h=15 m.",
+   "solution": "[[frac:1,8|1,2]]=[[frac:h|10]], pa je h=15 m.",
    "level": "advanced",
    "skill": "Senke",
    "lesson": "primene-slicnosti",
@@ -9100,7 +9100,7 @@
   },
   {
    "id": "8-7f",
-   "prompt": "Odredi visinu drveta.",
+   "prompt": "Uspravan štap i drvo na ravnom tlu bacaju senke u isto vreme. Odredi visinu drveta u m. Upiši samo broj.",
    "math": "Štap 1,5 m baca senku 2 m; senka drveta je 10 m.",
    "kind": "input",
    "answer": "7,5",
@@ -9128,7 +9128,7 @@
   },
   {
    "id": "8-7g",
-   "prompt": "Odredi širinu reke EF.",
+   "prompt": "Odredi širinu reke EF u m. Upiši samo broj.",
    "math": "△ABC∼△DEF, AB=3 m, DE=12 m, BC=5 m, EF=x",
    "kind": "input",
    "answer": "20",
@@ -9178,7 +9178,7 @@
   },
   {
    "id": "8-7i",
-   "prompt": "Odredi stvarnu visinu modela u metrima.",
+   "prompt": "Odredi visinu objekta koji model predstavlja, u metrima. Upiši samo broj.",
    "math": "Model je visok 18 cm u razmeri 1:50.",
    "kind": "input",
    "answer": "9",
@@ -9223,7 +9223,7 @@
   },
   {
    "id": "8-7k",
-   "prompt": "Odredi visinu zgrade.",
+   "prompt": "Senke su merene u isto vreme na ravnom tlu. Odredi visinu uspravne zgrade u m. Upiši samo broj.",
    "math": "Osoba visoka 1,8 m ima senku 1,2 m; senka zgrade je 14 m.",
    "kind": "input",
    "answer": "21",
@@ -9252,7 +9252,7 @@
   {
    "id": "8-7l",
    "prompt": "Izaberi odgovarajući postupak.",
-   "math": "Treba odrediti visinu bandere pomoću njene senke.",
+   "math": "Bandera je uspravna na ravnom tlu; njena senka i senka uspravnog štapa mere se u isto vreme.",
    "kind": "choice",
    "choices": [
     "Uporedi visinu i senku poznatog štapa sa senkom bandere.",
@@ -9417,7 +9417,7 @@
   },
   {
    "id": "sw-apply-shadowreverse-0",
-   "prompt": "Odredi dužinu senke stuba.",
+   "prompt": "Uspravan štap i stub na ravnom tlu bacaju senke u isto vreme. Odredi dužinu senke stuba u m. Upiši samo broj.",
    "math": "Štap visine 2 m ima senku 3 m; stub je visok 6 m.",
    "kind": "input",
    "answer": "9",
@@ -9448,7 +9448,7 @@
   },
   {
    "id": "sw-apply-shadowreverse-1",
-   "prompt": "Odredi dužinu senke stuba.",
+   "prompt": "Uspravan štap i stub na ravnom tlu bacaju senke u isto vreme. Odredi dužinu senke stuba u m. Upiši samo broj.",
    "math": "Štap visine 2 m ima senku 3 m; stub je visok 8 m.",
    "kind": "input",
    "answer": "12",
@@ -9478,7 +9478,7 @@
   },
   {
    "id": "sw-apply-shadowreverse-2",
-   "prompt": "Odredi dužinu senke stuba.",
+   "prompt": "Uspravan štap i stub na ravnom tlu bacaju senke u isto vreme. Odredi dužinu senke stuba u m. Upiši samo broj.",
    "math": "Štap visine 2 m ima senku 3 m; stub je visok 10 m.",
    "kind": "input",
    "answer": "15",
@@ -9508,7 +9508,7 @@
   },
   {
    "id": "sw-apply-shadowreverse-3",
-   "prompt": "Odredi dužinu senke stuba.",
+   "prompt": "Uspravan štap i stub na ravnom tlu bacaju senke u isto vreme. Odredi dužinu senke stuba u m. Upiši samo broj.",
    "math": "Štap visine 2 m ima senku 3 m; stub je visok 12 m.",
    "kind": "input",
    "answer": "18",
@@ -9538,7 +9538,7 @@
   },
   {
    "id": "sw-apply-shadowreverse-4",
-   "prompt": "Odredi dužinu senke stuba.",
+   "prompt": "Uspravan štap i stub na ravnom tlu bacaju senke u isto vreme. Odredi dužinu senke stuba u m. Upiši samo broj.",
    "math": "Štap visine 2 m ima senku 3 m; stub je visok 14 m.",
    "kind": "input",
    "answer": "21",
@@ -9568,7 +9568,7 @@
   },
   {
    "id": "sw-apply-shadowreverse-5",
-   "prompt": "Odredi dužinu senke stuba.",
+   "prompt": "Uspravan štap i stub na ravnom tlu bacaju senke u isto vreme. Odredi dužinu senke stuba u m. Upiši samo broj.",
    "math": "Štap visine 2 m ima senku 3 m; stub je visok 16 m.",
    "kind": "input",
    "answer": "24",
@@ -9598,7 +9598,7 @@
   },
   {
    "id": "o8-sp-1",
-   "prompt": "Odredi visinu.",
+   "prompt": "Odredi visinu h na hipotenuzu u cm. Upiši samo broj.",
    "math": "p=4 cm, q=25 cm",
    "kind": "input",
    "answer": "10",
@@ -9626,7 +9626,7 @@
   },
   {
    "id": "o8-sp-2",
-   "prompt": "Odredi katetu a.",
+   "prompt": "Odredi katetu a u cm, ako je p njena projekcija na hipotenuzu. Upiši samo broj.",
    "math": "c=20 cm, p=5 cm",
    "kind": "input",
    "answer": "10",
@@ -10220,7 +10220,7 @@
    "kind": "input",
    "answer": "6,4",
    "hint": "Prvo odredi p, zatim q=c−p.",
-   "solution": "p=3,6; q=6,4.",
+   "solution": "Iz a²=c·p sledi p=[[frac:36|10]]=3,6. Zatim q=c−p=10−3,6=6,4.",
    "level": "advanced",
    "skill": "Katetna teorema",
    "taskType": "right-reverse",
@@ -10251,7 +10251,7 @@
    "kind": "input",
    "answer": "9,6",
    "hint": "Prvo odredi p, zatim q=c−p.",
-   "solution": "p=5,4; q=9,6.",
+   "solution": "Iz a²=c·p sledi p=[[frac:81|15]]=5,4. Zatim q=c−p=15−5,4=9,6.",
    "level": "advanced",
    "skill": "Katetna teorema",
    "taskType": "right-reverse",
@@ -10281,7 +10281,7 @@
    "kind": "input",
    "answer": "12,8",
    "hint": "Prvo odredi p, zatim q=c−p.",
-   "solution": "p=7,2; q=12,8.",
+   "solution": "Iz a²=c·p sledi p=[[frac:144|20]]=7,2. Zatim q=c−p=20−7,2=12,8.",
    "level": "advanced",
    "skill": "Katetna teorema",
    "taskType": "right-reverse",
@@ -10311,7 +10311,7 @@
    "kind": "input",
    "answer": "16",
    "hint": "Prvo odredi p, zatim q=c−p.",
-   "solution": "p=9; q=16.",
+   "solution": "Iz a²=c·p sledi p=[[frac:225|25]]=9. Zatim q=c−p=25−9=16.",
    "level": "advanced",
    "skill": "Katetna teorema",
    "taskType": "right-reverse",
@@ -10341,7 +10341,7 @@
    "kind": "input",
    "answer": "19,2",
    "hint": "Prvo odredi p, zatim q=c−p.",
-   "solution": "p=10,8; q=19,2.",
+   "solution": "Iz a²=c·p sledi p=[[frac:324|30]]=10,8. Zatim q=c−p=30−10,8=19,2.",
    "level": "advanced",
    "skill": "Katetna teorema",
    "taskType": "right-reverse",
@@ -10371,7 +10371,7 @@
    "kind": "input",
    "answer": "22,4",
    "hint": "Prvo odredi p, zatim q=c−p.",
-   "solution": "p=12,6; q=22,4.",
+   "solution": "Iz a²=c·p sledi p=[[frac:441|35]]=12,6. Zatim q=c−p=35−12,6=22,4.",
    "level": "advanced",
    "skill": "Katetna teorema",
    "taskType": "right-reverse",
@@ -10585,7 +10585,7 @@
    ],
    "answer": "Da",
    "hint": "Proveri tri razmere.",
-   "solution": "3/6=6/12=8/16=1/2.",
+   "solution": "Dužine obrazuju trouglove: 3+6>8 i 6+12>16. [[frac:3|6]]=[[frac:6|12]]=[[frac:8|16]]=[[frac:1|2]], pa važi SSS.",
    "level": "advanced",
    "skill": "Stavovi sličnosti",
    "lessonId": "stavovi-slicnosti",
@@ -10598,12 +10598,12 @@
   },
   {
    "id": "t8-9",
-   "prompt": "Odredi visinu drveta.",
+   "prompt": "Uspravan štap i drvo na ravnom tlu bacaju senke u isto vreme. Odredi visinu drveta u metrima.",
    "math": "Štap 1,5 m, senka 2 m; senka drveta 10 m",
    "kind": "input",
    "answer": "7,5",
    "hint": "Visina/senka je ista.",
-   "solution": "1,5/2=h/10, pa je h=7,5 m.",
+   "solution": "[[frac:1,5|2]]=[[frac:h|10]], pa je h=7,5 m.",
    "level": "medium",
    "skill": "Primene sličnosti",
    "answerUnit": "m",

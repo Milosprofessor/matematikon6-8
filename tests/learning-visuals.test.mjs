@@ -37,7 +37,21 @@ const grade8AuditFields={
  '8-4g':['prompt'],
  '8-4j':['prompt'],
  'sw-tales-remaining-0':['prompt', 'solution'],
- '8-4i':['math']
+ '8-4i':['math'],
+ '8-5g':['math'],
+ '8-5b':['solution'],
+ '8-5h':['prompt', 'math'],
+ 'sw-similar-angle-0':['prompt'],
+ '8-6h':['math'],
+ '8-7f':['prompt'],
+ '8-7g':['prompt'],
+ '8-7i':['prompt'],
+ '8-7k':['prompt'],
+ '8-7l':['math'],
+ 'sw-apply-shadowreverse-0':['prompt'],
+ 'o8-sp-1':['prompt'],
+ 'o8-sp-2':['prompt'],
+ 'sw-right-reverse-0':['solution']
 };
 test('zadaci čuvaju ID, nivo i tok rada uz dokumentovane matematičke ispravke audita',()=>{
  let count=0;for(const original of fixture){const current=all.find(x=>x.grade.id===original.grade&&x.lesson.id===original.lessonId);if(!current)continue;const tasks=lessonWorkTasks(current.lesson.id,tasksForLesson(current.lesson.id,current.lesson.tasks));assert.deepEqual(tasks.map(t=>t.id),original.tasks.map(t=>t.id));for(let i=0;i<10;i++){const expected=original.tasks[i],actual=tasks[i];for(const key of Object.keys(expected)){if(grade8AuditFields[expected.id]?.includes(key))continue;if(expected.id==='o8-pro-3'&&['math','hint','solution'].includes(key))continue;assert.deepEqual(actual[key],expected[key],expected.id+'/'+key);}count++;}}assert.equal(count,590);
@@ -85,7 +99,7 @@ test('nove lekcije ostaju na 10 zadataka, a podaci učenika i algoritam znanja o
 });
 test('baza čuva redosled i crteže uz nezavisno testirane ispravke audita faze 1',()=>{
  const protectedData=all.filter(({lesson:l})=>["september","october"].includes(l.month)).map(({grade:g,area:a,lesson:l})=>({grade:g.id,area:a.id,month:l.month??a.month??'september',id:l.id,pool:tasksForLesson(l.id,l.tasks).filter(t=>!t.id.startsWith('dop-')),work:lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)),visuals:lessonVisuals(l.id)}));
- assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'baea2aecc6e9ae48c6e93f358e68e01fcf49741423362f4b58c986585f924ff2');
+ assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'9f092272b99977ef1b3de152bffbce387052d2953d62f009bcc28b92b00a19cb');
 });
 test('proporcionalnost i grafik prikazuju podatke i uslove stvarnih kartica',()=>{
  const work=id=>{const {lesson:l}=all.find(x=>x.lesson.id===id);return new Map(lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)).map(t=>[t.id,t]));};
@@ -270,4 +284,17 @@ test('recenzija 8. razreda: uslovi Pitagore i Talesa su na kartici, konstrukcija
  assert.match(t.get('8-4a').prompt,/M između A i B i N između A i C/);
  assert.match(t.get('8-4j').prompt,/A je između O i C, a B između O i D/);
  assert.equal(t.get('8-4k').diagram,undefined);
+});
+
+
+test('recenzija Sličnosti: usklađen smer koeficijenta, uslovi za senke i projekcije',()=>{
+ const lesson=id=>all.find(x=>x.lesson.id===id).lesson;
+ const tasks=id=>{const l=lesson(id);return new Map(lessonWorkTasks(id,tasksForLesson(id,l.tasks)).map(t=>[t.id,t]));};
+ assert.match(lesson('slicni-trouglovi').formulas[1],/frac:A₁B₁\|AB/);
+ const applications=tasks('primene-slicnosti');
+ assert.match(applications.get('8-7f').prompt,/ravnom tlu.*isto vreme/);
+ assert.match(applications.get('8-7i').prompt,/objekta koji model predstavlja/);
+ assert.match(lesson('slicnost-pravougli').solved.steps[0],/frac:p\|h.*frac:h\|q/);
+ const projection=tasks('slicnost-pravougli').get('sw-right-reverse-0');
+ assert.match(projection.solution,/frac:36\|10.*3,6.*6,4/);
 });

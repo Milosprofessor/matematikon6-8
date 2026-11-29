@@ -166,7 +166,7 @@ register("talesova-teorema",[
  v=>N("tales-remaining",v,"U trouglu ABC su M između A i B i N između A i C. Odredi NC.",`MN∥BC, AM=${v+2}, AB=${2*(v+2)}, AC=${4*(v+2)}`,2*(v+2),"Odredi AN, pa ga oduzmi od AC.",`Po Talesovoj teoremi AM:AB=AN:AC, pa je AN=${4*(v+2)}·${v+2}:${2*(v+2)}=${2*(v+2)}. Oduzmi AN od AC: NC=${4*(v+2)}−${2*(v+2)}=${2*(v+2)}.`,"medium","Talesova teorema","method",{type:"tales",variant:"triangle"})
 ]);
 register("slicni-trouglovi",[
- v=>N("similar-angle",v,"Odredi ∠F.",`△ABC∼△DEF, ∠A=${35+v}°, ∠B=${65+v}°`,80-2*v,"C i F su odgovarajuća temena.",`∠F=∠C=180°−${35+v}°−${65+v}°=${80-2*v}°.`,"medium","Odgovarajući uglovi"),
+ v=>N("similar-angle",v,"Odredi veličinu ugla ∠F u stepenima. Upiši samo broj.",`△ABC∼△DEF, ∠A=${35+v}°, ∠B=${65+v}°`,80-2*v,"C i F su odgovarajuća temena.",`∠F=∠C=180°−${35+v}°−${65+v}°=${80-2*v}°.`,"medium","Odgovarajući uglovi"),
  v=>N("similar-perimeter",v,"Odredi manju stranicu AB.",`△ABC∼△DEF, O_ABC=${12+6*v}, O_DEF=${24+12*v}, DE=${6+2*v}`,v+3,"Odnos obima jednak je odnosu odgovarajućih stranica.",`Manji obim je polovina većeg, pa je AB=DE:2=${v+3}.`,"advanced","Slični trouglovi")
 ]);
 register("stavovi-slicnosti",[
@@ -174,12 +174,12 @@ register("stavovi-slicnosti",[
 ]);
 register("primene-slicnosti",[
  v=>N("apply-scale",v,"Odredi imenilac razmere 1:n.",`Na planu je ${v+2} cm, u stvarnosti ${3*(v+2)} m.`,300,"Prvo pretvori metre u centimetre.",`${3*(v+2)} m=${300*(v+2)} cm; n=${300*(v+2)}:${v+2}=300.`,"medium","Razmera plana"),
- v=>N("apply-shadowreverse",v,"Odredi dužinu senke stuba.",`Štap visine 2 m ima senku 3 m; stub je visok ${2*(v+3)} m.`,3*(v+3),"Zadrži isti odnos visine i senke.",`Stub je ${v+3} puta viši; senka je ${3*(v+3)} m.`,"advanced","Senke","method",{type:"shadow",objectLabel:"Štap",objectHeight:"2 m",objectShadow:"3 m",targetShadow:"?",targetLabel:`${2*(v+3)} m`})
+ v=>N("apply-shadowreverse",v,"Uspravan štap i stub na ravnom tlu bacaju senke u isto vreme. Odredi dužinu senke stuba u m. Upiši samo broj.",`Štap visine 2 m ima senku 3 m; stub je visok ${2*(v+3)} m.`,3*(v+3),"Zadrži isti odnos visine i senke.",`Stub je ${v+3} puta viši; senka je ${3*(v+3)} m.`,"advanced","Senke","method",{type:"shadow",objectLabel:"Štap",objectHeight:"2 m",objectShadow:"3 m",targetShadow:"?",targetLabel:`${2*(v+3)} m`})
 ]);
 register("slicnost-pravougli",[
  v=>Q("right-relation",v,"Uporedi duži.",`p=${v+2}, q=${4*(v+2)}; a²=c·p, b²=c·q`,["a<b","a>b","a=b"],"a<b","Hipotenuza c je zajednički pozitivan činilac.","p<q daje a²<b², pa je a<b.","medium","Katetna teorema"),
  v=>Q("right-ratio",v,"Odredi a:b.",`p=${v+2}, q=${4*(v+2)}; a²=c·p, b²=c·q`,["1:2","1:4","2:1"],"1:2","Odnos kvadrata kateta je p:q.","a²:b²=1:4, pa je a:b=1:2.","advanced","Katetna teorema"),
- v=>N("right-reverse",v,"Odredi drugi odsečak q.",`c=${5*(v+2)}, a=${3*(v+2)}; a²=c·p`,16*(v+2)/5,"Prvo odredi p, zatim q=c−p.",`p=${num(9*(v+2)/5)}; q=${num(16*(v+2)/5)}.`,"advanced","Katetna teorema")
+ v=>N("right-reverse",v,"Odredi drugi odsečak q.",`c=${5*(v+2)}, a=${3*(v+2)}; a²=c·p`,16*(v+2)/5,"Prvo odredi p, zatim q=c−p.",`Iz a²=c·p sledi p=[[frac:${(3*(v+2))**2}|${5*(v+2)}]]=${num(9*(v+2)/5)}. Zatim q=c−p=${5*(v+2)}−${num(9*(v+2)/5)}=${num(16*(v+2)/5)}.`,"advanced","Katetna teorema")
 ]);
 
 const names=["ABCD","KLMN","PQRS","EFGH","WXYZ","IJKL"];
