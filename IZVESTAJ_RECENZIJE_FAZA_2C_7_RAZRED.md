@@ -121,3 +121,11 @@ Proverena su 23 zadatka i pet primera. Učenik sada dobija obrazloženje −2,70
 Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka uz proveru ćirilice i napretka posle osvežavanja. Ostalih 13 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta. Stablo pristupačnosti provereno je u Chromium-u; fizički čitač ekrana nije korišćen.
 
 Ukupno 390/995 zadataka i 17/49 lekcija. Sledeća je intervali, prvi zadatak 7-7a.
+
+## Intervali
+
+Nezavisno su proverena 23 zadatka i četiri primera, uključujući otvorene i zatvorene granice i prelazak iz nejednakosti u interval. U stvarnoj kartici 7-7j stablo pristupačnosti opisuje tačku A iznad oznake 2 bez navođenja ponuđenih intervala. Test je potvrdio i poklapanje horizontalnih koordinata tačke i oznake.
+
+Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka i potvrđen napredak posle osvežavanja. Preostalih 13 provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta. Fizički čitač ekrana i fizički telefon nisu testirani.
+
+Ukupno 413/995 zadataka i 18/49 lekcija. Sledeća lekcija je kvadratni-koren, prvi zadatak 7-8a.

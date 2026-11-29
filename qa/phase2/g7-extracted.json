@@ -10420,6 +10420,7 @@
    "practiceOnly": true,
    "diagram": {
     "type": "number-line",
+    "description": "Brojna prava. Tačka A je iznad oznake 2.",
     "min": -2,
     "max": 5,
     "points": [

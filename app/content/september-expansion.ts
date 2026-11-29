@@ -137,7 +137,7 @@ export const septemberTasks:Record<string,Task[]>={
     P(C("7-7g","Koji broj ne pripada intervalu?","(−3,4]",["−3","0","4"],"−3","Leva granica nije uključena.","Broj −3 ne pripada intervalu (−3,4].","medium","Intervali"),"provera-pripadnosti","concept"),
     P(C("7-7h","Izaberi tačan interval.","|x−2|≤4",["[−2,6]","[−4,4]","(−2,6)"],"[−2,6]","Od broja 2 idi 4 jedinice ulevo i udesno.","2−4≤x≤2+4, pa je x∈[−2,6].","advanced","Apsolutna vrednost"),"apsolutna-u-interval","method"),
     P(C("7-7i","Pronađi grešku.","x∈[1,5) znači 1<x≤5.",["Nema greške.","Tačno je 1≤x<5.","Tačno je 1<x<5."],"Tačno je 1≤x<5.","Uglasta zagrada uključuje granicu.","[1,5) odgovara zapisu 1≤x<5.","medium","Intervali"),"pronadji-gresku","rule"),
-    P(C("7-7j","Odredi tvrdnju koja važi za tačku A.","",["A∈[−2,1)","A∈(1,3]","A∈[3,5]"],"A∈(1,3]","Sa brojne prave očitaj koordinatu tačke A.","A je na broju 2, pa pripada intervalu (1,3].","advanced","Brojna prava"),"interval-sa-brojne-prave","diagram",{type:"number-line",min:-2,max:5,points:[{value:2,label:"A"}]}),
+    P(C("7-7j","Odredi tvrdnju koja važi za tačku A.","",["A∈[−2,1)","A∈(1,3]","A∈[3,5]"],"A∈(1,3]","Sa brojne prave očitaj koordinatu tačke A.","A je na broju 2, pa pripada intervalu (1,3].","advanced","Brojna prava"),"interval-sa-brojne-prave","diagram",{type:"number-line",description:"Brojna prava. Tačka A je iznad oznake 2.",min:-2,max:5,points:[{value:2,label:"A"}]}),
   ],
   "kvadratni-koren":[
     P(C("7-8f","Odredi sva rešenja jednačine.","x^2=64",["x=8","x=−8","x=−8 ili x=8"],"x=−8 ili x=8","Jednačina ima dva suprotna rešenja.","Rešenja su −8 i 8, iako je √64=8.","medium","Jednačina x²=a"),"koren-naspram-jednacine","concept"),
