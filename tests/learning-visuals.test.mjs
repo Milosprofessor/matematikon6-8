@@ -51,7 +51,22 @@ const grade8AuditFields={
  'sw-apply-shadowreverse-0':['prompt'],
  'o8-sp-1':['prompt'],
  'o8-sp-2':['prompt'],
- 'sw-right-reverse-0':['solution']
+ 'sw-right-reverse-0':['solution'],
+ 'o8-ms-2':['solution'],
+ 'o8-ms-5':['solution'],
+ 'o8-tpr-4':['math'],
+ 'o8-tpr-7':['prompt', 'solution'],
+ 'o8-dr-2':['prompt'],
+ 'o8-dr-6':['solution'],
+ 'o8-dr-7':['prompt', 'solution'],
+ 'o8-or-4':['prompt'],
+ 'sw-normal-two-0':['math'],
+ 'sw-normal-angle-0':['prompt'],
+ 'o8-pro-5':['prompt', 'math'],
+ 'o8-pro-7':['prompt', 'math', 'hint', 'solution'],
+ 'o8-po-2':['prompt'],
+ 'o8-po-4':['prompt'],
+ 'o8-po-7':['prompt', 'solution']
 };
 test('zadaci čuvaju ID, nivo i tok rada uz dokumentovane matematičke ispravke audita',()=>{
  let count=0;for(const original of fixture){const current=all.find(x=>x.grade.id===original.grade&&x.lesson.id===original.lessonId);if(!current)continue;const tasks=lessonWorkTasks(current.lesson.id,tasksForLesson(current.lesson.id,current.lesson.tasks));assert.deepEqual(tasks.map(t=>t.id),original.tasks.map(t=>t.id));for(let i=0;i<10;i++){const expected=original.tasks[i],actual=tasks[i];for(const key of Object.keys(expected)){if(grade8AuditFields[expected.id]?.includes(key))continue;if(expected.id==='o8-pro-3'&&['math','hint','solution'].includes(key))continue;assert.deepEqual(actual[key],expected[key],expected.id+'/'+key);}count++;}}assert.equal(count,590);
@@ -99,7 +114,7 @@ test('nove lekcije ostaju na 10 zadataka, a podaci učenika i algoritam znanja o
 });
 test('baza čuva redosled i crteže uz nezavisno testirane ispravke audita faze 1',()=>{
  const protectedData=all.filter(({lesson:l})=>["september","october"].includes(l.month)).map(({grade:g,area:a,lesson:l})=>({grade:g.id,area:a.id,month:l.month??a.month??'september',id:l.id,pool:tasksForLesson(l.id,l.tasks).filter(t=>!t.id.startsWith('dop-')),work:lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)),visuals:lessonVisuals(l.id)}));
- assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'9f092272b99977ef1b3de152bffbce387052d2953d62f009bcc28b92b00a19cb');
+ assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'65cee84f9d646ad231e602cb9ae01775950323bb261341b8461fda4ae4e1b94f');
 });
 test('proporcionalnost i grafik prikazuju podatke i uslove stvarnih kartica',()=>{
  const work=id=>{const {lesson:l}=all.find(x=>x.lesson.id===id);return new Map(lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)).map(t=>[t.id,t]));};
@@ -297,4 +312,27 @@ test('recenzija Sličnosti: usklađen smer koeficijenta, uslovi za senke i proje
  assert.match(lesson('slicnost-pravougli').solved.steps[0],/frac:p\|h.*frac:h\|q/);
  const projection=tasks('slicnost-pravougli').get('sw-right-reverse-0');
  assert.match(projection.solution,/frac:36\|10.*3,6.*6,4/);
+});
+
+
+test('recenzija prostora: sve varijante prikazuju baš zadate oznake i uslove',()=>{
+ const tasks=id=>{const {lesson:l}=all.find(x=>x.lesson.id===id);return new Map(tasksForLesson(id,l.tasks).map(t=>[t.id,t]));};
+ const spatial=tasks('snalazenje-u-prostoru'),planes=tasks('tacka-prava-ravan-osnove'),normal=tasks('ortogonalnost'),proj=tasks('ortogonalna-projekcija');
+ for(const [i,letters] of ['ABCD','KLMN','PQRS','EFGH','WXYZ','IJKL'].entries()){
+  const hidden=drawing(spatial.get('sw-space-hidden-'+i).diagram);
+  assert.deepEqual(point(hidden,letters[0]),[190,160]);
+  assert.equal((hidden.match(/class="dashed"/g)??[]).length,3);
+  const face=drawing(spatial.get('sw-space-face-'+i).diagram);
+  const plane=drawing(planes.get('sw-plane-four-'+i).diagram);
+  for(const n of letters){point(face,n);point(face,n+'₁');point(plane,n);}
+  const n=drawing(normal.get('sw-normal-angle-'+i).diagram);
+  assert.match(n,new RegExp('>'+letters[0]+'</text>'));
+  assert.match(n,new RegExp('>'+letters[1]+'</text>'));
+  assert.match(drawing(normal.get('sw-normal-two-'+i).diagram),new RegExp('>'+letters[0]+'</text>'));
+  assert.match(drawing(normal.get('sw-normal-parallel-'+i).diagram),new RegExp('>'+letters[0]+'</text>'));
+  if(i>0)assert.match(drawing(proj.get('sw-project-reverse-'+i).diagram),new RegExp('A′=B′='+letters[0]+'′'));
+ }
+ assert.equal(proj.get('o8-pro-5').math,'A∉α');
+ assert.equal(proj.get('o8-pro-7').diagram,undefined);
+ assert.match(tasks('poliedar').get('o8-po-2').prompt,/konveksnog/);
 });

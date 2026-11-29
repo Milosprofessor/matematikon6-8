@@ -13,7 +13,14 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 | Stavovi sličnosti trouglova | 19 | 2 |
 | Primene sličnosti | 26 | 2 |
 | Sličnost i pravougli trougao | 25 | 0 |
-| **Ukupno** | **221 / 908** | **11** |
+| Misaono snalaženje u prostoru | 25 | 2 |
+| Tačka, prava i ravan | 25 | 2 |
+| Prave i ravni u prostoru | 25 | 2 |
+| Dve ravni i određenost ravni | 25 | 1 |
+| Ortogonalnost | 25 | 1 |
+| Ortogonalna projekcija na ravan | 26 | 2 |
+| Poliedar | 21 | 1 |
+| **Ukupno** | **393 / 908** | **22** |
 
 ## Matematički i metodički nalazi
 
@@ -32,11 +39,19 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 - Pravougli trougao. Navedeno je da su p=BD i q=AD projekcije kateta a=BC i b=AC. Primer visine izvodi h²=pq iz sličnosti, a računi prikazuju pozitivan koren i jedinice. U svim obrnutim zadacima izvodi se p=a²/c, pa q=c−p. Crtež proverava h²=pq i izbegava upisivanje nepoznatog rezultata.
 - Zabeleženi su ponavljajući ključevi kod pojedinih familija (SSS kontraprimeri, imenilac razmere plana i poređenje kateta). Ključevi nisu menjani radi kompatibilnosti napretka.
 
+## Tačka, prava i ravan; poliedri
+
+- Prostor i crteži. Ne zaključujemo da se prave seku po ukrštanju njihovih ravnih slika. Na svim varijantama kocke oznake crteža sada prate konkretna temena iz zadatka; isprekidane ivice ostaju vidljive kao znak da su prostorno zaklonjene. Na svako teme kocke naležu tri ivice i tri strane.
+- Određenost. Tačka pripada ravni, a prava u njoj leži. Četiri nekomplanarne tačke određuju četiri različite ravni preko svojih trojki: nijedne tri ne mogu biti kolinearne i dve trojke ne mogu odrediti istu ravan. Na crtežima komplanarnih tačaka sve ponuđene varijante imaju usklađene oznake.
+- Odnosi. Za dve različite prave razlikujemo sečenje, paralelnost i mimoilaženje; za dve ravni je presek prazno, prava ili cela ravan pri poklapanju. Na primeru kvadra različiti su zajednička ivica dve strane i beskonačna prava preseka njihovih ravni.
+- Ortogonalnost i projekcija. U kriterijumu za normalu potrebne su dve različite sekuće prave ravni kroz podnožje. U svim varijantama oznake tačaka sada odgovaraju crtežu. Prava AA′ definisana je kada je A van ravni; u ravni je A=A′. Opšte poređenje AB≥A′B′ razlikuje jednakost kod paralelne ili sadržane duži od stroge nejednakosti kod kose ili normalne duži. Crtež koji bi unapred pokazao traženi postupak uklonjen je iz tog pitanja.
+- Poliedri. Ojlerova formula koristi pretpostavku konveksnosti. Provereni su primena formule za broj temena, ivica i strana i svih šest varijanti brojeva koji ne mogu pripadati konveksnom poliedru. Ključevi i izbori ostali su isti.
+
 ## Dokazi i ograničenja
 
-- Nezavisna provera: `python qa/phase2c/grade8/verify-uvod.py` (Fraction, celobrojni račun, SymPy). Uz `verify-slicnost.py` obuhvata 221 ključ, sve generisane varijante iz ovih lekcija i 11 stavki iz provera. Provereni su i teorija i prikazani primeri. Na učeničkom ekranu provera oblasti Sličnost je 10/10, a najbolji rezultat ostaje posle osvežavanja (`browser-slicnost-check.py`). Godišnja stavka iz Talesa proverena je u banci, ne kao deo cele godišnje provere.
+- Nezavisna provera: `python qa/phase2c/grade8/verify-uvod.py` (Fraction, celobrojni račun, SymPy). Uz `verify-slicnost.py` i `verify-prostor.py` obuhvata 393 ključa, sve generisane varijante iz ovih lekcija i 22 stavke iz provera. Provereni su i teorija i prikazani primeri. Na učeničkom ekranu provere oblasti Sličnost i Tačka, prava i ravan završene su sa po 10/10. Oba rezultata ostaju posle osvežavanja (`browser-slicnost-check.py`). Dve stavke iz godišnje provere, o Talesu i projekciji, proverene su u banci, ne kao deo cele godišnje provere.
 - Lokalni Pages UI: `QA_CHROME=/putanja/do/chromium python qa/phase2c/grade8/browser-lesson.py`. Deset redovnih kartica po lekciji, na desktopu i u emulaciji dodira (1366×768 i 390×844). Provereni su pogrešan/tačan odgovor, nagoveštaj, postupak, razlomak, ćirilica, paralelnost i čuvanje napretka posle osvežavanja. Sintetički profili, bez učeničkih podataka. Nisu testirani fizički telefon, školska tabla ni čitač ekrana.
-- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Banka lekcija nakon oblasti Sličnost nije menjana. Očuvani su ključevi i šema napretka.
-- Worker build, Pages build, 131/131 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
+- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Banka lekcija nakon Poliedra nije menjana i raniji sadržaj recenziranih lekcija nije menjan. Očuvani su ključevi i šema napretka.
+- Worker build, Pages build, 132/132 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
 
-**Sledeće:** `snalazenje-u-prostoru`, zadatak `o8-ms-1`. Oblast Sličnost je završena (181 zadatak, 8 lekcija), kao i uvodno obnavljanje (40 zadataka). Ukupno u Fazi 2C: 2135/2822 zadatka, 103/133 lekcije.
+**Sledeće:** `pojam-linearne-jednacine`, zadatak `o8-lj-1`. Pregledani su uvodno obnavljanje, cela Sličnost i cela oblast Tačka, prava i ravan, zaključno s Poliedrom. Ukupno u Fazi 2C: 2307/2822 zadataka i 110/133 lekcija.

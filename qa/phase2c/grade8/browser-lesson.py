@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[3]
 data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 bank={t['id']:t for t in data['bank']}
-lessons=data['lessons'][:9]
+lessons=data['lessons'][:16]
 if len(sys.argv)>1:
     lessons=[l for l in lessons if l['id'] in sys.argv[1:]]
     assert lessons,sys.argv
@@ -52,6 +52,15 @@ with sync_playwright() as pw:
                 card=page.locator('.task-card')
                 assert card.get_attribute('data-task-id')==id,(l['id'],id,card.get_attribute('data-task-id'))
                 t=bank[id]
+                if id in ('o8-ms-1','o8-ms-2','sw-space-hidden-0'):
+                    svg=card.locator('.precise-diagram svg')
+                    assert svg.locator('[data-vertex]').count()==8
+                    assert svg.locator('path.dashed').count()==3
+                if id=='sw-plane-four-0':
+                    assert set(card.locator('.precise-diagram [data-vertex]').evaluate_all("els=>els.map(e=>e.dataset.vertex)"))==set('ABCD')
+                if id=='o8-pro-5':assert 'A∉α' in card.inner_text()
+                if id=='o8-pro-7':assert card.locator('.precise-diagram').count()==0
+                if id=='sw-normal-angle-0':assert 'Upiši samo broj' in card.inner_text()
                 if id=='8-4k': assert card.locator('.precise-diagram').count()==0
                 if id in ('8-4a','8-4g','8-4i','8-4j','sw-tales-remaining-0'):
                     svg=card.locator('.precise-diagram svg')

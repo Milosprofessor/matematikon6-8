@@ -64,17 +64,29 @@ export function taskWithVisual(lessonId:string,original:Task):Task{
  }else if(lessonId==='funkcija-ykx'||lessonId==='direktna-proporcionalnost'){
   const match=task.math.match(/y=(−?-?\d+(?:[.,]\d+)?)x/);if(task.id==='o7-fg-6')diagram=undefined;else if(match&&!diagram)diagram={type:'graph',k:Number(match[1].replace('−','-').replace(',','.'))};
  }else if(['snalazenje-u-prostoru','tacka-prava-ravan-osnove','odnosi-pravih-ravni','dve-ravni','ortogonalnost','ortogonalna-projekcija','poliedar'].includes(lessonId)){
+  if(lessonId==='snalazenje-u-prostoru'&&task.id.startsWith('sw-space-')){
+   const [family,v]=task.id.replace('sw-space-','').split('-');
+   const names=['ABCD','KLMN','PQRS','EFGH','WXYZ','IJKL'][Number(v)];
+   const variant=family==='face'?'base-face':family==='hidden'?'hidden-A':'edges';
+   return {...task,diagram:{type:'space',variant:'polyhedron',labels:{case:variant,names}}};
+  }
   if(lessonId==='snalazenje-u-prostoru'||lessonId==='poliedar'&&(/kock|ivica/.test(task.prompt)&&!task.math))diagram={type:'space',variant:'polyhedron',labels:{case:task.id==='sw-space-hidden-0'?'hidden-A':task.id==='sw-space-face-0'?'base-face':task.id==='sw-space-edges-0'||task.id==='o8-ms-4'?'vertex-edges':task.id==='o8-ms-6'?'diagonal':'edges'}};else if(lessonId==='poliedar')diagram=undefined;
   if(lessonId==='tacka-prava-ravan-osnove'&&/A.*p|p.*α|nekolinearne/.test(task.math+' '+task.prompt))diagram={type:'space',variant:'point-line-plane',labels:{case:/nekolinearne/.test(task.prompt)?'three':task.id==='sw-plane-four-0'?'four':'incidence'}};
-  if(task.id==='sw-plane-unique-0'||task.id==='o8-ms-3')diagram=undefined;
+  if(task.id.startsWith('sw-plane-unique-')||task.id==='o8-ms-3')diagram=undefined;
   if(task.id==='o8-tpr-7')diagram={type:'space',variant:'polyhedron',labels:{case:'tetrahedron'}};
-  if(task.id==='sw-plane-four-0')diagram={type:'space',variant:'point-line-plane',labels:{case:'four'}};
+  if(task.id.startsWith('sw-plane-four-'))diagram={type:'space',variant:'point-line-plane',labels:{case:'four',names:task.math.match(/Tačke ([A-Z]), ([A-Z]), ([A-Z]), ([A-Z])/)?.slice(1).join('')??'ABCD'}};
   if(task.id==='o8-tpr-6')diagram={type:'space',variant:'point-line-plane',labels:{case:'line-point'}};
   if(lessonId==='odnosi-pravih-ravni'&&/AB i /.test(task.math))diagram={type:'space',variant:'skew-lines',labels:{relation:/A_1B_1/.test(task.math)?'parallel':'skew'}};
   if(lessonId==='dve-ravni'&&/Gornja|donja|paralelne/.test(task.math))diagram={type:'space',variant:'planes',labels:{relation:'parallel'}};
   else if(lessonId==='dve-ravni'&&/presek|neparaleln|susednih/.test(task.prompt+' '+task.math))diagram={type:'space',variant:'planes',labels:{relation:'intersect'}};
+  if(task.id.startsWith('sw-normal-')){
+   const [family,v]=task.id.replace('sw-normal-','').split('-');
+   const names=['AB','KL','PQ','EF','WX','IJ'][Number(v)];
+   return {...task,diagram:{type:'space',variant:'orthogonal',labels:{case:family==='two'?'foot-A':family==='angle'?'angle':'parallel-normals',names}}};
+  }
+  if(task.id==='o8-pro-7'||task.id.startsWith('sw-project-endpoints-'))return {...task,diagram:undefined};
   if(lessonId==='ortogonalnost')diagram=/kocke/.test(task.prompt)?{type:'space',variant:'polyhedron',labels:{case:task.id==='o8-or-6'?'adjacent-faces':'normal-edge'}}:task.id==='o8-or-4'?{type:'space',variant:'planes',labels:{relation:'orthogonal'}}:/grešk/.test(task.prompt)?undefined:{type:'space',variant:'orthogonal',labels:{case:task.id==='sw-normal-parallel-0'?'parallel-normals':task.id==='sw-normal-angle-0'?'angle':task.id==='sw-normal-two-0'?'foot-A':'standard'}};
-  if(lessonId==='ortogonalna-projekcija'){const relation=/A∈α/.test(task.math)?'point':/normalne|najkraća|ista tačka/.test(task.prompt+' '+task.math)?'normal':/AB∥α/.test(task.math)?'parallel':/leži|AB⊂α/.test(task.prompt+' '+task.math)?'contained':'oblique';diagram={type:'space',variant:'projection',labels:{relation}};}
+  if(lessonId==='ortogonalna-projekcija'){const relation=/A∈α/.test(task.math)?'point':/normalne|najkraća|ista tačka/.test(task.prompt+' '+task.math)?'normal':/AB∥α/.test(task.math)?'parallel':/leži|AB⊂α/.test(task.prompt+' '+task.math)?'contained':'oblique';diagram={type:'space',variant:'projection',labels:{relation,...(task.id.startsWith('sw-project-reverse-')?{common:task.math.match(/tačka ([A-Z]′)/)?.[1]??'A′'}:{})}};}
  }
  // Pairwise sums are not side lengths; use an explicitly symbolic sketch.
  if(task.id.startsWith('ow-tv-pairs-'))diagram={type:'triangle',variant:'sides',labels:{a:'a',b:'b',c:'c'}};

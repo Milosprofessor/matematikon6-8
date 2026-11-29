@@ -1203,7 +1203,7 @@
     "Ne zaključuj da se prostorne prave seku samo zato što se njihove slike ukrštaju."
    ],
    "formulas": [
-    "dužina · širina · visina"
+    "Kocka: 8 temena, 12 ivica, 6 strana"
    ],
    "examples": [
     "Kocka ima 8 temena, 12 ivica i 6 strana.",
@@ -1213,9 +1213,9 @@
    "solved": {
     "question": "Koliko ivica kocke polazi iz jednog temena?",
     "steps": [
-     "Kocka ima tri prostorna pravca.",
-     "Iz svakog temena polazi po jedna ivica u svakom pravcu.",
-     "Polaze 3 ivice."
+     "U izabranom temenu osnove spajaju se dve ivice osnove.",
+     "Iz istog temena polazi još jedna bočna ivica.",
+     "Ukupno polaze 2+1=3 ivice."
     ]
    },
    "diagram": "space",
@@ -1454,7 +1454,7 @@
   {
    "id": "odnosi-pravih-ravni",
    "title": "Prave i ravni u prostoru",
-   "intro": "Dve prave u prostoru mogu da se seku, budu paralelne ili mimoilazne. Prava prema ravni može pripadati ravni, seći je ili biti paralelna sa njom.",
+   "intro": "Dve različite prave u prostoru mogu da se seku, budu paralelne ili mimoilazne. Prava prema ravni može pripadati ravni, seći je ili biti paralelna sa njom.",
    "rules": [
     "Paralelne prave su komplanarne i nemaju zajedničkih tačaka.",
     "Mimoilazne prave nisu u istoj ravni.",
@@ -1468,7 +1468,7 @@
    "examples": [
     "Naspramne ivice iste strane kocke su paralelne.",
     "Dve susedne ivice se seku u temenu.",
-    "Ivica AB i naspramna bočna ivica CC₁ mogu biti mimoilazne."
+    "U standardno označenoj kocki ivice AB i CC₁ pripadaju mimoilaznim pravama."
    ],
    "solved": {
     "question": "Kako nazivamo dve prave koje nisu komplanarne?",
@@ -1594,7 +1594,7 @@
    ],
    "examples": [
     "Gornja i donja strana kvadra leže u paralelnim ravnima.",
-    "Dve susedne strane kvadra seku se po ivici.",
+    "Dve susedne strane kvadra imaju zajedničku ivicu; njihove ravni seku se po celoj pravoj koja je sadrži.",
     "Dve sekuće prave određuju jednu ravan."
    ],
    "solved": {
@@ -1858,7 +1858,7 @@
   {
    "id": "ortogonalna-projekcija",
    "title": "Ortogonalna projekcija na ravan",
-   "intro": "Ortogonalnu projekciju dobijamo spuštanjem normala na ravan. Projekcija tačke je tačka, a projekcija duži može biti duž ili tačka.",
+   "intro": "Tačka u ravni je sama sebi ortogonalna projekcija. Za tačku van ravni projekcija je podnožje normale na ravan. Projekcija tačke je tačka, a projekcija duži može biti duž ili tačka.",
    "rules": [
     "Tačka u ravni projektuje se sama u sebe.",
     "Duž normalna na ravan projektuje se u tačku.",
@@ -1866,7 +1866,7 @@
    ],
    "formulas": [
     "A↦A′",
-    "AA′⊥α"
+    "AA′⊥α za A∉α"
    ],
    "examples": [
     "Ako A∈α, tada je A′=A.",
@@ -10678,7 +10678,7 @@
    ],
    "answer": "Isprekidana",
    "hint": "Skrivene ivice obično crtamo isprekidano.",
-   "solution": "Tačan je prvi odgovor.",
+   "solution": "Zaklonjene ivice se na ovoj skici crtaju isprekidano, a vidljive punom linijom.",
    "level": "basic",
    "skill": "Prostorno opažanje",
    "taskType": "citanje-crteza",
@@ -10767,7 +10767,7 @@
    ],
    "answer": "Naspramne strane su paralelne.",
    "hint": "Priseti se modela kutije.",
-   "solution": "Tačna je prva tvrdnja.",
+   "solution": "Naspramne strane kvadra leže u paralelnim ravnima, a kvadar ima 8 temena.",
    "level": "medium",
    "skill": "Prostorno opažanje",
    "practiceOnly": true,
@@ -10872,7 +10872,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "base-face"
+     "case": "base-face",
+     "names": "ABCD"
     }
    },
    "prerequisites": [
@@ -10908,7 +10909,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "base-face",
+     "names": "KLMN"
     }
    },
    "prerequisites": [
@@ -10942,7 +10944,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "base-face",
+     "names": "PQRS"
     }
    },
    "prerequisites": [
@@ -10976,7 +10979,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "base-face",
+     "names": "EFGH"
     }
    },
    "prerequisites": [
@@ -11010,7 +11014,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "base-face",
+     "names": "WXYZ"
     }
    },
    "prerequisites": [
@@ -11044,7 +11049,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "base-face",
+     "names": "IJKL"
     }
    },
    "prerequisites": [
@@ -11073,7 +11079,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "vertex-edges"
+     "case": "edges",
+     "names": "ABCD"
     }
    },
    "prerequisites": [
@@ -11104,7 +11111,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "edges",
+     "names": "KLMN"
     }
    },
    "prerequisites": [
@@ -11133,7 +11141,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "edges",
+     "names": "PQRS"
     }
    },
    "prerequisites": [
@@ -11162,7 +11171,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "edges",
+     "names": "EFGH"
     }
    },
    "prerequisites": [
@@ -11191,7 +11201,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "edges",
+     "names": "WXYZ"
     }
    },
    "prerequisites": [
@@ -11220,7 +11231,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "edges",
+     "names": "IJKL"
     }
    },
    "prerequisites": [
@@ -11254,7 +11266,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "hidden-A"
+     "case": "hidden-A",
+     "names": "ABCD"
     }
    },
    "prerequisites": [
@@ -11290,7 +11303,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "hidden-A",
+     "names": "KLMN"
     }
    },
    "prerequisites": [
@@ -11324,7 +11338,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "hidden-A",
+     "names": "PQRS"
     }
    },
    "prerequisites": [
@@ -11358,7 +11373,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "hidden-A",
+     "names": "EFGH"
     }
    },
    "prerequisites": [
@@ -11392,7 +11408,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "hidden-A",
+     "names": "WXYZ"
     }
    },
    "prerequisites": [
@@ -11426,7 +11443,8 @@
     "type": "space",
     "variant": "polyhedron",
     "labels": {
-     "case": "edges"
+     "case": "hidden-A",
+     "names": "IJKL"
     }
    },
    "prerequisites": [
@@ -11530,7 +11548,7 @@
   {
    "id": "o8-tpr-4",
    "prompt": "Dopuni zapis.",
-   "math": "Prava p pripada ravni α.",
+   "math": "Prava p leži u ravni α.",
    "kind": "choice",
    "choices": [
     "p⊂α",
@@ -11623,12 +11641,12 @@
   },
   {
    "id": "o8-tpr-7",
-   "prompt": "Koliko ravni određuju četiri nekomplanarne tačke?",
+   "prompt": "Koliko različitih ravni određuju sve trojke četiri nekomplanarne tačke?",
    "math": "",
    "kind": "input",
    "answer": "4",
    "hint": "Svake tri tačke određuju ravan.",
-   "solution": "Postoje četiri izbora trojki, pa 4 ravni.",
+   "solution": "Nijedne tri nisu kolinearne: da jesu, prava kroz njih i četvrta tačka dale bi zajedničku ravan. Svaka od četiri trojke određuje drugu ravan, jer bi poklapanje dve ravni smestilo sve četiri tačke u istu ravan.",
    "level": "advanced",
    "skill": "Određenost ravni",
    "practiceOnly": true,
@@ -12039,7 +12057,8 @@
     "type": "space",
     "variant": "point-line-plane",
     "labels": {
-     "case": "four"
+     "case": "four",
+     "names": "ABCD"
     }
    },
    "prerequisites": [
@@ -12070,6 +12089,14 @@
    "taskType": "plane-four",
    "errorCategory": "concept",
    "practiceOnly": true,
+   "diagram": {
+    "type": "space",
+    "variant": "point-line-plane",
+    "labels": {
+     "case": "four",
+     "names": "KLMN"
+    }
+   },
    "prerequisites": [
     "tacka-prava-ravan-osnove"
    ],
@@ -12097,6 +12124,14 @@
    "taskType": "plane-four",
    "errorCategory": "concept",
    "practiceOnly": true,
+   "diagram": {
+    "type": "space",
+    "variant": "point-line-plane",
+    "labels": {
+     "case": "four",
+     "names": "PQRS"
+    }
+   },
    "prerequisites": [
     "tacka-prava-ravan-osnove"
    ],
@@ -12124,6 +12159,14 @@
    "taskType": "plane-four",
    "errorCategory": "concept",
    "practiceOnly": true,
+   "diagram": {
+    "type": "space",
+    "variant": "point-line-plane",
+    "labels": {
+     "case": "four",
+     "names": "EFGH"
+    }
+   },
    "prerequisites": [
     "tacka-prava-ravan-osnove"
    ],
@@ -12151,6 +12194,14 @@
    "taskType": "plane-four",
    "errorCategory": "concept",
    "practiceOnly": true,
+   "diagram": {
+    "type": "space",
+    "variant": "point-line-plane",
+    "labels": {
+     "case": "four",
+     "names": "WXYZ"
+    }
+   },
    "prerequisites": [
     "tacka-prava-ravan-osnove"
    ],
@@ -12178,6 +12229,14 @@
    "taskType": "plane-four",
    "errorCategory": "concept",
    "practiceOnly": true,
+   "diagram": {
+    "type": "space",
+    "variant": "point-line-plane",
+    "labels": {
+     "case": "four",
+     "names": "IJKL"
+    }
+   },
    "prerequisites": [
     "tacka-prava-ravan-osnove"
    ],
@@ -12901,7 +12960,7 @@
   },
   {
    "id": "o8-dr-2",
-   "prompt": "Šta je presek dve neparalelne ravni?",
+   "prompt": "Šta je presek dve različite neparalelne ravni?",
    "math": "",
    "kind": "choice",
    "choices": [
@@ -13030,7 +13089,7 @@
    ],
    "answer": "Ne",
    "hint": "Ako imaju zajedničku tačku, seku se po pravoj.",
-   "solution": "Dve ravni se ili ne seku ili seku po pravoj.",
+   "solution": "Njihov presek može biti prazan, prava ili cela ravan ako se poklapaju. Ne može biti samo jedna tačka.",
    "level": "advanced",
    "skill": "Odnosi ravni",
    "practiceOnly": true,
@@ -13045,12 +13104,12 @@
   },
   {
    "id": "o8-dr-7",
-   "prompt": "Koliko ravni određuju četiri nekomplanarne tačke?",
+   "prompt": "Koliko različitih ravni određuju sve trojke četiri nekomplanarne tačke?",
    "math": "",
    "kind": "input",
    "answer": "4",
    "hint": "Svaka trojka određuje po jednu ravan.",
-   "solution": "Broj trojki je 4.",
+   "solution": "Ima četiri nekolinearne trojke. Dve trojke ne mogu odrediti istu ravan, jer bi ona sadržala sve četiri tačke. Zato postoje četiri različite ravni.",
    "level": "advanced",
    "skill": "Određenost ravni",
    "practiceOnly": true,
@@ -13647,7 +13706,7 @@
   },
   {
    "id": "o8-or-4",
-   "prompt": "Koja ravan je normalna na ravan poda u sobi?",
+   "prompt": "U sobi oblika kvadra, koja je ravan normalna na ravan poda?",
    "math": "",
    "kind": "choice",
    "choices": [
@@ -13771,7 +13830,7 @@
   {
    "id": "sw-normal-two-0",
    "prompt": "Da li dati uslov dokazuje p⊥α?",
-   "math": "p je normalna na dve prave ravni α koje se seku u podnožju A.",
+   "math": "p je normalna na dve različite prave ravni α koje se seku u podnožju A.",
    "kind": "choice",
    "choices": [
     "Da.",
@@ -13790,7 +13849,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "foot-A"
+     "case": "foot-A",
+     "names": "AB"
     }
    },
    "prerequisites": [
@@ -13806,7 +13866,7 @@
   {
    "id": "sw-normal-two-1",
    "prompt": "Da li dati uslov dokazuje p⊥α?",
-   "math": "p je normalna na dve prave ravni α koje se seku u podnožju K.",
+   "math": "p je normalna na dve različite prave ravni α koje se seku u podnožju K.",
    "kind": "choice",
    "choices": [
     "Da.",
@@ -13825,7 +13885,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "foot-A",
+     "names": "KL"
     }
    },
    "prerequisites": [
@@ -13840,7 +13901,7 @@
   {
    "id": "sw-normal-two-2",
    "prompt": "Da li dati uslov dokazuje p⊥α?",
-   "math": "p je normalna na dve prave ravni α koje se seku u podnožju P.",
+   "math": "p je normalna na dve različite prave ravni α koje se seku u podnožju P.",
    "kind": "choice",
    "choices": [
     "Da.",
@@ -13859,7 +13920,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "foot-A",
+     "names": "PQ"
     }
    },
    "prerequisites": [
@@ -13874,7 +13936,7 @@
   {
    "id": "sw-normal-two-3",
    "prompt": "Da li dati uslov dokazuje p⊥α?",
-   "math": "p je normalna na dve prave ravni α koje se seku u podnožju E.",
+   "math": "p je normalna na dve različite prave ravni α koje se seku u podnožju E.",
    "kind": "choice",
    "choices": [
     "Da.",
@@ -13893,7 +13955,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "foot-A",
+     "names": "EF"
     }
    },
    "prerequisites": [
@@ -13908,7 +13971,7 @@
   {
    "id": "sw-normal-two-4",
    "prompt": "Da li dati uslov dokazuje p⊥α?",
-   "math": "p je normalna na dve prave ravni α koje se seku u podnožju W.",
+   "math": "p je normalna na dve različite prave ravni α koje se seku u podnožju W.",
    "kind": "choice",
    "choices": [
     "Da.",
@@ -13927,7 +13990,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "foot-A",
+     "names": "WX"
     }
    },
    "prerequisites": [
@@ -13942,7 +14006,7 @@
   {
    "id": "sw-normal-two-5",
    "prompt": "Da li dati uslov dokazuje p⊥α?",
-   "math": "p je normalna na dve prave ravni α koje se seku u podnožju I.",
+   "math": "p je normalna na dve različite prave ravni α koje se seku u podnožju I.",
    "kind": "choice",
    "choices": [
     "Da.",
@@ -13961,7 +14025,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "foot-A",
+     "names": "IJ"
     }
    },
    "prerequisites": [
@@ -13995,7 +14060,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "parallel-normals"
+     "case": "parallel-normals",
+     "names": "AB"
     }
    },
    "prerequisites": [
@@ -14030,7 +14096,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "parallel-normals",
+     "names": "KL"
     }
    },
    "prerequisites": [
@@ -14064,7 +14131,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "parallel-normals",
+     "names": "PQ"
     }
    },
    "prerequisites": [
@@ -14098,7 +14166,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "parallel-normals",
+     "names": "EF"
     }
    },
    "prerequisites": [
@@ -14132,7 +14201,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "parallel-normals",
+     "names": "WX"
     }
    },
    "prerequisites": [
@@ -14166,7 +14236,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "parallel-normals",
+     "names": "IJ"
     }
    },
    "prerequisites": [
@@ -14180,7 +14251,7 @@
   },
   {
    "id": "sw-normal-angle-0",
-   "prompt": "Odredi ∠BOA.",
+   "prompt": "Odredi veličinu ugla ∠BOA u stepenima. Upiši samo broj.",
    "math": "p⊥α, O=p∩α; B∈p, A∈α; obe tačke su različite od O.",
    "kind": "input",
    "answer": "90",
@@ -14195,7 +14266,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "angle"
+     "case": "angle",
+     "names": "AB"
     }
    },
    "prerequisites": [
@@ -14210,7 +14282,7 @@
   },
   {
    "id": "sw-normal-angle-1",
-   "prompt": "Odredi ∠LOK.",
+   "prompt": "Odredi veličinu ugla ∠LOK u stepenima. Upiši samo broj.",
    "math": "p⊥α, O=p∩α; L∈p, K∈α; obe tačke su različite od O.",
    "kind": "input",
    "answer": "90",
@@ -14225,7 +14297,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "angle",
+     "names": "KL"
     }
    },
    "prerequisites": [
@@ -14239,7 +14312,7 @@
   },
   {
    "id": "sw-normal-angle-2",
-   "prompt": "Odredi ∠QOP.",
+   "prompt": "Odredi veličinu ugla ∠QOP u stepenima. Upiši samo broj.",
    "math": "p⊥α, O=p∩α; Q∈p, P∈α; obe tačke su različite od O.",
    "kind": "input",
    "answer": "90",
@@ -14254,7 +14327,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "angle",
+     "names": "PQ"
     }
    },
    "prerequisites": [
@@ -14268,7 +14342,7 @@
   },
   {
    "id": "sw-normal-angle-3",
-   "prompt": "Odredi ∠FOE.",
+   "prompt": "Odredi veličinu ugla ∠FOE u stepenima. Upiši samo broj.",
    "math": "p⊥α, O=p∩α; F∈p, E∈α; obe tačke su različite od O.",
    "kind": "input",
    "answer": "90",
@@ -14283,7 +14357,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "angle",
+     "names": "EF"
     }
    },
    "prerequisites": [
@@ -14297,7 +14372,7 @@
   },
   {
    "id": "sw-normal-angle-4",
-   "prompt": "Odredi ∠XOW.",
+   "prompt": "Odredi veličinu ugla ∠XOW u stepenima. Upiši samo broj.",
    "math": "p⊥α, O=p∩α; X∈p, W∈α; obe tačke su različite od O.",
    "kind": "input",
    "answer": "90",
@@ -14312,7 +14387,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "angle",
+     "names": "WX"
     }
    },
    "prerequisites": [
@@ -14326,7 +14402,7 @@
   },
   {
    "id": "sw-normal-angle-5",
-   "prompt": "Odredi ∠JOI.",
+   "prompt": "Odredi veličinu ugla ∠JOI u stepenima. Upiši samo broj.",
    "math": "p⊥α, O=p∩α; J∈p, I∈α; obe tačke su različite od O.",
    "kind": "input",
    "answer": "90",
@@ -14341,7 +14417,8 @@
     "type": "space",
     "variant": "orthogonal",
     "labels": {
-     "case": "standard"
+     "case": "angle",
+     "names": "IJ"
     }
    },
    "prerequisites": [
@@ -14480,8 +14557,8 @@
   },
   {
    "id": "o8-pro-5",
-   "prompt": "Šta povezuje A i A′?",
-   "math": "",
+   "prompt": "Koja prava prolazi kroz A i njegovu ortogonalnu projekciju A′?",
+   "math": "A∉α",
    "kind": "choice",
    "choices": [
     "Normala na ravan",
@@ -14546,8 +14623,8 @@
   },
   {
    "id": "o8-pro-7",
-   "prompt": "Izaberi tačan redosled.",
-   "math": "Kosa duž AB, njena projekcija A′B′",
+   "prompt": "Koja nejednakost uvek važi?",
+   "math": "Duž AB i njena ortogonalna projekcija A′B′ na α",
    "kind": "choice",
    "choices": [
     "AB≥A′B′",
@@ -14555,20 +14632,13 @@
     "Uvek AB=A′B′"
    ],
    "answer": "AB≥A′B′",
-   "hint": "Jednakost je samo pri paralelnosti.",
-   "solution": "Duž nije kraća od svoje ortogonalne projekcije.",
+   "hint": "Prvo razmotri duž sa krajevima jednako udaljenim od ravni i na istoj strani ravni.",
+   "solution": "AB≥A′B′. Jednakost važi kada prava AB leži u ravni ili je paralelna sa njom; za kosu i normalnu duž nejednakost je stroga.",
    "level": "advanced",
    "skill": "Ortogonalna projekcija",
    "practiceOnly": true,
    "taskType": "opsti-zakljucak",
    "errorCategory": "rule",
-   "diagram": {
-    "type": "space",
-    "variant": "projection",
-    "labels": {
-     "relation": "oblique"
-    }
-   },
    "lesson": "ortogonalna-projekcija",
    "area": "tacka-prava-ravan",
    "sources": [
@@ -14594,13 +14664,6 @@
    "taskType": "project-endpoints",
    "errorCategory": "concept",
    "practiceOnly": true,
-   "diagram": {
-    "type": "space",
-    "variant": "projection",
-    "labels": {
-     "relation": "oblique"
-    }
-   },
    "prerequisites": [
     "ortogonalna-projekcija"
    ],
@@ -14629,13 +14692,6 @@
    "taskType": "project-endpoints",
    "errorCategory": "concept",
    "practiceOnly": true,
-   "diagram": {
-    "type": "space",
-    "variant": "projection",
-    "labels": {
-     "relation": "oblique"
-    }
-   },
    "prerequisites": [
     "ortogonalna-projekcija"
    ],
@@ -14663,13 +14719,6 @@
    "taskType": "project-endpoints",
    "errorCategory": "concept",
    "practiceOnly": true,
-   "diagram": {
-    "type": "space",
-    "variant": "projection",
-    "labels": {
-     "relation": "oblique"
-    }
-   },
    "prerequisites": [
     "ortogonalna-projekcija"
    ],
@@ -14697,13 +14746,6 @@
    "taskType": "project-endpoints",
    "errorCategory": "concept",
    "practiceOnly": true,
-   "diagram": {
-    "type": "space",
-    "variant": "projection",
-    "labels": {
-     "relation": "oblique"
-    }
-   },
    "prerequisites": [
     "ortogonalna-projekcija"
    ],
@@ -14731,13 +14773,6 @@
    "taskType": "project-endpoints",
    "errorCategory": "concept",
    "practiceOnly": true,
-   "diagram": {
-    "type": "space",
-    "variant": "projection",
-    "labels": {
-     "relation": "oblique"
-    }
-   },
    "prerequisites": [
     "ortogonalna-projekcija"
    ],
@@ -14765,13 +14800,6 @@
    "taskType": "project-endpoints",
    "errorCategory": "concept",
    "practiceOnly": true,
-   "diagram": {
-    "type": "space",
-    "variant": "projection",
-    "labels": {
-     "relation": "oblique"
-    }
-   },
    "prerequisites": [
     "ortogonalna-projekcija"
    ],
@@ -15008,7 +15036,8 @@
     "type": "space",
     "variant": "projection",
     "labels": {
-     "relation": "normal"
+     "relation": "normal",
+     "common": "A′"
     }
    },
    "prerequisites": [
@@ -15043,7 +15072,8 @@
     "type": "space",
     "variant": "projection",
     "labels": {
-     "relation": "normal"
+     "relation": "normal",
+     "common": "K′"
     }
    },
    "prerequisites": [
@@ -15077,7 +15107,8 @@
     "type": "space",
     "variant": "projection",
     "labels": {
-     "relation": "normal"
+     "relation": "normal",
+     "common": "P′"
     }
    },
    "prerequisites": [
@@ -15111,7 +15142,8 @@
     "type": "space",
     "variant": "projection",
     "labels": {
-     "relation": "normal"
+     "relation": "normal",
+     "common": "E′"
     }
    },
    "prerequisites": [
@@ -15145,7 +15177,8 @@
     "type": "space",
     "variant": "projection",
     "labels": {
-     "relation": "normal"
+     "relation": "normal",
+     "common": "W′"
     }
    },
    "prerequisites": [
@@ -15179,7 +15212,8 @@
     "type": "space",
     "variant": "projection",
     "labels": {
-     "relation": "normal"
+     "relation": "normal",
+     "common": "I′"
     }
    },
    "prerequisites": [
@@ -15224,7 +15258,7 @@
   },
   {
    "id": "o8-po-2",
-   "prompt": "Odredi broj ivica E.",
+   "prompt": "Odredi broj ivica E konveksnog poliedra.",
    "math": "V=6, F=5",
    "kind": "input",
    "answer": "9",
@@ -15267,7 +15301,7 @@
   },
   {
    "id": "o8-po-4",
-   "prompt": "Odredi F.",
+   "prompt": "Odredi broj strana F konveksnog poliedra.",
    "math": "V=8, E=12",
    "kind": "input",
    "answer": "6",
@@ -15336,12 +15370,12 @@
   },
   {
    "id": "o8-po-7",
-   "prompt": "Odredi V.",
+   "prompt": "Odredi broj temena V konveksnog poliedra.",
    "math": "E=15, F=7",
    "kind": "input",
    "answer": "10",
    "hint": "Koristi V−15+7=2.",
-   "solution": "V=10.",
+   "solution": "V−15+7=2, pa je V−8=2 i V=10.",
    "level": "medium",
    "skill": "Ojlerova formula",
    "practiceOnly": true,
