@@ -561,7 +561,7 @@ export const learningByLesson:Record<string,LessonLearning> = {
     ],
     "steps": [
       "Proveri vrednost podeljka pre očitavanja koordinate ili crtanja tačke.",
-      "Za poredak poredi decimalne zapise; za blizinu nuli poredi apsolutne vrednosti. Sve dodatne uslove proveri na dobijenoj koordinati."
+      "Poređaj najpre suprotne pozitivne brojeve. Kako je 2,70>2,65, među negativnim brojevima važi obrnuti poredak: −2,70<−2,65. Za blizinu nuli uporedi apsolutne vrednosti."
     ],
     "why": "Podeljci predstavljaju jednake dužine, ali jedan podeljak ne mora vredeti 1.",
     "caution": "Za približan položaj π piši ≈, a ne znak jednakosti.",

@@ -50,6 +50,13 @@ with sync_playwright() as pw:
    assert {'A','B','C','3','c'}<=set(svg.locator('text').all_text_contents())
   for id in lesson['work']:
    card=page.locator('.task-card');assert card.get_attribute('data-task-id')==id;t=bank[id]
+   if id=="7-6g":
+    diagram=card.get_by_role("img",name=re.compile("malo desno od oznake 3"))
+    assert "bliže broju 3 nego broju 4" in diagram.aria_snapshot()
+    assert all(option not in diagram.aria_snapshot() for option in t["choices"])
+    dot=float(diagram.locator(".accent-dot").get_attribute("cx"))
+    left,right= [float(diagram.get_by_text(str(n),exact=True).get_attribute("x")) for n in (3,4)]
+    assert left<dot<(left+right)/2
    if id=="ow-quad-area-0":
     svg=card.locator(".precise-diagram svg")
     assert {"A","B","C","D","3","4","12","?"}<=set(svg.locator("text").all_text_contents())

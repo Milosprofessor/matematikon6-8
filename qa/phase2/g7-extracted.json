@@ -742,7 +742,7 @@
    "intro": "Realne brojeve prikazujemo tačkama na brojnoj pravoj. Kada broj nema konačan decimalni zapis, za položaj koristimo datu približnu vrednost.",
    "rules": [
     "Levo su manji, a desno veći brojevi.",
-    "Decimalne zapise upoređujemo cifru po cifru.",
+    "Za negativne brojeve poredak je obrnut od poretka njihovih suprotnih brojeva. Pošto je 2,70>2,65, važi −2,70<−2,65.",
     "Suprotni brojevi su jednako udaljeni od nule.",
     "Najpre odredi između koja dva susedna cela broja se broj nalazi."
    ],
@@ -807,7 +807,7 @@
     },
     {
      "title": "Poređenje i provera uslova",
-     "text": "Za poredak poredi decimalne zapise; za blizinu nuli poredi apsolutne vrednosti. Sve dodatne uslove proveri na dobijenoj koordinati.",
+     "text": "Poređaj najpre suprotne pozitivne brojeve. Kako je 2,70>2,65, među negativnim brojevima važi obrnuti poredak: −2,70<−2,65. Za blizinu nuli uporedi apsolutne vrednosti.",
      "definition": false,
      "formulas": [],
      "visualIndexes": [],
@@ -9668,6 +9668,7 @@
    "practiceOnly": true,
    "diagram": {
     "type": "number-line",
+    "description": "Brojna prava. Tačka A je malo desno od oznake 3, bliže broju 3 nego broju 4.",
     "min": 1,
     "max": 5,
     "points": [

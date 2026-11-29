@@ -127,7 +127,7 @@ export const septemberTasks:Record<string,Task[]>={
   ],
   "brojna-prava":[
     P(C("7-6f","Između kojih celih brojeva je broj?","−2,65",["−4 i −3","−3 i −2","−2 i −1"],"−3 i −2","Uporedi −2,65 sa susednim celim brojevima.","Važi −3<−2,65<−2.","basic","Položaj realnog broja"),"ogranicavanje-decimalnog-broja","method"),
-    P(C("7-6g","Odredi najbolju procenu tačke A.","",["2,2","π","3,8"],"π","Tačka A je malo desno od broja 3.","Položaj tačke odgovara broju π≈3,14.","medium","Brojna prava"),"citanje-pribliznog-polozaja","diagram",{type:"number-line",min:1,max:5,points:[{value:3.14,label:"A"}]}),
+    P(C("7-6g","Odredi najbolju procenu tačke A.","",["2,2","π","3,8"],"π","Tačka A je malo desno od broja 3.","Položaj tačke odgovara broju π≈3,14.","medium","Brojna prava"),"citanje-pribliznog-polozaja","diagram",{type:"number-line",description:"Brojna prava. Tačka A je malo desno od oznake 3, bliže broju 3 nego broju 4.",min:1,max:5,points:[{value:3.14,label:"A"}]}),
     P(I("7-6h","Odredi suprotan broj.","−2,75","2,75","Suprotne tačke su jednako udaljene od nule.","Broju −2,75 suprotan je broj 2,75.","medium","Brojna prava"),"suprotna-koordinata","concept"),
     P(C("7-6i","Uporedi.","π __ 4",["<",">","="],"<","Broj π nalazi se između 3 i 4.","Pošto je 3<π<4, važi π<4.","advanced","Poređenje realnih brojeva"),"poredjenje-polozajem","method"),
     P(C("7-6j","Koja tačka je najbliža nuli?","A(−3,72), B(1,4), C(−0,9)",["A","B","C"],"C","Uporedi rastojanja koordinata od nule.","Najmanju apsolutnu vrednost ima −0,9, zato je C najbliža nuli.","advanced","Brojna prava"),"udaljenost-od-nule","method"),

@@ -113,3 +113,11 @@ Proverena su 23 zadatka i četiri primera. Za 1,010010001… primer, urađeni pr
 Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka, uz proveru ćirilice, razlomka i napretka posle osvežavanja. Preostalih 13 zadataka, uključujući 7-5c iz dopunske banke, provereno je u izvozu. Identifikatori, redosled i ključevi su očuvani. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
 
 Ukupno 367/995 zadataka i 16/49 lekcija. Sledeća je brojna-prava, prvi zadatak 7-6a.
+
+## Realni brojevi na brojnoj pravoj
+
+Proverena su 23 zadatka i pet primera. Učenik sada dobija obrazloženje −2,70<−2,65 iz obrnutog poretka u odnosu na pozitivne suprotne brojeve. U stvarnoj kartici 7-6g pristupačno ime slike opisuje A malo desno od oznake 3, bliže 3 nego 4. U oba prikaza test je očitao opis iz stabla pristupačnosti, proverio da se ne navodi nijedna ponuđena opcija i nezavisno izmerio položaj tačke u odnosu na podeoke 3 i 4.
+
+Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka uz proveru ćirilice i napretka posle osvežavanja. Ostalih 13 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta. Stablo pristupačnosti provereno je u Chromium-u; fizički čitač ekrana nije korišćen.
+
+Ukupno 390/995 zadataka i 17/49 lekcija. Sledeća je intervali, prvi zadatak 7-7a.
