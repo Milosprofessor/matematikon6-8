@@ -361,3 +361,13 @@ test('recenzija linearnih jednačina: nula, skup rešenja, domen i prikaz granic
  assert.match(tasks('svodjenje-jednacina').get('svodjenje-jednacina-2').prompt,/najmanji pozitivan ceo broj/);
  assert.equal(tasks('linearne-nejednacine').get('o8-ln-5').diagram.points.length,0);
 });
+
+
+test('recenzija tela: površina zavisi od sličnosti, voda od stalnog preseka i Pitagora počinje formulom',()=>{
+ const lesson=id=>all.find(x=>x.lesson.id===id).lesson;
+ const tasks=id=>{const l=lesson(id);return new Map(tasksForLesson(id,l.tasks).map(t=>[t.id,t]));};
+ assert.match(lesson('prizma-mreza').solved.steps[0],/a²\+b²=c².*3²\+4²=c²/);
+ assert.match(tasks('prizma-mreza').get('prizma-mreza-10').prompt,/Slična kopija prizme/);
+ assert.match(tasks('prizma-zapremina').get('prizma-zapremina-9').prompt,/stalnim horizontalnim presekom.*ne preliva/);
+ assert.match(tasks('piramida-elementi').get('piramida-elementi-10').solution,/a²\+b²=c².*12²\+5²=s²/);
+});

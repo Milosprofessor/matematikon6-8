@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[3]
 data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 bank={t['id']:t for t in data['bank']}
-lessons=data['lessons'][:23]
+lessons=data['lessons'][:27]
 if len(sys.argv)>1:
     lessons=[l for l in lessons if l['id'] in sys.argv[1:]]
     assert lessons,sys.argv
@@ -44,7 +44,7 @@ with sync_playwright() as pw:
             assert examples.count()==1, (l['id'],section.locator('summary').all_text_contents())
             if examples.get_attribute('open') is None:click(examples.locator('summary'))
             assert not re.search(r'\[\[frac:|undefined|NaN',section.inner_text())
-            if l['id']=='kratko-obnavljanje-7':pythagoras(examples.inner_text())
+            if l['id'] in ('kratko-obnavljanje-7','prizma-mreza'):pythagoras(examples.inner_text())
             if l['id'] in ('samerljive-duzi','talesova-teorema','stavovi-slicnosti','primene-slicnosti','slicnost-pravougli'):
                 assert examples.locator('.frac:visible').count()>=2
                 stacked(examples)
@@ -66,6 +66,9 @@ with sync_playwright() as pw:
                 if id=='svodjenje-jednacina-2':
                     assert 'najmanji pozitivan ceo broj' in card.inner_text()
                 if id=='o8-pj-5':assert 'uzastopna cela broja' in card.inner_text()
+                if id=='prizma-mreza-10':assert 'Slična kopija' in card.inner_text()
+                if id=='prizma-zapremina-9':assert 'stalnim horizontalnim presekom' in card.inner_text()
+                if id=='prizma-mreza-9':assert 'bez poklopca' in card.inner_text()
                 if id=='8-4k': assert card.locator('.precise-diagram').count()==0
                 if id in ('8-4a','8-4g','8-4i','8-4j','sw-tales-remaining-0'):
                     svg=card.locator('.precise-diagram svg')
@@ -96,7 +99,7 @@ with sync_playwright() as pw:
                 if id=='8-7i':assert 'objekta koji model predstavlja' in card.inner_text()
                 if id in ('8r-3','8r-4','sw-r7-area-0','sw-r7-triangle-0','sw-r7-perimeter-0','8-1i','8-2h','8-4c'):
                     assert 'Upiši samo broj' in card.inner_text()
-                solution_check=i==0 or id in ('8r-3','8r-4','sw-r7-error-0','sw-r7-triangle-0','8-4a','8-4k') or '[[frac:' in t['solution']
+                solution_check=i==0 or id in ('8r-3','8r-4','sw-r7-error-0','sw-r7-triangle-0','8-4a','8-4k','piramida-elementi-10') or '[[frac:' in t['solution']
                 if solution_check:
                     if t['kind']=='choice':click(card.locator('.choices button').nth(next(i for i,c in enumerate(t['choices']) if c!=t['answer'])))
                     else:card.locator('input').fill('9999')
@@ -107,7 +110,7 @@ with sync_playwright() as pw:
                     if '[['+'frac:' in t['solution']:
                         card.locator('.frac:visible').first.wait_for()
                         stacked(card)
-                    if id in ('8r-4','sw-r7-triangle-0'):pythagoras(card.inner_text())
+                    if id in ('8r-4','sw-r7-triangle-0','piramida-elementi-10'):pythagoras(card.inner_text())
                     if id=='sw-r7-error-0':assert 'kvadrat desne je 25' in card.inner_text()
                 if t['kind']=='choice':click(card.locator('.choices button').nth(t['choices'].index(t['answer'])))
                 else:card.locator('input').fill(t['answer'])

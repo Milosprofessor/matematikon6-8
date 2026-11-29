@@ -2954,8 +2954,8 @@
    "solved": {
     "question": "Prava trostrana prizma ima u osnovi pravougli trougao sa katetama 3 i 4 cm, a visinu 10 cm. Odredi površinu.",
     "steps": [
-     "Hipotenuza je 5 cm, pa je obim osnove 12 cm.",
-     "B=3·4:2=6 cm², a M=12·10=120 cm².",
+     "U pravouglom trouglu važi a²+b²=c². Zamenom: 3²+4²=c², pa je c²=25. Pozitivna hipotenuza je 5 cm, a obim osnove je 12 cm.",
+     "B=[[frac:3·4|2]]=6 cm², a M=12·10=120 cm².",
      "P=2·6+120=132 cm²."
     ]
    },
@@ -3057,7 +3057,7 @@
     "Prizma zapremine 96 cm³ i visine 8 cm ima osnovu površine 96:8=12 cm²."
    ],
    "solved": {
-    "question": "Akvarijum ima unutrašnju osnovu 40 cm puta 25 cm. Koliko litara vode sadrži do visine 30 cm?",
+    "question": "Akvarijum u obliku kvadra ima unutrašnju osnovu 40 cm puta 25 cm. Koliko litara vode sadrži do visine 30 cm?",
     "steps": [
      "Površina osnove je 40·25=1000 cm².",
      "V=1000·30=30 000 cm³.",
@@ -19810,7 +19810,7 @@
   },
   {
    "id": "prizma-mreza-4",
-   "prompt": "Odredi omotač u cm².",
+   "prompt": "Odredi površinu omotača prave prizme u cm². Upiši samo broj.",
    "math": "O=18 cm, H=5 cm",
    "hint": "Posmatraj razvijen omotač.",
    "solution": "M=18·5=90 cm².",
@@ -19870,7 +19870,7 @@
   },
   {
    "id": "prizma-mreza-7",
-   "prompt": "Kolika je visina u cm?",
+   "prompt": "Kolika je visina prave prizme u cm? Upiši samo broj.",
    "math": "P=150 cm², B=15 cm², O=20 cm",
    "hint": "Od ukupne površine oduzmi površine osnova.",
    "solution": "M=120 cm², H=120:20=6 cm.",
@@ -19915,10 +19915,10 @@
   },
   {
    "id": "prizma-mreza-9",
-   "prompt": "Otvorena kutija ima osnovu 8 cm puta 5 cm i visinu 3 cm. Koliko cm² kartona treba bez preklopa?",
+   "prompt": "Kutija u obliku kvadra bez poklopca ima dno 8 cm puta 5 cm i visinu 3 cm. Koliko cm² kartona treba bez preklopa?",
    "math": "",
    "hint": "Kutija nema poklopac.",
-   "solution": "Jedna osnova ima 40 cm², omotač 2·(8+5)·3=78 cm².",
+   "solution": "Dno ima 8·5=40 cm², a četiri bočne strane imaju 2·(8+5)·3=78 cm². Ukupno treba 40+78=118 cm² kartona.",
    "taskType": "otvorena-kutija",
    "answer": "118",
    "kind": "input",
@@ -19935,7 +19935,7 @@
   },
   {
    "id": "prizma-mreza-10",
-   "prompt": "Sve ivice prizme uvećane su 3 puta. Koliko puta se povećala površina?",
+   "prompt": "Slična kopija prizme ima tri puta veće odgovarajuće dužine. Koliko puta je njena površina veća od površine početne prizme?",
    "math": "",
    "hint": "Svaka strana se uvećava u dva pravca.",
    "solution": "Svaka površina raste 3·3=9 puta.",
@@ -20170,7 +20170,7 @@
   },
   {
    "id": "prizma-zapremina-7",
-   "prompt": "Koliko litara ima pun kvadar unutrašnjih dimenzija 50 cm, 20 cm i 30 cm?",
+   "prompt": "Koliko litara vode staje u posudu oblika kvadra unutrašnjih dimenzija 50 cm, 20 cm i 30 cm?",
    "math": "",
    "hint": "Pretvori sve dužine u decimetre.",
    "solution": "5·2·3=30 dm³.",
@@ -20209,10 +20209,10 @@
   },
   {
    "id": "prizma-zapremina-9",
-   "prompt": "U posudi osnove 250 cm² nivo vode poraste 4 cm posle potapanja kamena. Kolika je zapremina potpuno potopljenog kamena u cm³?",
+   "prompt": "U uspravnoj posudi sa stalnim horizontalnim presekom površine 250 cm² kamen je potpuno potopljen. Nivo vode poraste 4 cm i voda se ne preliva. Kolika je zapremina kamena u cm³?",
    "math": "",
    "hint": "Kamen istisne istu zapreminu vode.",
-   "solution": "Porast nivoa odgovara zapremini 250·4=1000 cm³.",
+   "solution": "Potopljeni kamen istisne svoju zapreminu vode. Porast nivoa u posudi stalnog preseka daje V=250·4=1000 cm³.",
    "taskType": "istiskivanje",
    "answer": "1000",
    "kind": "input",
@@ -20228,7 +20228,7 @@
   },
   {
    "id": "prizma-zapremina-10",
-   "prompt": "Dve prizme imaju istu zapreminu. Prva ima dvostruko veću osnovu. Kakva je njena visina?",
+   "prompt": "Dve prizme imaju istu zapreminu. Površina osnove prve je dvostruko veća od površine osnove druge. Kakva je njena visina u odnosu na visinu druge?",
    "math": "",
    "hint": "Proizvod B·H mora ostati isti.",
    "solution": "Kad se B udvostruči, H se prepolovi.",
@@ -20567,7 +20567,7 @@
    "prompt": "Pravilna četvorostrana piramida ima visinu 12 cm, a od centra osnove do temena je 5 cm. Kolika je bočna ivica u cm?",
    "math": "",
    "hint": "Visina je normalna na spoj centra sa temenom.",
-   "solution": "Bočna ivica je hipotenuza, a 12²+5²=169=13².",
+   "solution": "U pravouglom preseku su katete 12 cm i 5 cm, a bočna ivica je hipotenuza s. Od a²+b²=c² dobijamo 12²+5²=s², pa je s²=169. Pošto je dužina pozitivna, s=13 cm.",
    "taskType": "pitagorina-teorema",
    "answer": "13",
    "kind": "input",
@@ -20643,7 +20643,7 @@
   },
   {
    "id": "piramida-elementi-14",
-   "prompt": "Čime se razlikuju pravilna trostrana piramida i pravilni tetraedar?",
+   "prompt": "Koje svojstvo uvek ima pravilni tetraedar, a pravilna trostrana piramida ne mora da ga ima?",
    "math": "",
    "hint": "Pravilnost piramide ne izjednačava bočnu i osnovnu ivicu.",
    "solution": "Pravilni tetraedar ima četiri jednakostranična trougla, a pravilna trostrana piramida može imati bočne ivice druge dužine od osnovnih.",
