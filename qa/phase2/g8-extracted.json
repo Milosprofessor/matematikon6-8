@@ -2128,12 +2128,12 @@
    "rules": [
     "Leva i desna strana moraju imati jednake vrednosti za rešenje.",
     "Proveru radimo zamenom nepoznate dobijenim brojem.",
-    "Linearna jednačina sa jednom nepoznatom može se svesti na oblik ax+b=0."
+    "Posle sređivanja razmatramo ax+b=0. Ako je a≠0, postoji jedno rešenje; ako je a=0, jednakost b=0 važi za svaki x ili ni za jedan."
    ],
    "formulas": [
     "ax+b=0",
-    "a≠0",
-    "x=−[[frac:b|a]]"
+    "a≠0 ⇒ x=−[[frac:b|a]]",
+    "a=0 ⇒ proveri b=0"
    ],
    "examples": [
     "x+5=12 ima rešenje x=7.",
@@ -2235,9 +2235,8 @@
     "Sredi slične članove pre završnog deljenja."
    ],
    "formulas": [
-    "a=b ⇒ a+c=b+c",
-    "a=b ⇒ ac=bc",
-    "c≠0"
+    "a=b ⇔ a+c=b+c",
+    "a=b ⇔ ac=bc (c≠0)"
    ],
    "examples": [
     "x−4=9 ⇒ x=13.",
@@ -2641,8 +2640,8 @@
    "title": "Linearne nejednačine",
    "intro": "Nejednačina traži sve brojeve za koje je nejednakost tačna. Rešenja prikazujemo na brojnoj pravoj.",
    "rules": [
-    "Dodavanje istog broja ne menja znak nejednakosti.",
-    "Pri množenju ili deljenju negativnim brojem znak se obrće.",
+    "Dodavanje ili oduzimanje istog broja na obe strane ne menja smer nejednakosti.",
+    "Pri množenju ili deljenju obe strane pozitivnim brojem smer ostaje isti; pri množenju ili deljenju negativnim brojem smer se obrće.",
     "Prazan kružić ne uključuje granicu; pun kružić je uključuje."
    ],
    "formulas": [
@@ -2659,8 +2658,8 @@
     "question": "Reši −3x+2≥11.",
     "steps": [
      "Oduzmi 2: −3x≥9.",
-     "Podeli sa −3 i obrni znak.",
-     "x≤−3."
+     "Podeli obe strane sa −3 i obrni smer: x≤−3.",
+     "Za x=−3 leva strana je 11, pa granica pripada rešenju."
     ]
    },
    "month": "november",
@@ -2681,7 +2680,7 @@
     },
     {
      "title": "Pravilo",
-     "text": "Dodavanje istog broja ne menja znak nejednakosti.",
+     "text": "Dodavanje ili oduzimanje istog broja na obe strane ne menja smer nejednakosti.",
      "definition": false,
      "formulas": [
       "u<v, c>0 ⇒ cu<cv",
@@ -2695,7 +2694,7 @@
     },
     {
      "title": "Postupak",
-     "text": "Pri množenju ili deljenju negativnim brojem znak se obrće.",
+     "text": "Pri množenju ili deljenju obe strane pozitivnim brojem smer ostaje isti; pri množenju ili deljenju negativnim brojem smer se obrće.",
      "definition": false,
      "formulas": [],
      "visualIndexes": [],
@@ -15833,7 +15832,7 @@
   },
   {
    "id": "o8-lj-5",
-   "prompt": "Koliko rešenja ima?",
+   "prompt": "Šta je skup rešenja u skupu realnih brojeva?",
    "math": "x+3=x+3",
    "kind": "choice",
    "choices": [
@@ -16080,7 +16079,7 @@
    "kind": "input",
    "answer": "-1",
    "hint": "Uvrsti x=−2.",
-   "solution": "2·(−2)+3=-1.",
+   "solution": "2·(−2)+3=−1.",
    "level": "medium",
    "skill": "Pojam jednačine",
    "taskType": "eqconcept-parameter",
@@ -16103,7 +16102,7 @@
    "kind": "input",
    "answer": "-3",
    "hint": "Uvrsti x=−2.",
-   "solution": "3·(−2)+3=-3.",
+   "solution": "3·(−2)+3=−3.",
    "level": "medium",
    "skill": "Pojam jednačine",
    "taskType": "eqconcept-parameter",
@@ -16125,7 +16124,7 @@
    "kind": "input",
    "answer": "-5",
    "hint": "Uvrsti x=−2.",
-   "solution": "4·(−2)+3=-5.",
+   "solution": "4·(−2)+3=−5.",
    "level": "medium",
    "skill": "Pojam jednačine",
    "taskType": "eqconcept-parameter",
@@ -16147,7 +16146,7 @@
    "kind": "input",
    "answer": "-7",
    "hint": "Uvrsti x=−2.",
-   "solution": "5·(−2)+3=-7.",
+   "solution": "5·(−2)+3=−7.",
    "level": "medium",
    "skill": "Pojam jednačine",
    "taskType": "eqconcept-parameter",
@@ -16169,7 +16168,7 @@
    "kind": "input",
    "answer": "-9",
    "hint": "Uvrsti x=−2.",
-   "solution": "6·(−2)+3=-9.",
+   "solution": "6·(−2)+3=−9.",
    "level": "medium",
    "skill": "Pojam jednačine",
    "taskType": "eqconcept-parameter",
@@ -16191,7 +16190,7 @@
    "kind": "input",
    "answer": "-11",
    "hint": "Uvrsti x=−2.",
-   "solution": "7·(−2)+3=-11.",
+   "solution": "7·(−2)+3=−11.",
    "level": "medium",
    "skill": "Pojam jednačine",
    "taskType": "eqconcept-parameter",
@@ -16382,7 +16381,7 @@
    ],
    "answer": "x=4+9",
    "hint": "Dodaj 9 na obe strane.",
-   "solution": "x=13.",
+   "solution": "Dodaj 9 obema stranama: x−9+9=4+9, pa je x=13. Provera: 13−9=4.",
    "level": "basic",
    "skill": "Ekvivalentne transformacije",
    "taskType": "izbor-koraka",
@@ -16401,7 +16400,7 @@
    "kind": "input",
    "answer": "7",
    "hint": "Podeli obe strane sa 6.",
-   "solution": "x=7.",
+   "solution": "Podeli obe strane sa 6: x=[[frac:42|6]]=7. Provera: 6·7=42.",
    "level": "basic",
    "skill": "Ekvivalentne transformacije",
    "taskType": "deljenje-obe-strane",
@@ -17010,8 +17009,8 @@
    "math": "7x−5=4x+16",
    "kind": "input",
    "answer": "7",
-   "hint": "Prebaci članove sa x na jednu stranu.",
-   "solution": "3x=21, pa je x=7.",
+   "hint": "Oduzmi 4x na obe strane, pa dodaj 5.",
+   "solution": "7x−5=4x+16. Oduzmi 4x i dodaj 5 obema stranama: 3x=21, pa je x=7. Provera: 7·7−5=4·7+16=44.",
    "level": "medium",
    "skill": "Rešavanje jednačina",
    "taskType": "nepoznata-na-obe-strane",
@@ -17408,11 +17407,11 @@
   {
    "id": "ow-solve-twosides-0",
    "prompt": "Odredi x.",
-   "math": "2(x−2)+3=1x+8",
+   "math": "2(x−2)+3=x+8",
    "kind": "input",
    "answer": "9",
    "hint": "Oslobodi se zagrada i grupiši članove.",
-   "solution": "2x−4+3=1x+8; x=9.",
+   "solution": "2x−4+3=x+8. Oduzmi član sa x na desnoj strani od obe strane. Dodaj 1 obema stranama: x=9.",
    "level": "advanced",
    "skill": "Rešavanje jednačina",
    "taskType": "solve-twosides",
@@ -17435,7 +17434,7 @@
    "kind": "input",
    "answer": "12",
    "hint": "Oslobodi se zagrada i grupiši članove.",
-   "solution": "3x−6+3=2x+9; x=12.",
+   "solution": "3x−6+3=2x+9. Oduzmi član sa x na desnoj strani od obe strane. Dodaj 3 obema stranama: x=12.",
    "level": "advanced",
    "skill": "Rešavanje jednačina",
    "taskType": "solve-twosides",
@@ -17457,7 +17456,7 @@
    "kind": "input",
    "answer": "15",
    "hint": "Oslobodi se zagrada i grupiši članove.",
-   "solution": "4x−8+3=3x+10; x=15.",
+   "solution": "4x−8+3=3x+10. Oduzmi član sa x na desnoj strani od obe strane. Dodaj 5 obema stranama: x=15.",
    "level": "advanced",
    "skill": "Rešavanje jednačina",
    "taskType": "solve-twosides",
@@ -17479,7 +17478,7 @@
    "kind": "input",
    "answer": "18",
    "hint": "Oslobodi se zagrada i grupiši članove.",
-   "solution": "5x−10+3=4x+11; x=18.",
+   "solution": "5x−10+3=4x+11. Oduzmi član sa x na desnoj strani od obe strane. Dodaj 7 obema stranama: x=18.",
    "level": "advanced",
    "skill": "Rešavanje jednačina",
    "taskType": "solve-twosides",
@@ -17501,7 +17500,7 @@
    "kind": "input",
    "answer": "21",
    "hint": "Oslobodi se zagrada i grupiši članove.",
-   "solution": "6x−12+3=5x+12; x=21.",
+   "solution": "6x−12+3=5x+12. Oduzmi član sa x na desnoj strani od obe strane. Dodaj 9 obema stranama: x=21.",
    "level": "advanced",
    "skill": "Rešavanje jednačina",
    "taskType": "solve-twosides",
@@ -17523,7 +17522,7 @@
    "kind": "input",
    "answer": "24",
    "hint": "Oslobodi se zagrada i grupiši članove.",
-   "solution": "7x−14+3=6x+13; x=24.",
+   "solution": "7x−14+3=6x+13. Oduzmi član sa x na desnoj strani od obe strane. Dodaj 11 obema stranama: x=24.",
    "level": "advanced",
    "skill": "Rešavanje jednačina",
    "taskType": "solve-twosides",
@@ -17580,7 +17579,7 @@
   },
   {
    "id": "o8-pj-3",
-   "prompt": "Odredi širinu pravougaonika.",
+   "prompt": "Odredi širinu pravougaonika u cm. Upiši samo broj.",
    "math": "O=34 cm, a=10 cm",
    "kind": "input",
    "answer": "7",
@@ -17600,7 +17599,7 @@
   {
    "id": "o8-pj-4",
    "prompt": "Izaberi jednačinu.",
-   "math": "Pet puta veći broj od x je 35.",
+   "math": "Proizvod broja x i broja 5 je 35.",
    "kind": "choice",
    "choices": [
     "5x=35",
@@ -17624,8 +17623,8 @@
   },
   {
    "id": "o8-pj-5",
-   "prompt": "Odredi dva uzastopna broja.",
-   "math": "Zbir je 41; upiši manji.",
+   "prompt": "Dva uzastopna cela broja imaju zbir 41. Upiši manji broj.",
+   "math": "",
    "kind": "input",
    "answer": "20",
    "hint": "Brojevi su x i x+1.",
@@ -17668,8 +17667,8 @@
   },
   {
    "id": "o8-pj-7",
-   "prompt": "Odredi kraću stranicu.",
-   "math": "Duža je 4 cm duža, O=40 cm.",
+   "prompt": "Odredi kraću stranicu pravougaonika u cm. Upiši samo broj.",
+   "math": "Duža stranica je za 4 cm duža od kraće, a obim je 40 cm.",
    "kind": "input",
    "answer": "8",
    "hint": "Neka je kraća x, a duža x+4.",
@@ -17688,8 +17687,8 @@
   },
   {
    "id": "ow-application-price-0",
-   "prompt": "Odredi cenu jedne sveske.",
-   "math": "2 jednakih svezaka košta 160 dinara.",
+   "prompt": "Odredi cenu jedne sveske u dinarima. Upiši samo broj.",
+   "math": "Za 2 sveske iste cene plaćeno je 160 dinara.",
    "kind": "input",
    "answer": "80",
    "hint": "Neka je x cena jedne sveske.",
@@ -17711,8 +17710,8 @@
   },
   {
    "id": "ow-application-price-1",
-   "prompt": "Odredi cenu jedne sveske.",
-   "math": "3 jednakih svezaka košta 270 dinara.",
+   "prompt": "Odredi cenu jedne sveske u dinarima. Upiši samo broj.",
+   "math": "Za 3 sveske iste cene plaćeno je 270 dinara.",
    "kind": "input",
    "answer": "90",
    "hint": "Neka je x cena jedne sveske.",
@@ -17733,8 +17732,8 @@
   },
   {
    "id": "ow-application-price-2",
-   "prompt": "Odredi cenu jedne sveske.",
-   "math": "4 jednakih svezaka košta 400 dinara.",
+   "prompt": "Odredi cenu jedne sveske u dinarima. Upiši samo broj.",
+   "math": "Za 4 sveske iste cene plaćeno je 400 dinara.",
    "kind": "input",
    "answer": "100",
    "hint": "Neka je x cena jedne sveske.",
@@ -17755,8 +17754,8 @@
   },
   {
    "id": "ow-application-price-3",
-   "prompt": "Odredi cenu jedne sveske.",
-   "math": "5 jednakih svezaka košta 550 dinara.",
+   "prompt": "Odredi cenu jedne sveske u dinarima. Upiši samo broj.",
+   "math": "Za 5 sveske iste cene plaćeno je 550 dinara.",
    "kind": "input",
    "answer": "110",
    "hint": "Neka je x cena jedne sveske.",
@@ -17777,8 +17776,8 @@
   },
   {
    "id": "ow-application-price-4",
-   "prompt": "Odredi cenu jedne sveske.",
-   "math": "6 jednakih svezaka košta 720 dinara.",
+   "prompt": "Odredi cenu jedne sveske u dinarima. Upiši samo broj.",
+   "math": "Za 6 sveske iste cene plaćeno je 720 dinara.",
    "kind": "input",
    "answer": "120",
    "hint": "Neka je x cena jedne sveske.",
@@ -17799,8 +17798,8 @@
   },
   {
    "id": "ow-application-price-5",
-   "prompt": "Odredi cenu jedne sveske.",
-   "math": "7 jednakih svezaka košta 910 dinara.",
+   "prompt": "Odredi cenu jedne sveske u dinarima. Upiši samo broj.",
+   "math": "Za 7 sveske iste cene plaćeno je 910 dinara.",
    "kind": "input",
    "answer": "130",
    "hint": "Neka je x cena jedne sveske.",
@@ -17822,7 +17821,7 @@
   {
    "id": "ow-application-error-0",
    "prompt": "Izaberi ispravnu jednačinu.",
-   "math": "Stariji brat je 4 godine stariji. Zajedno imaju 20 godine. Mlađi ima x.",
+   "math": "Stariji brat je za 4 godine stariji od mlađeg. Zbir njihovih godina je 20. Mlađi ima x godina.",
    "kind": "choice",
    "choices": [
     "x+(x+4)=20",
@@ -17850,7 +17849,7 @@
   {
    "id": "ow-application-error-1",
    "prompt": "Izaberi ispravnu jednačinu.",
-   "math": "Stariji brat je 4 godine stariji. Zajedno imaju 22 godine. Mlađi ima x.",
+   "math": "Stariji brat je za 4 godine stariji od mlađeg. Zbir njihovih godina je 22. Mlađi ima x godina.",
    "kind": "choice",
    "choices": [
     "x+(x+4)=22",
@@ -17877,7 +17876,7 @@
   {
    "id": "ow-application-error-2",
    "prompt": "Izaberi ispravnu jednačinu.",
-   "math": "Stariji brat je 4 godine stariji. Zajedno imaju 24 godine. Mlađi ima x.",
+   "math": "Stariji brat je za 4 godine stariji od mlađeg. Zbir njihovih godina je 24. Mlađi ima x godina.",
    "kind": "choice",
    "choices": [
     "x+(x+4)=24",
@@ -17904,7 +17903,7 @@
   {
    "id": "ow-application-error-3",
    "prompt": "Izaberi ispravnu jednačinu.",
-   "math": "Stariji brat je 4 godine stariji. Zajedno imaju 26 godine. Mlađi ima x.",
+   "math": "Stariji brat je za 4 godine stariji od mlađeg. Zbir njihovih godina je 26. Mlađi ima x godina.",
    "kind": "choice",
    "choices": [
     "x+(x+4)=26",
@@ -17931,7 +17930,7 @@
   {
    "id": "ow-application-error-4",
    "prompt": "Izaberi ispravnu jednačinu.",
-   "math": "Stariji brat je 4 godine stariji. Zajedno imaju 28 godine. Mlađi ima x.",
+   "math": "Stariji brat je za 4 godine stariji od mlađeg. Zbir njihovih godina je 28. Mlađi ima x godina.",
    "kind": "choice",
    "choices": [
     "x+(x+4)=28",
@@ -17958,7 +17957,7 @@
   {
    "id": "ow-application-error-5",
    "prompt": "Izaberi ispravnu jednačinu.",
-   "math": "Stariji brat je 4 godine stariji. Zajedno imaju 30 godine. Mlađi ima x.",
+   "math": "Stariji brat je za 4 godine stariji od mlađeg. Zbir njihovih godina je 30. Mlađi ima x godina.",
    "kind": "choice",
    "choices": [
     "x+(x+4)=30",
@@ -17988,8 +17987,8 @@
    "math": "Trećina zbirke uvećana za 3 sličica jednaka je polovini zbirke.",
    "kind": "input",
    "answer": "18",
-   "hint": "Postavi jednačinu x/3+a=x/2.",
-   "solution": "2x+18=3x, pa je x=18.",
+   "hint": "Označi ukupan broj sličica sa x. Trećina i polovina su [[frac:x|3]] i [[frac:x|2]].",
+   "solution": "Jednačina je [[frac:x|3]]+3=[[frac:x|2]]. Pomnoži obe strane sa 6: 2x+18=3x, pa je x=18. Provera: 6+3=9.",
    "level": "advanced",
    "skill": "Primena jednačine",
    "taskType": "application-fraction",
@@ -18011,8 +18010,8 @@
    "math": "Trećina zbirke uvećana za 4 sličica jednaka je polovini zbirke.",
    "kind": "input",
    "answer": "24",
-   "hint": "Postavi jednačinu x/3+a=x/2.",
-   "solution": "2x+24=3x, pa je x=24.",
+   "hint": "Označi ukupan broj sličica sa x. Trećina i polovina su [[frac:x|3]] i [[frac:x|2]].",
+   "solution": "Jednačina je [[frac:x|3]]+4=[[frac:x|2]]. Pomnoži obe strane sa 6: 2x+24=3x, pa je x=24. Provera: 8+4=12.",
    "level": "advanced",
    "skill": "Primena jednačine",
    "taskType": "application-fraction",
@@ -18033,8 +18032,8 @@
    "math": "Trećina zbirke uvećana za 5 sličica jednaka je polovini zbirke.",
    "kind": "input",
    "answer": "30",
-   "hint": "Postavi jednačinu x/3+a=x/2.",
-   "solution": "2x+30=3x, pa je x=30.",
+   "hint": "Označi ukupan broj sličica sa x. Trećina i polovina su [[frac:x|3]] i [[frac:x|2]].",
+   "solution": "Jednačina je [[frac:x|3]]+5=[[frac:x|2]]. Pomnoži obe strane sa 6: 2x+30=3x, pa je x=30. Provera: 10+5=15.",
    "level": "advanced",
    "skill": "Primena jednačine",
    "taskType": "application-fraction",
@@ -18055,8 +18054,8 @@
    "math": "Trećina zbirke uvećana za 6 sličica jednaka je polovini zbirke.",
    "kind": "input",
    "answer": "36",
-   "hint": "Postavi jednačinu x/3+a=x/2.",
-   "solution": "2x+36=3x, pa je x=36.",
+   "hint": "Označi ukupan broj sličica sa x. Trećina i polovina su [[frac:x|3]] i [[frac:x|2]].",
+   "solution": "Jednačina je [[frac:x|3]]+6=[[frac:x|2]]. Pomnoži obe strane sa 6: 2x+36=3x, pa je x=36. Provera: 12+6=18.",
    "level": "advanced",
    "skill": "Primena jednačine",
    "taskType": "application-fraction",
@@ -18077,8 +18076,8 @@
    "math": "Trećina zbirke uvećana za 7 sličica jednaka je polovini zbirke.",
    "kind": "input",
    "answer": "42",
-   "hint": "Postavi jednačinu x/3+a=x/2.",
-   "solution": "2x+42=3x, pa je x=42.",
+   "hint": "Označi ukupan broj sličica sa x. Trećina i polovina su [[frac:x|3]] i [[frac:x|2]].",
+   "solution": "Jednačina je [[frac:x|3]]+7=[[frac:x|2]]. Pomnoži obe strane sa 6: 2x+42=3x, pa je x=42. Provera: 14+7=21.",
    "level": "advanced",
    "skill": "Primena jednačine",
    "taskType": "application-fraction",
@@ -18099,8 +18098,8 @@
    "math": "Trećina zbirke uvećana za 8 sličica jednaka je polovini zbirke.",
    "kind": "input",
    "answer": "48",
-   "hint": "Postavi jednačinu x/3+a=x/2.",
-   "solution": "2x+48=3x, pa je x=48.",
+   "hint": "Označi ukupan broj sličica sa x. Trećina i polovina su [[frac:x|3]] i [[frac:x|2]].",
+   "solution": "Jednačina je [[frac:x|3]]+8=[[frac:x|2]]. Pomnoži obe strane sa 6: 2x+48=3x, pa je x=48. Provera: 16+8=24.",
    "level": "advanced",
    "skill": "Primena jednačine",
    "taskType": "application-fraction",
@@ -18136,10 +18135,10 @@
   },
   {
    "id": "svodjenje-jednacina-2",
-   "prompt": "Koji broj može ukloniti oba imenioca?",
+   "prompt": "Koji je najmanji pozitivan ceo broj kojim treba pomnožiti obe strane da uklonimo oba imenioca?",
    "math": "[[frac:x|3]]+[[frac:x|4]]=7",
    "hint": "Potraži zajednički sadržalac.",
-   "solution": "Broj 12 deljiv je i sa 3 i sa 4.",
+   "solution": "NZS brojeva 3 i 4 je 12. Množenjem obe strane sa 12 dobijamo 4x+3x=84.",
    "taskType": "zajednički-sadržalac",
    "answer": "12",
    "kind": "choice",
@@ -18304,7 +18303,7 @@
    "prompt": "Koliko realnih rešenja ima jednačina?",
    "math": "(x−2)²=x²−4x",
    "hint": "U razvijenom kvadratu proveri slobodan član.",
-   "solution": "Posle skraćivanja ostaje 4=0.",
+   "solution": "Razvij levi kvadrat: x²−4x+4=x²−4x. Oduzmi x²−4x obema stranama. Ostaje 4=0, pa je skup rešenja prazan.",
    "taskType": "broj-rešenja",
    "answer": "0",
    "kind": "input",
@@ -18494,7 +18493,7 @@
   },
   {
    "id": "o8-ln-5",
-   "prompt": "Izaberi prikaz granice.",
+   "prompt": "Izaberi prikaz skupa rešenja na brojnoj pravoj.",
    "math": "x≥2",
    "kind": "choice",
    "choices": [
@@ -18514,12 +18513,7 @@
     "type": "number-line",
     "min": -2,
     "max": 6,
-    "points": [
-     {
-      "value": 2,
-      "label": "2"
-     }
-    ]
+    "points": []
    },
    "lesson": "linearne-nejednacine",
    "area": "linearne-jednacine",
@@ -19286,7 +19280,7 @@
   },
   {
    "id": "slozene-nejednacine-14",
-   "prompt": "Koji znak daje punu tačku sa polupravom ulevo?",
+   "prompt": "Koji znak daje punu tačku sa polupravom ulevo kada je x na levoj strani znaka?",
    "math": "",
    "hint": "Levo su manji brojevi.",
    "solution": "Puna tačka uključuje granicu, pa biramo manje ili jednako.",
@@ -19366,7 +19360,7 @@
    ],
    "answer": "Prazan kružić kod 2, zraka desno",
    "hint": "Broj 2 nije uključen; veći brojevi su desno.",
-   "solution": "Tačan je prvi prikaz.",
+   "solution": "Broj 2 nije u skupu rešenja, zato je kružić prazan; svi brojevi veći od 2 su nadesno.",
    "level": "advanced",
    "skill": "Linearna nejednačina",
    "taskType": "brojna-prava",
@@ -19390,7 +19384,7 @@
    ],
    "answer": "5x−3=12",
    "hint": "Nepoznata je na prvi stepen.",
-   "solution": "Prva jednačina je linearna.",
+   "solution": "U 5x−3=12 nepoznata je prvog stepena. Kvadratni i recipročni izraz nisu linearni.",
    "level": "basic",
    "skill": "Pojam jednačine",
    "taskType": "prepoznavanje",

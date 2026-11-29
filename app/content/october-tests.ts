@@ -49,7 +49,7 @@ export const octoberAreaTests = {
     ],
     "linearne-jednacine":[
       L(C("ot8l-1","Da li je x=4 rešenje?","3x−2=10",["Da","Ne"],"Da","Uvrsti 4.","3·4−2=10.","basic","Pojam jednačine",{taskType:"provera-resenja"}),"pojam-linearne-jednacine"),
-      L(C("ot8l-2","Izaberi linearnu jednačinu.","",["5x−3=12","x²=16","1/x=2"],"5x−3=12","Nepoznata je na prvi stepen.","Prva jednačina je linearna.","basic","Pojam jednačine",{taskType:"prepoznavanje"}),"pojam-linearne-jednacine"),
+      L(C("ot8l-2","Izaberi linearnu jednačinu.","",["5x−3=12","x²=16","1/x=2"],"5x−3=12","Nepoznata je na prvi stepen.","U 5x−3=12 nepoznata je prvog stepena. Kvadratni i recipročni izraz nisu linearni.","basic","Pojam jednačine",{taskType:"prepoznavanje"}),"pojam-linearne-jednacine"),
       L(I("ot8l-3","Odredi x.","7x=−42","-6","Podeli obe strane sa 7.","x=−6.","basic","Ekvivalentne transformacije",{taskType:"deljenje-obe-strane"}),"ekvivalentne-transformacije"),
       L(C("ot8l-4","Koja transformacija nije dozvoljena?","",["Deljenje obe strane nulom","Dodavanje 4 obema stranama","Množenje obe strane sa −3"],"Deljenje obe strane nulom","Nulom se ne deli.","Ta transformacija nije definisana.","medium","Ekvivalentne transformacije",{taskType:"nedozvoljena-transformacija"}),"ekvivalentne-transformacije"),
       L(I("ot8l-5","Odredi x.","4(x−2)=2x+10","9","Ukloni zagradu i izdvoji x.","4x−8=2x+10, 2x=18, x=9.","medium","Rešavanje jednačina",{taskType:"nepoznata-na-obe-strane"}),"resavanje-linearnih-jednacina"),
@@ -57,7 +57,7 @@ export const octoberAreaTests = {
       L(I("ot8l-7","Odredi broj.","Trostruki broj umanjen za 7 je 20.","9","Napiši 3x−7=20.","3x=27, pa je x=9.","medium","Primena jednačina",{taskType:"tekst-u-jednacinu"}),"primena-linearnih-jednacina"),
       L(I("ot8l-8","Odredi kraću stranicu.","Duža je 5 cm duža, O=46 cm.","9","Neka je kraća x.","2(x+x+5)=46, 4x=36, x=9 cm.","advanced","Primena jednačina",{taskType:"vise-uslova"}),"primena-linearnih-jednacina"),
       L(C("ot8l-9","Reši.","−3x≤12",["x≥−4","x≤−4","x≥4"],"x≥−4","Pri deljenju negativnim brojem obrni znak.","x≥−4.","medium","Linearna nejednačina",{taskType:"promena-znaka"}),"linearne-nejednacine"),
-      L(C("ot8l-10","Izaberi prikaz.","x>2",["Prazan kružić kod 2, zraka desno","Pun kružić kod 2, zraka desno","Prazan kružić kod 2, zraka levo"],"Prazan kružić kod 2, zraka desno","Broj 2 nije uključen; veći brojevi su desno.","Tačan je prvi prikaz.","advanced","Linearna nejednačina",{taskType:"brojna-prava"}),"linearne-nejednacine")
+      L(C("ot8l-10","Izaberi prikaz.","x>2",["Prazan kružić kod 2, zraka desno","Pun kružić kod 2, zraka desno","Prazan kružić kod 2, zraka levo"],"Prazan kružić kod 2, zraka desno","Broj 2 nije uključen; veći brojevi su desno.","Broj 2 nije u skupu rešenja, zato je kružić prazan; svi brojevi veći od 2 su nadesno.","advanced","Linearna nejednačina",{taskType:"brojna-prava"}),"linearne-nejednacine")
     ]
   }
 };

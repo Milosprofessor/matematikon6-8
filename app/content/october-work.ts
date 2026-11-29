@@ -189,7 +189,7 @@ register("poliedar",[
 ]);
 register("pojam-linearne-jednacine",[
  v=>{const a=v+2,b=v+3;return Q("eqconcept","table",v,"Koja vrednost iz tabele je rešenje?",a+"x="+a*b+"; x: "+(b-1)+", "+b+", "+(b+1),[String(b-1),String(b),String(b+1)],String(b),"Proveri svaku ponuđenu vrednost.","Za x="+b+" leve i desne strane su jednake.","medium","Pojam jednačine","calculation")},
- v=>{const a=v+2;return N("eqconcept","parameter",v,"Dopuni desnu stranu da x=−2 bude rešenje.",a+"x+3=__",3-2*a,"Uvrsti x=−2.",a+"·(−2)+3="+(3-2*a)+".","medium","Pojam jednačine","sign")},
+ v=>{const a=v+2;return N("eqconcept","parameter",v,"Dopuni desnu stranu da x=−2 bude rešenje.",a+"x+3=__",3-2*a,"Uvrsti x=−2.",a+"·(−2)+3="+String(3-2*a).replace("-", "−")+".","medium","Pojam jednačine","sign")},
  v=>{const a=v+2;return Q("eqconcept","common",v,"Koji broj rešava obe jednačine?","x+2="+(a+2)+" i 3x="+3*a,[String(a-1),String(a),String(a+1)],String(a),"Proveri oba uslova.","x="+a+" zadovoljava obe jednakosti.","advanced","Pojam jednačine","method")}
 ]);
 register("ekvivalentne-transformacije",[
@@ -200,12 +200,12 @@ register("ekvivalentne-transformacije",[
 register("resavanje-linearnih-jednacina",[
  v=>{const a=v+3;return N("solve","fraction",v,"Odredi x.","[[frac:x|2]]="+a,2*a,"Pomnoži obe strane sa 2.","x="+2*a+".","basic","Rešavanje jednačina")},
  v=>{const a=v+3;return N("solve","decimal",v,"Odredi x.","0,5x+"+a+"="+(a+3),6,"Oduzmi isti broj, pa podeli koeficijentom.","0,5x=3; x=6.","medium","Rešavanje jednačina","calculation")},
- v=>{const a=v+2;return N("solve","twosides",v,"Odredi x.",a+"(x−2)+3="+(a-1)+"x+"+(a+6),3*a+3,"Oslobodi se zagrada i grupiši članove.",a+"x−"+2*a+"+3="+(a-1)+"x+"+(a+6)+"; x="+(3*a+3)+".","advanced","Rešavanje jednačina")}
+ v=>{const a=v+2;return N("solve","twosides",v,"Odredi x.",a+"(x−2)+3="+(a===2?"x":(a-1)+"x")+"+"+(a+6),3*a+3,"Oslobodi se zagrada i grupiši članove.",a+"x−"+2*a+"+3="+(a===2?"x":(a-1)+"x")+"+"+(a+6)+". Oduzmi član sa x na desnoj strani od obe strane. Dodaj "+(2*a-3)+" obema stranama: x="+(3*a+3)+".","advanced","Rešavanje jednačina")}
 ]);
 register("primena-linearnih-jednacina",[
- v=>{const a=v+2,b=80+10*v;return N("application","price",v,"Odredi cenu jedne sveske.",a+" jednakih svezaka košta "+a*b+" dinara.",b,"Neka je x cena jedne sveske.",a+"x="+a*b+"; x="+b+" dinara.","basic","Primena jednačine")},
- v=>{const a=v+8;return Q("application","error",v,"Izaberi ispravnu jednačinu.","Stariji brat je 4 godine stariji. Zajedno imaju "+(2*a+4)+" godine. Mlađi ima x.",["x+(x+4)="+(2*a+4),"x+4x="+(2*a+4),"x+(x−4)="+(2*a+4)],"x+(x+4)="+(2*a+4),"Stariji ima x+4, ne 4x.","Sabiramo x i x+4.","medium","Primena jednačine","method")},
- v=>{const a=v+3;return N("application","fraction",v,"Koliko sličica ima cela zbirka?","Trećina zbirke uvećana za "+a+" sličica jednaka je polovini zbirke.",6*a,"Postavi jednačinu x/3+a=x/2.","2x+"+6*a+"=3x, pa je x="+6*a+".","advanced","Primena jednačine")}
+ v=>{const a=v+2,b=80+10*v;return N("application","price",v,"Odredi cenu jedne sveske u dinarima. Upiši samo broj.","Za "+a+" sveske iste cene plaćeno je "+a*b+" dinara.",b,"Neka je x cena jedne sveske.",a+"x="+a*b+"; x="+b+" dinara.","basic","Primena jednačine")},
+ v=>{const a=v+8;return Q("application","error",v,"Izaberi ispravnu jednačinu.","Stariji brat je za 4 godine stariji od mlađeg. Zbir njihovih godina je "+(2*a+4)+". Mlađi ima x godina.",["x+(x+4)="+(2*a+4),"x+4x="+(2*a+4),"x+(x−4)="+(2*a+4)],"x+(x+4)="+(2*a+4),"Stariji ima x+4, ne 4x.","Sabiramo x i x+4.","medium","Primena jednačine","method")},
+ v=>{const a=v+3;return N("application","fraction",v,"Koliko sličica ima cela zbirka?","Trećina zbirke uvećana za "+a+" sličica jednaka je polovini zbirke.",6*a,"Označi ukupan broj sličica sa x. Trećina i polovina su [[frac:x|3]] i [[frac:x|2]].","Jednačina je [[frac:x|3]]+"+a+"=[[frac:x|2]]. Pomnoži obe strane sa 6: 2x+"+6*a+"=3x, pa je x="+6*a+". Provera: "+2*a+"+"+a+"="+3*a+".","advanced","Primena jednačine")}
 ]);
 register("linearne-nejednacine",[
  v=>{const a=v+2;return Q("inequality","boundary",v,"Da li granični broj pripada rešenju?","x>"+a+"; broj "+a,["Da","Ne"],"Ne","Znak > ne uključuje jednakost.",a+" nije veće od sebe, pa ne pripada rešenju.","medium","Linearna nejednačina","concept")},

@@ -66,7 +66,21 @@ const grade8AuditFields={
  'o8-pro-7':['prompt', 'math', 'hint', 'solution'],
  'o8-po-2':['prompt'],
  'o8-po-4':['prompt'],
- 'o8-po-7':['prompt', 'solution']
+ 'o8-po-7':['prompt', 'solution'],
+ 'ow-eqconcept-parameter-0':['solution'],
+ 'o8-lj-5':['prompt'],
+ 'o8-et-1':['solution'],
+ 'o8-et-2':['solution'],
+ 'o8-rj-2':['hint', 'solution'],
+ 'ow-solve-twosides-0':['math', 'solution'],
+ 'o8-pj-4':['math'],
+ 'ow-application-price-0':['prompt', 'math'],
+ 'o8-pj-3':['prompt'],
+ 'ow-application-error-0':['math'],
+ 'o8-pj-5':['prompt', 'math'],
+ 'o8-pj-7':['prompt', 'math'],
+ 'ow-application-fraction-0':['hint', 'solution'],
+ 'o8-ln-5':['prompt']
 };
 test('zadaci čuvaju ID, nivo i tok rada uz dokumentovane matematičke ispravke audita',()=>{
  let count=0;for(const original of fixture){const current=all.find(x=>x.grade.id===original.grade&&x.lesson.id===original.lessonId);if(!current)continue;const tasks=lessonWorkTasks(current.lesson.id,tasksForLesson(current.lesson.id,current.lesson.tasks));assert.deepEqual(tasks.map(t=>t.id),original.tasks.map(t=>t.id));for(let i=0;i<10;i++){const expected=original.tasks[i],actual=tasks[i];for(const key of Object.keys(expected)){if(grade8AuditFields[expected.id]?.includes(key))continue;if(expected.id==='o8-pro-3'&&['math','hint','solution'].includes(key))continue;assert.deepEqual(actual[key],expected[key],expected.id+'/'+key);}count++;}}assert.equal(count,590);
@@ -335,4 +349,15 @@ test('recenzija prostora: sve varijante prikazuju baš zadate oznake i uslove',(
  assert.equal(proj.get('o8-pro-5').math,'A∉α');
  assert.equal(proj.get('o8-pro-7').diagram,undefined);
  assert.match(tasks('poliedar').get('o8-po-2').prompt,/konveksnog/);
+});
+
+
+test('recenzija linearnih jednačina: nula, skup rešenja, domen i prikaz granice',()=>{
+ const lesson=id=>all.find(x=>x.lesson.id===id).lesson;
+ const tasks=id=>{const l=lesson(id);return new Map(tasksForLesson(id,l.tasks).map(t=>[t.id,t]));};
+ assert.match(lesson('pojam-linearne-jednacine').rules.join(' '),/a=0.*b=0/);
+ assert.match(lesson('ekvivalentne-transformacije').formulas.join(' '),/a=b ⇔ ac=bc .*c≠0/);
+ assert.match(tasks('primena-linearnih-jednacina').get('o8-pj-5').prompt,/uzastopna cela broja/);
+ assert.match(tasks('svodjenje-jednacina').get('svodjenje-jednacina-2').prompt,/najmanji pozitivan ceo broj/);
+ assert.equal(tasks('linearne-nejednacine').get('o8-ln-5').diagram.points.length,0);
 });

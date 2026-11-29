@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[3]
 data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 bank={t['id']:t for t in data['bank']}
-lessons=data['lessons'][:16]
+lessons=data['lessons'][:23]
 if len(sys.argv)>1:
     lessons=[l for l in lessons if l['id'] in sys.argv[1:]]
     assert lessons,sys.argv
@@ -61,6 +61,11 @@ with sync_playwright() as pw:
                 if id=='o8-pro-5':assert 'A∉α' in card.inner_text()
                 if id=='o8-pro-7':assert card.locator('.precise-diagram').count()==0
                 if id=='sw-normal-angle-0':assert 'Upiši samo broj' in card.inner_text()
+                if id=='o8-ln-5':
+                    assert card.locator('.precise-diagram .accent-dot').count()==0
+                if id=='svodjenje-jednacina-2':
+                    assert 'najmanji pozitivan ceo broj' in card.inner_text()
+                if id=='o8-pj-5':assert 'uzastopna cela broja' in card.inner_text()
                 if id=='8-4k': assert card.locator('.precise-diagram').count()==0
                 if id in ('8-4a','8-4g','8-4i','8-4j','sw-tales-remaining-0'):
                     svg=card.locator('.precise-diagram svg')

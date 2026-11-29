@@ -20,7 +20,14 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 | Ortogonalnost | 25 | 1 |
 | Ortogonalna projekcija na ravan | 26 | 2 |
 | Poliedar | 21 | 1 |
-| **Ukupno** | **393 / 908** | **22** |
+| Pojam linearne jednačine | 27 | 2 |
+| Ekvivalentne transformacije | 27 | 2 |
+| Rešavanje linearnih jednačina | 26 | 2 |
+| Primena linearnih jednačina | 26 | 1 |
+| Svođenje na linearnu jednačinu | 18 | 5 |
+| Linearne nejednačine | 26 | 1 |
+| Složenije linearne nejednačine | 15 | 2 |
+| **Ukupno** | **558 / 908** | **37** |
 
 ## Matematički i metodički nalazi
 
@@ -47,11 +54,19 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 - Ortogonalnost i projekcija. U kriterijumu za normalu potrebne su dve različite sekuće prave ravni kroz podnožje. U svim varijantama oznake tačaka sada odgovaraju crtežu. Prava AA′ definisana je kada je A van ravni; u ravni je A=A′. Opšte poređenje AB≥A′B′ razlikuje jednakost kod paralelne ili sadržane duži od stroge nejednakosti kod kose ili normalne duži. Crtež koji bi unapred pokazao traženi postupak uklonjen je iz tog pitanja.
 - Poliedri. Ojlerova formula koristi pretpostavku konveksnosti. Provereni su primena formule za broj temena, ivica i strana i svih šest varijanti brojeva koji ne mogu pripadati konveksnom poliedru. Ključevi i izbori ostali su isti.
 
+## Linearne jednačine i nejednačine
+
+- Sređeni oblik ax+b=0 razlikuje jedno rešenje (a≠0), identitet (a=b=0) i kontradikciju (a=0, b≠0). Provera se radi zamenom u početnu jednačinu.
+- Ekvivalentni koraci eksplicitno menjaju obe strane. Množenje i deljenje čuvaju skup rešenja samo nenultim brojem; množenje nulom može promeniti taj skup. Pri rešavanju sa zagradama uvedene su eksplicitne operacije na obe strane i provera.
+- Tekstualni zadaci navode uzastopne cele brojeve, koji broj učenik upisuje, jedinicu i na šta se odnosi model. Kod sličica se prvo postavlja jednačina sa horizontalnim razlomcima, potom se uklanjaju imenioci i radi provera u kontekstu.
+- Pitanje o zajedničkom imeniocu sada traži najmanji pozitivan ceo množilac, pa više pozitivnih zajedničkih sadržalaca ne može biti drugi tačan izbor. Posle poništavanja kvadratnih članova razlikuju se linearni slučaj i kontradikcija.
+- Kod nejednačina je potvrđen smer pri operaciji pozitivnim ili negativnim brojem. Brojna prava uz pitanje o zatvorenoj polupravoj više ne prikazuje unapred puni kružić. Provereni su celobrojna granica, otvoreni i zatvoreni krajevi, realni kontekst budžeta i nemoguća ili uvek tačna nejednačina.
+
 ## Dokazi i ograničenja
 
-- Nezavisna provera: `python qa/phase2c/grade8/verify-uvod.py` (Fraction, celobrojni račun, SymPy). Uz `verify-slicnost.py` i `verify-prostor.py` obuhvata 393 ključa, sve generisane varijante iz ovih lekcija i 22 stavke iz provera. Provereni su i teorija i prikazani primeri. Na učeničkom ekranu provere oblasti Sličnost i Tačka, prava i ravan završene su sa po 10/10. Oba rezultata ostaju posle osvežavanja (`browser-slicnost-check.py`). Dve stavke iz godišnje provere, o Talesu i projekciji, proverene su u banci, ne kao deo cele godišnje provere.
+- Nezavisna provera: `python qa/phase2c/grade8/verify-uvod.py` (Fraction, celobrojni račun, SymPy). Uz `verify-slicnost.py`, `verify-prostor.py` i `verify-jednacine.py` obuhvata 558 ključeva, sve generisane varijante iz ovih lekcija i 37 stavki iz provera. Provereni su i teorija i prikazani primeri. Na učeničkom ekranu provere oblasti Sličnost, Tačka, prava i ravan i Linearne jednačine završene su sa po 10/10. Sva tri rezultata ostaju posle osvežavanja (`browser-slicnost-check.py`). Stavke iz godišnje provere i autorskih simulacija za ove lekcije proverene su matematički u banci, ne u celim tim proverama.
 - Lokalni Pages UI: `QA_CHROME=/putanja/do/chromium python qa/phase2c/grade8/browser-lesson.py`. Deset redovnih kartica po lekciji, na desktopu i u emulaciji dodira (1366×768 i 390×844). Provereni su pogrešan/tačan odgovor, nagoveštaj, postupak, razlomak, ćirilica, paralelnost i čuvanje napretka posle osvežavanja. Sintetički profili, bez učeničkih podataka. Nisu testirani fizički telefon, školska tabla ni čitač ekrana.
-- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Banka lekcija nakon Poliedra nije menjana i raniji sadržaj recenziranih lekcija nije menjan. Očuvani su ključevi i šema napretka.
-- Worker build, Pages build, 132/132 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
+- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Banka lekcija posle Linearnih jednačina i nejednačina nije menjana i raniji sadržaj recenziranih lekcija nije menjan. Očuvani su ključevi i šema napretka.
+- Worker build, Pages build, 133/133 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
 
-**Sledeće:** `pojam-linearne-jednacine`, zadatak `o8-lj-1`. Pregledani su uvodno obnavljanje, cela Sličnost i cela oblast Tačka, prava i ravan, zaključno s Poliedrom. Ukupno u Fazi 2C: 2307/2822 zadataka i 110/133 lekcija.
+**Sledeće:** `prizma-elementi`, zadatak `prizma-elementi-1`. Ukupno u Fazi 2C: 2472/2822 zadatka i 117/133 lekcija.

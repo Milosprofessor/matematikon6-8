@@ -11,7 +11,7 @@ export const semester8 = [
     solved: { question: "Reši (x+2)²−x²=16.", steps: ["Razvijanjem dobijaš x²+4x+4−x²=16.", "4x=12, pa je x=3.", "Provera: 5²−3²=25−9=16."] },
   }, [
     ["zagrade", "Sredi izraz i odredi nepoznatu.", "2(x+1)=10", "4", "Podeli obe strane sa 2.", "x+1=5, pa je x=4."],
-    ["zajednički-sadržalac", "Koji broj može ukloniti oba imenioca?", "[[frac:x|3]]+[[frac:x|4]]=7", ["12", "7", "6"], "Potraži zajednički sadržalac.", "Broj 12 deljiv je i sa 3 i sa 4."],
+    ["zajednički-sadržalac", "Koji je najmanji pozitivan ceo broj kojim treba pomnožiti obe strane da uklonimo oba imenioca?", "[[frac:x|3]]+[[frac:x|4]]=7", ["12", "7", "6"], "Potraži zajednički sadržalac.", "NZS brojeva 3 i 4 je 12. Množenjem obe strane sa 12 dobijamo 4x+3x=84."],
     ["broj-rešenja", "Koliko rešenja ima jednačina?", "x+2=x+3", "0", "Oduzmi x sa obe strane.", "Jednakost 2=3 je netačna."],
     ["razlomak", "Reši.", "[[frac:x−1|3]]=2", "7", "Pomnoži obe strane sa 3.", "x−1=6, pa je x=7."],
     ["zagrade", "Odredi x.", "3(x−2)−2(x+1)=7", "15", "Minus ispred druge zagrade utiče na oba člana.", "3x−6−2x−2=7 daje x=15."],
@@ -19,7 +19,7 @@ export const semester8 = [
     ["kvadrat-binoma", "Odredi nepoznatu.", "(x+1)²−x²=9", "4", "Precrtaj jednake kvadratne članove tek posle razvijanja.", "2x+1=9 daje x=4."],
     ["više-imenilaca", "Reši.", "[[frac:x−2|3]]−[[frac:x+1|2]]=−2", "5", "Pomnoži celu jednačinu sa 6.", "2x−4−3x−3=−12 daje x=5."],
     ["razlika-kvadrata", "Nađi rešenje.", "(x+3)(x−3)=x(x−2)+1", "5", "Razvij proizvod na obe strane.", "x²−9=x²−2x+1 daje 2x=10."],
-    ["broj-rešenja", "Koliko realnih rešenja ima jednačina?", "(x−2)²=x²−4x", "0", "U razvijenom kvadratu proveri slobodan član.", "Posle skraćivanja ostaje 4=0."],
+    ["broj-rešenja", "Koliko realnih rešenja ima jednačina?", "(x−2)²=x²−4x", "0", "U razvijenom kvadratu proveri slobodan član.", "Razvij levi kvadrat: x²−4x+4=x²−4x. Oduzmi x²−4x obema stranama. Ostaje 4=0, pa je skup rešenja prazan."],
     ["kvadrat-binoma", "Koji izraz je jednak (x−3)²?", "", ["x²−6x+9", "x²−9", "x²+9"], "Koristi kvadrat razlike.", "Srednji član je −2·3x, a slobodni 3²."],
     ["više-imenilaca", "Reši.", "[[frac:x|2]]+[[frac:x|4]]=9", "12", "Pomnoži sa 4.", "2x+x=36 daje x=12."],
     ["tekstualni-model", "Koji broj uvećava svoj kvadrat za 15 kada ga pre kvadriranja uvećaš za 1?", "", "7", "Postavi razliku kvadrata.", "(x+1)²−x²=15 daje 2x+1=15 i x=7."],
@@ -47,7 +47,7 @@ export const semester8 = [
     ["pripadnost", "Koji broj pripada rešenju x<−0,5?", "", ["−0,7", "0", "−0,5"], "Pogledaj koji je broj dalje ulevo.", "−0,7<−0,5."],
     ["identitet", "Da li je rešenje ceo skup realnih brojeva?", "x+1≤x+2", ["Da", "Ne"], "Oduzmi x.", "Uslov 1≤2 je uvek ispunjen."],
     ["najmanji-ceo", "Nađi najmanje prirodno rešenje.", "5−2x<−6", "6", "Podeli sa negativnim brojem.", "−2x<−11 daje x>5,5."],
-    ["prikaz", "Koji znak daje punu tačku sa polupravom ulevo?", "", ["≤", ">", "<"], "Levo su manji brojevi.", "Puna tačka uključuje granicu, pa biramo manje ili jednako."],
+    ["prikaz", "Koji znak daje punu tačku sa polupravom ulevo kada je x na levoj strani znaka?", "", ["≤", ">", "<"], "Levo su manji brojevi.", "Puna tačka uključuje granicu, pa biramo manje ili jednako."],
   ]),
   semesterLesson({
     id: "prizma-elementi",
