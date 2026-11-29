@@ -613,7 +613,7 @@
    "title": "Realni brojevi",
    "intro": "Racionalni i iracionalni brojevi zajedno čine skup realnih brojeva. Svaki realan broj može se prikazati tačkom na brojnoj pravoj.",
    "rules": [
-    "Racionalni broj može se zapisati kao razlomak celih brojeva.",
+    "Racionalni broj može se zapisati kao količnik dva cela broja čiji je imenilac različit od nule.",
     "Iracionalni broj ima beskonačan neperiodičan decimalni zapis.",
     "Skup realnih brojeva označavamo R."
    ],
@@ -625,13 +625,13 @@
    "examples": [
     "−3, 0,75 i [[frac:2|7]] su racionalni.",
     "Broj π pripada iracionalnim brojevima.",
-    "Zapis 1,010010001… je beskonačan i nema period, pa je iracionalan."
+    "U zapisu 1,010010001… važi pravilo: Posle zareza redom pišemo jednu nulu i jedinicu, dve nule i jedinicu, tri nule i jedinicu, i tako dalje. Jedinice se javljaju beskonačno često, a broj nula između njih raste bez granice. U periodičnom nastavku koji sadrži jedinicu razmak između jedinica bio bi ograničen dužinom perioda. Zato je broj iracionalan."
    ],
    "solved": {
-    "question": "Odredi vrstu broja 1,010010001…",
+    "question": "Odredi vrstu broja 1,010010001… ako važi sledeće pravilo. Posle zareza redom pišemo jednu nulu i jedinicu, dve nule i jedinicu, tri nule i jedinicu, i tako dalje.",
     "steps": [
-     "Decimalni zapis se ne završava.",
-     "Cifre se ne ponavljaju u jednom stalnom periodu.",
+     "Pravilo određuje sve naredne cifre. Sam početak zapisa ne određuje vrstu broja.",
+     "Jedinice se javljaju beskonačno često, a broj nula između njih raste bez granice. U periodičnom nastavku koji sadrži jedinicu razmak između jedinica bio bi ograničen dužinom perioda.",
      "Broj je iracionalan, pa pripada skupu realnih brojeva."
     ]
    },
@@ -8998,7 +8998,7 @@
   {
    "id": "7-5c",
    "prompt": "Koji broj je racionalan?",
-   "math": "",
+   "math": "Za zapis 1,010010001… važi sledeće pravilo. Posle zareza redom pišemo jednu nulu i jedinicu, dve nule i jedinicu, tri nule i jedinicu, i tako dalje.",
    "kind": "choice",
    "choices": [
     "π",
@@ -9007,7 +9007,7 @@
    ],
    "answer": "0,(18)",
    "hint": "Periodičan decimalni zapis je racionalan.",
-   "solution": "Broj 0,(18) je racionalan.",
+   "solution": "Broj 0,(18)=[[frac:18|99]] je racionalan. Jedinice se javljaju beskonačno često, a broj nula između njih raste bez granice. U periodičnom nastavku koji sadrži jedinicu razmak između jedinica bio bi ograničen dužinom perioda. Zato zapis iz pitanja nije racionalan. Broj π je iracionalan.",
    "level": "medium",
    "skill": "Vrste brojeva",
    "lesson": "realni-brojevi",

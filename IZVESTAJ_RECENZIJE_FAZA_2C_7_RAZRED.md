@@ -105,3 +105,11 @@ Proverena su 22 zadatka i pet primera. Među ponuđenim pozitivnim brojevima sam
 Svih 10 redovnih zadataka rešeno je na desktopu i emuliranom dodirnom ekranu. Provereni su razlomci, ćirilica i napredak posle osvežavanja. Ostalih 12 zadataka provereno je u banci. Za ovu proveru ponovo je korišćen isti Pages build; kod aplikacije identičan je prethodnom commitu za koji je prošlo 127 testova, TypeScript, lint i regresija skladišta.
 
 Ukupno 344/995 zadataka i 15/49 lekcija. Sledeća je realni-brojevi, prvi zadatak 7-5a.
+
+## Realni brojevi
+
+Proverena su 23 zadatka i četiri primera. Za 1,010010001… primer, urađeni primer i zadatak 7-5c sada zadaju beskonačno pravilo formiranja cifara. Jedinica ima beskonačno mnogo, dok razmaci između njih rastu bez granice. Svaki eventualni period sa jedinicom ograničio bi te razmake dužinom perioda. U definiciji racionalnog broja imenilac je različit od nule. Tačan izbor 0,(18) potvrđuje razlomak 18/99.
+
+Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka, uz proveru ćirilice, razlomka i napretka posle osvežavanja. Preostalih 13 zadataka, uključujući 7-5c iz dopunske banke, provereno je u izvozu. Identifikatori, redosled i ključevi su očuvani. Prošlo je 127 testova, Pages build, TypeScript, lint i zasebna regresija skladišta.
+
+Ukupno 367/995 zadataka i 16/49 lekcija. Sledeća je brojna-prava, prvi zadatak 7-6a.
