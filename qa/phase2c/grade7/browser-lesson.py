@@ -91,7 +91,8 @@ with sync_playwright() as pw:
     assert abs(abs((b-a)/(c-a))-3/5)<1e-8 and abs(abs((d-c)/(c-a))-12/5)<1e-8
     assert "suprotnih strana prave AC" in card.inner_text()
    check_fraction(card)
-   if id==lesson['work'][0] or id=='7-8g' or '[[frac:' in t['solution']:
+   if id=="standardni-zapis-7":assert "Upiši samo broj, bez razmaka." in card.inner_text()
+   if id==lesson['work'][0] or id in ('7-8g','stepen-proizvoda-7','standardni-zapis-3','standardni-zapis-7') or '[[frac:' in t['solution']:
     if t['kind']=='choice':click(card.locator('.choices button').nth(next(i for i,c in enumerate(t['choices']) if c!=t['answer'])))
     else:card.locator('input').fill('9999')
     for _ in range(2):click(card.get_by_role('button',name='Proveri',exact=True))
@@ -99,6 +100,9 @@ with sync_playwright() as pw:
     click(card.get_by_role('button',name='Nagoveštaj'));click(card.get_by_role('button',name='Prikaži postupak'))
     if "[[frac:" in t["solution"]:card.locator(".frac:visible").first.wait_for()
     check_fraction(card)
+    if id=="stepen-proizvoda-7":assert "Za a=b=1" in card.inner_text()
+    if id=="standardni-zapis-3":assert "taj uslov ispunjava samo 7,1" in card.inner_text()
+    if id=="standardni-zapis-7":assert "U polje upiši 18000." in card.inner_text()
     if id=="7-8g":assert "Kvadrat svakog realnog broja je nenegativan." in card.inner_text()
     if id=="ow-rhomb-height-0":assert "4,8 cm" in card.inner_text()
 

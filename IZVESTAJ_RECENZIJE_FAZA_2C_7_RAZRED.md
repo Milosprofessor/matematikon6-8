@@ -198,3 +198,13 @@ Provereno je 19 zadataka i oba primera. Nezavisna provera pokriva podelu novca, 
 Za svaku od tri lekcije po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru, uz ćirilicu i očuvanje napretka; ostale kartice proverene su u banci. Izvoz iz koda potvrdio je očuvanje svih 995 ID-jeva, redosleda i ključeva. Promene su ograničene na tri postupka i jedno pravilo. Prošlo je svih 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zajednička regresija skladišta sa sintetičkim podacima.
 
 Ukupno 601/995 zadataka i 27/49 lekcija. Sledeća još nerecenzirana lekcija je pojam-stepena, prvi zadatak o7-ps-1. Pitagorina teorema iz ranijeg dela redosleda već je završena.
+
+## Stepenovanje i standardni zapis
+
+Provereno je 34 zadatka za Pojam stepena, 14 za stepene jednake osnove, 14 za stepen proizvoda, količnika i stepena i 15 za standardni zapis, ukupno 77. Provera obuhvata i šest pitanja iz provere stepena i jedno iz godišnje provere. Posebno su provereni uticaj zagrada i predznaka, nenulta osnova kod deljenja, negativni izložioci, tačni razlomci, promena osnove i jedinica. Svih šest kartica ow-power-compare ima tačnu jednakost, što ograničava raznovrsnost; ključevi su očuvani.
+
+U kartici stepen-proizvoda-7 formulisan je kontraprimer a=b=1 bez pozivanja na redosled opcija. U standardni-zapis-3 naveden je uslov 1 ≤ |a| < 10, a standardni-zapis-7 prikazuje čitljiv rezultat 18 000 i izričito traži unos 18000. Potvrđeno je da deljeni ocenjivač prihvata ekvivalentne zapise 2,8e3 u standardni-zapis-2 i 1/100 u standardni-zapis-11, ali odbija grupisan broj 18 000. To je zaseban nalaz provere oblika, ne greška u ključu; zajednički ocenjivač nije menjan.
+
+U sve četiri lekcije provereno je po 10 kartica na desktopu i emuliranom dodiru, sa ćirilicom i nastavkom rada posle osvežavanja. Posebno su otvoreni postupci na tri ispravljene kartice. Preostali zadaci provereni su u banci. Izvoz odgovara sadržaju aplikacije i svi ID-jevi, ključevi i redosled su zadržani. Prošlo je 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zajednička regresija skladišta.
+
+Ukupno 678/995 zadataka i 31/49 lekcija. Sledeća je dijagonale-mnogougla, prvi zadatak dijagonale-mnogougla-1.
