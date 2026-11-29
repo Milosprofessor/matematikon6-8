@@ -50,12 +50,12 @@ export default unit({
   ["Reši 3x+y=11 i x−y=1. Unesi par.","(3;2)","Saberi jednačine.","4x=12 daje x=3. Iz x−y=1 sledi y=2. Provera: 9+2=11."],
   ["Koliko rešenja ima sistem 2x+y=1 i 4x+2y=3?","0","Udvostruči prvu jednačinu.","Leve strane postaju jednake, a desne su 2 i 3. Nema takvog para."],
   ["Reši (x+y):2=3 i 2(x−y)=4. Unesi par.","(4;2)","Najpre ukloni delioce i zagrade.","Jednačine su x+y=6 i x−y=2. Zbir daje x=4, zatim y=2. Početne leve strane daju 3 i 4."],
-  ["Sistem čine 0x+0y=0 i x=7. Koja je skupina rešenja?",["Svi parovi (7; y)","Samo (7; 0)","Svi parovi u ravni"],"Koji uslov zaista ograničava par?","Prva jednakost važi uvek, druga traži x=7. Svaka realna ordinata odgovara."],
+  ["Sistem čine 0x+0y=0 i x=7. Koji je skup rešenja?",["Svi parovi (7; y)","Samo (7; 0)","Svi parovi u ravni"],"Koji uslov zaista ograničava par?","Prva jednakost važi uvek, druga traži x=7. Svaka realna ordinata odgovara."],
   ["Koliko rešenja ima sistem x=3 i x=5?","0","Tačka ima jednu apscisu.","Različite vertikale nemaju zajedničku tačku."],
   ["Reši x+y=1 i x−y=5. Unesi par.","(3;-2)","Saberi leve i desne strane.","2x=6 pa x=3. Iz 3+y=1 sledi y=−2. Razlika je 5."],
   ["Za koji c sistem x+y=2 i 3x+3y=c ima beskonačno mnogo rešenja?","6","Pomnoži prvu jednačinu sa 3.","Druga mora dati isti uslov. Zato c=3·2=6."],
   ["Koji je uslov tačan za sve uređene parove?",["0x+0y=0","0x+0y=1","x+y=0"],"Uvrsti proizvoljne koordinate.","Leva strana prve jednakosti uvek iznosi nula."],
-  ["Sistem y=2 i 2x+3y=7 ima koje rešenje? Unesi par koristeći tačku-zarez.","(1/2;2)","Postavi y=2 u drugu jednačinu.","2x+6=7 daje x=1/2. Obe jednakosti važe."],
-  ["Reši 2x+3y=1 i 3x−2y=8. Unesi par.","(2;-1)","Pomnoži prvu jednačinu sa 2, drugu sa 3.","Sabiranjem dobijaš 13x=26 pa x=2. Dat je 4+3y=1 pa y=−1. Provera: 6+2=8."]
+  ["Sistem y=2 i 2x+3y=7 ima koje rešenje? Unesi par koristeći tačku-zarez.","(1/2;2)","Postavi y=2 u drugu jednačinu.","2x+6=7 daje x=[[frac:1|2]]. Provera: y=2 i 2·[[frac:1|2]]+3·2=7."],
+  ["Reši 2x+3y=1 i 3x−2y=8. Unesi par.","(2;-1)","Pomnoži prvu jednačinu sa 2, drugu sa 3.","Pomnoži prvu jednačinu sa 2, a drugu sa 3: 4x+6y=2 i 9x−6y=24. Saberi: 13x=26, pa x=2. Iz 4+3y=1 sledi y=−1. Provera: 4−3=1 i 6+2=8."]
 ], ["provera","vertikala","presek","par","zamena","zamena","eliminacija","paralelnost","razlomci","identitet"],
   ["Reši x+3y=16 i x−y=4. Upiši par.","(7;3)","Oduzmi drugu od prve.","4y=12 daje y=3. Iz x−3=4 sledi x=7. Provera: 7+9=16."]);

@@ -380,3 +380,11 @@ test('prolećne prizme i piramide: razlikuju se ravan preseka, bočna visina i i
  assert.match(lesson('s8-piramida').worked[2].steps[1],/frac:18·13\|2.*frac:10·15\|2.*384/);
  assert.match(tasks('s8-zapremina').get('s8-zapremina-9').prompt,/pravougaone osnove/);
 });
+
+test('prolećne funkcije i sistemi: nagib iz dve tačke, nenegativan broj poziva i obe provere',()=>{
+ const lesson=id=>all.find(x=>x.lesson.id===id).lesson;
+ const tasks=id=>{const l=lesson(id);return new Map(tasksForLesson(id,l.tasks).map(t=>[t.id,t]));};
+ assert.match(lesson('s8-funkcija').worked[1].steps[0],/frac:10−4\|3−1/);
+ assert.match(tasks('s8-znak').get('s8-znak-10').prompt,/najmanji nenegativan ceo broj/);
+ assert.match(tasks('s8-model').get('s8-model-9').prompt,/masenim udelom/);
+});

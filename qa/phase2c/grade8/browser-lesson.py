@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[3]
 data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 bank={t['id']:t for t in data['bank']}
-lessons=data['lessons'][:30]
+lessons=data['lessons'][:34]
 if len(sys.argv)>1:
     lessons=[l for l in lessons if l['id'] in sys.argv[1:]]
     assert lessons,sys.argv
@@ -44,7 +44,7 @@ with sync_playwright() as pw:
             assert examples.count()==(len(l['worked']) if l.get('worked') else 1), (l['id'],section.locator('summary').all_text_contents())
             for e in examples.all():
                 if e.get_attribute('open') is None:click(e.locator('summary'))
-            if l.get('worked'):
+            if l['id'] in ('s8-prizma','s8-piramida','s8-zapremina'):
                 lab=section.locator('section.e8-lab')
                 model=lab.get_by_role('img',name='Prostorni model prema izabranim dimenzijama')
                 before=model.locator('polygon').first.get_attribute('points')
@@ -62,6 +62,27 @@ with sync_playwright() as pw:
                     lab.get_by_role('combobox',name='Osnova').select_option('6')
                     assert model.locator('polygon').count()==8
                 assert 'cm³' in lab.inner_text()
+            if l['id'] in ('s8-funkcija','s8-znak','s8-sistemi','s8-model'):
+                lab=section.locator('section.e8-lab')
+                if l['id'] in ('s8-funkcija','s8-znak'):
+                    lab.get_by_role('slider',name='Nagib k').fill('0')
+                    lab.get_by_role('slider',name='Odsečak n').fill('0')
+                    assert 'Za svako x vrednost je nula.' in lab.inner_text()
+                    lab.get_by_role('slider',name='Nagib k').fill('3')
+                    lab.get_by_role('slider',name='Odsečak n').fill('-2')
+                    click(lab.get_by_role('button',name='Proveri grafik'))
+                    lab.get_by_text('Oba uslova su ispunjena.',exact=True).wait_for()
+                    assert lab.get_by_role('table').locator('td').last.inner_text()=='4'
+                else:
+                    select=lab.get_by_role('combobox',name='Primer')
+                    for index,expected in [('1','Nema zajedničkih rešenja.'),('2','Beskonačno mnogo rešenja.'),('3','Jedinstven presek.'),('4','Beskonačno mnogo rešenja.'),('5','Nema zajedničkih rešenja.')]:
+                        select.select_option(index)
+                        assert expected in lab.inner_text()
+                    select.select_option('0')
+                    lab.get_by_role('combobox',name='Metoda').select_option('eliminacija')
+                    for _ in range(2):click(lab.get_by_role('button',name='Sledeći korak'))
+                    assert 'Tačan par je (3; 1)' in lab.inner_text()
+
             assert not re.search(r'\[\[frac:|undefined|NaN',section.inner_text())
             if l['id'] in ('kratko-obnavljanje-7','prizma-mreza'):pythagoras(examples.inner_text())
             if l['id'] in ('samerljive-duzi','talesova-teorema','stavovi-slicnosti','primene-slicnosti','slicnost-pravougli'):
