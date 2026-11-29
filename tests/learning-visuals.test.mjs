@@ -371,3 +371,12 @@ test('recenzija tela: površina zavisi od sličnosti, voda od stalnog preseka i 
  assert.match(tasks('prizma-zapremina').get('prizma-zapremina-9').prompt,/stalnim horizontalnim presekom.*ne preliva/);
  assert.match(tasks('piramida-elementi').get('piramida-elementi-10').solution,/a²\+b²=c².*12²\+5²=s²/);
 });
+
+test('prolećne prizme i piramide: razlikuju se ravan preseka, bočna visina i ivica',()=>{
+ const lesson=id=>all.find(x=>x.lesson.id===id).lesson;
+ const tasks=id=>{const l=lesson(id);return new Map(tasksForLesson(l.id,l.tasks).map(t=>[t.id,t]));};
+ assert.match(tasks('s8-prizma').get('s8-prizma-2').prompt,/dijagonalu osnove.*bočne ivice/);
+ assert.match(lesson('s8-prizma').worked[1].steps[1],/d²\+H²=D².*5²\+12²=D²/);
+ assert.match(lesson('s8-piramida').worked[2].steps[1],/frac:18·13\|2.*frac:10·15\|2.*384/);
+ assert.match(tasks('s8-zapremina').get('s8-zapremina-9').prompt,/pravougaone osnove/);
+});

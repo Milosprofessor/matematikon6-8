@@ -3267,17 +3267,17 @@
    ],
    "worked": [
     {
-     "question": "Koliko lica ima prava trostrana prizma?",
+     "question": "Koliko ukupno strana ima prava trostrana prizma?",
      "steps": [
       "Dve osnove su trouglovi. Svakoj od tri stranice osnove odgovara po jedan pravougaonik.",
-      "Ukupno ima 2+3=5 lica."
+      "Ukupno ima 2+3=5 strana."
      ]
     },
     {
      "question": "Kvadar meri 3 cm, 4 cm i 12 cm. Kolika je prostorna dijagonala?",
      "steps": [
       "a²+b²=c². U osnovi su katete 3 i 4, pa d²=9+16=25 i d=5 cm.",
-      "U dijagonalnom preseku katete su d i H. Zato je D²=25+144=169. Dužina je D=13 cm."
+      "U dijagonalnom preseku ponovo primeni a²+b²=c². Katete su d i H, pa je d²+H²=D². Zamenom: 5²+12²=D², odakle je D²=169 i D=13 cm jer je dužina pozitivna."
      ]
     },
     {
@@ -3289,10 +3289,10 @@
     }
    ],
    "solved": {
-    "question": "Koliko lica ima prava trostrana prizma?",
+    "question": "Koliko ukupno strana ima prava trostrana prizma?",
     "steps": [
      "Dve osnove su trouglovi. Svakoj od tri stranice osnove odgovara po jedan pravougaonik.",
-     "Ukupno ima 2+3=5 lica."
+     "Ukupno ima 2+3=5 strana."
     ]
    },
    "examples": [],
@@ -3381,7 +3381,7 @@
    ],
    "formulas": [
     "P=B+M",
-    "M=[[frac:O·s|2]]",
+    "M=[[frac:O·s|2]] (pravilna piramida)",
     "a²+b²=c²"
    ],
    "prerequisites": [
@@ -3390,7 +3390,7 @@
    ],
    "worked": [
     {
-     "question": "Pravilna četvorostrana piramida ima a=6 cm i s=5 cm. Kolika je površina?",
+     "question": "Pravilna četvorostrana piramida ima osnovnu ivicu a=6 cm i visinu bočne strane s=5 cm. Kolika je ukupna površina?",
      "steps": [
       "Osnova ima B=36 cm². Svaki od četiri bočna trougla ima površinu 6·5:2=15 cm².",
       "M=60 cm². Zatvoreno telo ima P=36+60=96 cm²."
@@ -3406,13 +3406,13 @@
     {
      "question": "Vrh je 12 cm iznad centra pravougaonika 10 cm puta 18 cm. Nađi omotač.",
      "steps": [
-      "a²+b²=c². Za stranicu 18 cm rastojanje centra do nje je 5 cm. Visina strane je √(144+25)=13 cm. Za stranicu 10 cm rastojanje je 9 cm i visina je √225=15 cm.",
-      "Dva trougla uz duže stranice daju 18·13 cm². Drugi par daje 10·15 cm². Omotač je 384 cm²."
+      "a²+b²=c². Za osnovnu ivicu 18 cm važi s₁²=12²+5²=169, pa je s₁=13 cm. Za osnovnu ivicu 10 cm važi s₂²=12²+9²=225, pa je s₂=15 cm. Obe visine su pozitivne.",
+      "Dva trougla uz duže stranice daju 2·[[frac:18·13|2]]=234 cm². Drugi par daje 2·[[frac:10·15|2]]=150 cm². Omotač je 234+150=384 cm²."
      ]
     }
    ],
    "solved": {
-    "question": "Pravilna četvorostrana piramida ima a=6 cm i s=5 cm. Kolika je površina?",
+    "question": "Pravilna četvorostrana piramida ima osnovnu ivicu a=6 cm i visinu bočne strane s=5 cm. Kolika je ukupna površina?",
     "steps": [
      "Osnova ima B=36 cm². Svaki od četiri bočna trougla ima površinu 6·5:2=15 cm².",
      "M=60 cm². Zatvoreno telo ima P=36+60=96 cm²."
@@ -3447,7 +3447,7 @@
      "definition": false,
      "formulas": [
       "P=B+M",
-      "M=[[frac:O·s|2]]",
+      "M=[[frac:O·s|2]] (pravilna piramida)",
       "a²+b²=c²"
      ],
      "visualIndexes": [],
@@ -3518,7 +3518,7 @@
    ],
    "worked": [
     {
-     "question": "Osnova piramide meri 4 cm puta 9 cm, H=10 cm. Kolika je zapremina?",
+     "question": "Pravougaona osnova piramide meri 4 cm puta 9 cm. Normalna visina je H=10 cm. Kolika je zapremina?",
      "steps": [
       "B=4·9=36 cm². Normalna visina je data pa položaj vrha iznad osnove nije potreban.",
       "V=B·H:3=36·10:3=120 cm³."
@@ -3540,7 +3540,7 @@
     }
    ],
    "solved": {
-    "question": "Osnova piramide meri 4 cm puta 9 cm, H=10 cm. Kolika je zapremina?",
+    "question": "Pravougaona osnova piramide meri 4 cm puta 9 cm. Normalna visina je H=10 cm. Kolika je zapremina?",
     "steps": [
      "B=4·9=36 cm². Normalna visina je data pa položaj vrha iznad osnove nije potreban.",
      "V=B·H:3=36·10:3=120 cm³."
@@ -20686,7 +20686,7 @@
    "id": "s8-prizma-2",
    "skill": "Dijagonale, preseci i osnove pravih prizmi",
    "level": "basic",
-   "prompt": "Koji je oblik dijagonalnog preseka prave prizme?",
+   "prompt": "Prava prizma ima dijagonalu osnove. Koji je oblik preseka kroz tu dijagonalu i bočne ivice na njenim krajevima?",
    "math": "",
    "hint": "Prati bočne ivice.",
    "solution": "Bočne ivice su normalne na osnovu pa su sva četiri ugla prava.",
@@ -20912,10 +20912,10 @@
    "id": "s8-prizma-16",
    "skill": "Dijagonale, preseci i osnove pravih prizmi",
    "level": "advanced",
-   "prompt": "Kutija je iznutra 9 cm puta 12 cm puta 20 cm. Najduži tanak prav štap koji staje ima koliko cm?",
+   "prompt": "Kutija je oblika kvadra, iznutra 9 cm puta 12 cm puta 20 cm. Koliko cm ima najduži prav, zanemarljivo tanak štap koji staje?",
    "math": "",
    "hint": "Računaj najpre dijagonalu dna.",
-   "solution": "a²+b²=c². U osnovi d²=81+144=225, d=15 cm. U preseku D²=225+400=625 pa D=25 cm.",
+   "solution": "a²+b²=c². U osnovi 9²+12²=d², pa je d=15 cm. U dijagonalnom preseku d²+H²=D²; 15²+20²=D², odnosno D²=625. Pozitivna dužina je D=25 cm.",
    "kind": "input",
    "answer": "25",
    "taskType": "s8-prizma-provera",
@@ -21097,7 +21097,7 @@
    "id": "s8-piramida-10",
    "skill": "Visine, mreža i površina piramide",
    "level": "advanced",
-   "prompt": "Pravougaoni pod meri 6 m puta 8 m. Vrh je 4 m iznad centra. Tačna visina strane uz ivicu 6 m u metrima?",
+   "prompt": "Osnova piramide je pravougaonik 6 m puta 8 m, a vrh je 4 m iznad njenog centra. Kolika je tačna visina bočne strane uz osnovnu ivicu dužine 6 m? Upiši rezultat u metrima, bez jedinice.",
    "math": "",
    "hint": "Izmeri rastojanje centra do ivice duge 6 m.",
    "solution": "a²+b²=c². Katete su 4 i 4, s²=32 pa je s=4√2 m.",
@@ -21195,7 +21195,7 @@
    "prompt": "Da li je svaka pravilna trostrana piramida pravilni tetraedar?",
    "math": "",
    "hint": "Uporedi osnovnu i bočnu ivicu.",
-   "solution": "U pravilnoj trostranoj piramidi bočne ivice su međusobno jednake, ali mogu biti duže od osnovne.",
+   "solution": "U pravilnoj trostranoj piramidi sve bočne ivice imaju istu dužinu, ali ona ne mora biti ista kao dužina osnovne ivice.",
    "kind": "choice",
    "answer": "Ne",
    "choices": [
@@ -21286,10 +21286,10 @@
    "id": "s8-zapremina-9",
    "skill": "Zapremina piramide i karakteristični preseci",
    "level": "advanced",
-   "prompt": "Vrh piramide je 12 cm iznad centra osnove 6 cm puta 8 cm. Bočna ivica u cm?",
+   "prompt": "Vrh piramide je 12 cm iznad centra pravougaone osnove 6 cm puta 8 cm. Kolika je zajednička dužina bočnih ivica u cm?",
    "math": "",
    "hint": "Od centra do temena ima pola dijagonale.",
-   "solution": "a²+b²=c². Dijagonala osnove zadovoljava d²=36+64=100. Polovina je 5 cm. Bočna ivica ima e²=25+144=169 i e=13 cm.",
+   "solution": "a²+b²=c². U osnovi 6²+8²=d², pa je d=10 cm i polovina dijagonale meri 5 cm. U preseku je e²=5²+12²=169, odakle je dužina bočne ivice e=13 cm.",
    "kind": "input",
    "answer": "13",
    "taskType": "s8-zapremina-presek",
@@ -21381,7 +21381,7 @@
    "id": "s8-piramida-16",
    "skill": "Visine, mreža i površina piramide",
    "level": "advanced",
-   "prompt": "Krov nad kvadratom stranice 12 m ima visinu 8 m iznad centra. Kolika je površina krova bez poda u m²?",
+   "prompt": "Piramidalni krov nad kvadratom stranice 12 m ima vrh 8 m iznad centra. Kolika je površina četiri bočne strane u m²?",
    "math": "",
    "hint": "Najpre odredi bočnu visinu.",
    "solution": "a²+b²=c². Iz 6²+8²=s² dobija se s=10 m. M=48·10:2=240 m².",
@@ -21435,7 +21435,7 @@
    "id": "s8-zapremina-16",
    "skill": "Zapremina piramide i karakteristični preseci",
    "level": "advanced",
-   "prompt": "Od bloka 6 dm puta 5 dm puta 9 dm ostaje piramida jednake osnove i visine. Zapremina uklonjenog dela u litrima?",
+   "prompt": "Od kvadra čija je osnova 6 dm puta 5 dm i visina 9 dm ostane piramida iste osnove i iste visine. Kolika je zapremina uklonjenog dela u litrima?",
    "math": "",
    "hint": "Oduzmi zapremine u istoj jedinici.",
    "solution": "Blok ima 270 dm³, piramida 90 dm³. Razlika je 180 dm³ odnosno 180 l.",
@@ -23883,7 +23883,7 @@
    "id": "s8-prizma-12",
    "skill": "Dijagonale, preseci i osnove pravih prizmi",
    "level": "medium",
-   "prompt": "Dijagonalni presek ima stranice 9 cm i 12 cm. Njegova dijagonala u cm?",
+   "prompt": "Dijagonalni presek prave prizme ima stranice 9 cm i 12 cm. Kolika je dijagonala tog pravougaonika u cm?",
    "math": "",
    "hint": "Izdvoji polovinu pravougaonika.",
    "solution": "a²+b²=c². Zbir kvadrata je 81+144=225, pa je c=15 cm.",

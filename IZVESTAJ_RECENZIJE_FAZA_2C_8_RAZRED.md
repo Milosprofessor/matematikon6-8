@@ -31,7 +31,10 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 | Mreža i površina prave prizme | 15 | 0 |
 | Zapremina prave prizme i primene | 16 | 0 |
 | Pojam i vrste piramide | 14 | 0 |
-| **Ukupno** | **617 / 908** | **37** |
+| Dijagonale, preseci i osnove pravih prizmi | 22 | 11 |
+| Visine, mreža i površina piramide | 21 | 10 |
+| Zapremina piramide | 19 | 8 |
+| **Ukupno** | **679 / 908** | **66** |
 
 ## Matematički i metodički nalazi
 
@@ -73,11 +76,17 @@ Faza 2C, radna grana `fix/matematikon6-8-math-methodology-phase-2`, nacrt PR-a #
 - Kod istiskivanja vode izričito su dati stalni horizontalni presek posude, potpuno potapanje i odsustvo prelivanja. Kod akvarijuma i posude precizirane su unutrašnje mere. Provereni su dm³, cm³, l, decimalni zarez i odnos površine osnove i visine pri istoj zapremini.
 - Hipotenuza u osnovi prizme i bočna ivica piramide izvode se od a²+b²=c², zamenom, računanjem i pozitivnom dužinom sa jedinicom. Pravilni tetraedar uvek ima jednake ivice, dok pravilna trostrana piramida ne mora.
 
+## Prolećne prizme i piramide
+
+- Precizirani su uslov za dijagonalni presek prave prizme, razlika između dijagonale osnove i prostorne dijagonale, kao i konstrukcija sličnih preseka. U rešavanju dužina polazi se od a²+b²=c², pa od konkretnih duži i pozitivnog korena.
+- Za pravilnu piramidu i centrirani vrh nad pravougaonom osnovom razlikuju se jedan tip bočne visine i dva tipa bočne visine. U primeru 10 cm × 18 cm sa H=12 cm dobijaju se 13 cm i 15 cm i omotač 384 cm². Provereno je da piramida iste osnove i visine ima trećinu zapremine prizme.
+- U prostornoj laboratoriji proveren je rad okretanja, prelaska na presek i mrežu, položaja klizača i promene osnove sa 4 na 6 strana kod prizme. Na emuliranom dodiru preko učeničkog ekrana završene su tri mini-provere i dve provere oblasti (18 kartica sa tačnim rezultatom i rešenjima posle osvežavanja).
+
 ## Dokazi i ograničenja
 
-- Nezavisna provera: `python qa/phase2c/grade8/verify-uvod.py` (Fraction, celobrojni račun, SymPy). Uz `verify-slicnost.py`, `verify-prostor.py`, `verify-jednacine.py` i `verify-cvrsta-tela-uvod.py` obuhvata 617 ključeva, sve generisane varijante iz ovih lekcija i 37 stavki iz provera. Provereni su i teorija i prikazani primeri. Na učeničkom ekranu provere oblasti Sličnost, Tačka, prava i ravan i Linearne jednačine završene su sa po 10/10. Sva tri rezultata ostaju posle osvežavanja (`browser-slicnost-check.py`). Stavke iz godišnje provere i autorskih simulacija za ove lekcije proverene su matematički u banci, ne u celim tim proverama.
+- Nezavisna provera: `python qa/phase2c/grade8/verify-uvod.py` (Fraction, celobrojni račun, SymPy). Uz `verify-slicnost.py`, `verify-prostor.py`, `verify-jednacine.py`, `verify-cvrsta-tela-uvod.py` i `verify-prizme-piramide.py` obuhvata 679 ključeva, sve generisane varijante iz ovih lekcija i 66 stavki iz provera. Provereni su i teorija i prikazani primeri. Na učeničkom ekranu provere oblasti Sličnost, Tačka, prava i ravan i Linearne jednačine završene su sa po 10/10. Sva tri rezultata ostaju posle osvežavanja (`browser-slicnost-check.py`). Stavke iz godišnje provere i autorskih simulacija za ove lekcije proverene su matematički u banci, ne u celim tim proverama.
 - Lokalni Pages UI: `QA_CHROME=/putanja/do/chromium python qa/phase2c/grade8/browser-lesson.py`. Deset redovnih kartica po lekciji, na desktopu i u emulaciji dodira (1366×768 i 390×844). Provereni su pogrešan/tačan odgovor, nagoveštaj, postupak, razlomak, ćirilica, paralelnost i čuvanje napretka posle osvežavanja. Sintetički profili, bez učeničkih podataka. Nisu testirani fizički telefon, školska tabla ni čitač ekrana.
-- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Banka lekcija posle uvoda u piramide nije menjana i raniji sadržaj recenziranih lekcija nije menjan. Očuvani su ključevi i šema napretka.
-- Worker build, Pages build, 134/134 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
+- Očuvano svih 908 identifikatora, tipova, ključeva, izbora, nivoa i izvora zadataka, svih 39 redosleda grupa i radnih kartica. Banka lekcija posle prolećnih prizmi i piramida nije menjana i raniji sadržaj recenziranih lekcija nije menjan. Očuvani su ključevi i šema napretka.
+- Worker build, Pages build, 135/135 programskih testova, TypeScript, lint (0 grešaka, 6 odranije prisutnih upozorenja) i zasebna regresija sintetičkog skladišta/probnog ispita. Nema spajanja grana, objave niti promene javnog sajta.
 
-**Sledeće:** `s8-prizma`, zadatak `s8-prizma-1`. Ukupno u Fazi 2C: 2531/2822 zadatak i 121/133 lekcija.
+**Sledeće:** `s8-funkcija`, zadatak `s8-funkcija-1`. Ukupno u Fazi 2C: 2593/2822 zadatka i 124/133 lekcije.

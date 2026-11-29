@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[3]
 data=json.loads((root/'qa/phase2/g8-extracted.json').read_text())
 bank={t['id']:t for t in data['bank']}
-lessons=data['lessons'][:27]
+lessons=data['lessons'][:30]
 if len(sys.argv)>1:
     lessons=[l for l in lessons if l['id'] in sys.argv[1:]]
     assert lessons,sys.argv
@@ -40,9 +40,28 @@ with sync_playwright() as pw:
             page.goto(base+l['area']+'/'+l['id']);page.locator('.task-card').wait_for()
             def click(loc):loc.tap() if touch else loc.click()
             section=page.locator('.learn-column')
-            examples=section.locator('details').filter(has=page.locator('summary',has_text='Primer sa postupkom'))
-            assert examples.count()==1, (l['id'],section.locator('summary').all_text_contents())
-            if examples.get_attribute('open') is None:click(examples.locator('summary'))
+            examples=section.locator('details').filter(has=page.locator('summary',has_text='Rešeni primer' if l.get('worked') else 'Primer sa postupkom'))
+            assert examples.count()==(len(l['worked']) if l.get('worked') else 1), (l['id'],section.locator('summary').all_text_contents())
+            for e in examples.all():
+                if e.get_attribute('open') is None:click(e.locator('summary'))
+            if l.get('worked'):
+                lab=section.locator('section.e8-lab')
+                model=lab.get_by_role('img',name='Prostorni model prema izabranim dimenzijama')
+                before=model.locator('polygon').first.get_attribute('points')
+                lab.get_by_role('slider',name='Okretanje').fill('65')
+                assert model.locator('polygon').first.get_attribute('points')!=before
+                lab.get_by_role('combobox',name='Prikaz').select_option('presek')
+                lab.get_by_role('heading',name='Trougao u ravni preseka').wait_for()
+                lab.get_by_role('combobox',name='Prikaz').select_option('mreža')
+                slider=lab.get_by_role('slider',name='Tok animacije (%)')
+                slider.fill('0')
+                assert model.locator('polygon').count()>2
+                slider.fill('100')
+                lab.get_by_role('combobox',name='Prikaz').select_option('telo')
+                if l['id']=='s8-prizma':
+                    lab.get_by_role('combobox',name='Osnova').select_option('6')
+                    assert model.locator('polygon').count()==8
+                assert 'cm³' in lab.inner_text()
             assert not re.search(r'\[\[frac:|undefined|NaN',section.inner_text())
             if l['id'] in ('kratko-obnavljanje-7','prizma-mreza'):pythagoras(examples.inner_text())
             if l['id'] in ('samerljive-duzi','talesova-teorema','stavovi-slicnosti','primene-slicnosti','slicnost-pravougli'):
