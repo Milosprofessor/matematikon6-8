@@ -17,7 +17,7 @@ export const finals7=[
  ["s7-rotacija", "basic", "Tačka (0,7) rotira se za 90° oko početka suprotno kazaljci. Apscisa slike?", "-7", "Pozitivna osa y prelazi u negativnu osu x.", "Slika je (−7,0), pa je apscisa −7."],
  ["s7-cinioci", "medium", "Zapiši x²−18x+81 kao kvadrat binoma.", "(x-9)^2", "Ispitaj krajnje kvadrate i srednji član.", "81=9² i −18x=−2·9x. Zato je izraz (x−9)²."],
  ["s7-kruznica", "medium", "Periferijski ugao nad manjim lukom je 52°. Koliko stepeni ima veći luk?", "256", "Odredi meru manjeg luka.", "Manji luk meri 104°. Veći meri 360°−104°=256°."],
- ["s7-isecci", "advanced", "U polukrug poluprečnika 8 cm ucrtana su dva polukruga prečnika 8 cm bez preklapanja. Tačna površina između njih u cm²?", "16π", "Manji polukrug ima poluprečnik 4 cm.", "Veliki ima 32π cm². Svaki manji ima 8π cm², pa preostaje 32π−16π=16π cm²."],
+ ["s7-isecci", "advanced", "Prečnik velikog polukruga je 16 cm. Na svakoj polovini tog prečnika nacrtan je manji polukrug prema unutrašnjosti. Kolika je tačna površina velikog polukruga izvan oba manja, u cm²?", "16π", "Manji polukrug ima poluprečnik 4 cm.", "Veliki ima 32π cm². Svaki manji ima 8π cm², pa preostaje 32π−16π=16π cm²."],
  ["s7-centri","advanced","Težište deli AM na delove čiji je zbir 30 cm. Za koliko cm je duži deo veći od kraćeg?","10","Podeli dužinu u odnosu 2 prema 1.","Delovi su 20 i 10 cm. Razlika je 10 cm."]]),
  exam("s7-godisnja","Završna provera sedmog razreda",[
  ["kvadratni-koren","basic","Izračunaj √196−√36.","8","Odredi nenegativne korene.","14−6=8."],

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "o8-opr-1",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-4",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-5",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-2",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-6",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "sw-lines-plane-0",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "sw-lines-intersection-0",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-3",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-7",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "sw-lines-counter-0",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 1366,
+    "lesson": "odnosi-pravih-ravni",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-1",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-4",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-5",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-2",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-6",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "sw-lines-plane-0",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "sw-lines-intersection-0",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-3",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "o8-opr-7",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "sw-lines-counter-0",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 390,
+    "lesson": "odnosi-pravih-ravni",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  }
+]

@@ -13,7 +13,7 @@ export default unit({
   ],
   "formulas": [
     "P=B+M",
-    "M=[[frac:O·s|2]]",
+    "M=[[frac:O·s|2]] (pravilna piramida)",
     "a²+b²=c²"
   ],
   "prerequisites": [
@@ -22,7 +22,7 @@ export default unit({
   ],
   "worked": [
     {
-      "question": "Pravilna četvorostrana piramida ima a=6 cm i s=5 cm. Kolika je površina?",
+      "question": "Pravilna četvorostrana piramida ima osnovnu ivicu a=6 cm i visinu bočne strane s=5 cm. Kolika je ukupna površina?",
       "steps": [
         "Osnova ima B=36 cm². Svaki od četiri bočna trougla ima površinu 6·5:2=15 cm².",
         "M=60 cm². Zatvoreno telo ima P=36+60=96 cm²."
@@ -32,14 +32,14 @@ export default unit({
       "question": "Kolika je H te piramide?",
       "steps": [
         "a²+b²=c². U preseku kroz vrh i sredinu ivice osnove katete su H i 3 cm, hipotenuza s=5 cm.",
-        "H²+9=25, H²=16. Dužina je pozitivna pa je H=4 cm."
+        "H²+3²=5²; H²+9=25; H²=25−9=16. Dužina je pozitivna pa je H=4 cm."
       ]
     },
     {
       "question": "Vrh je 12 cm iznad centra pravougaonika 10 cm puta 18 cm. Nađi omotač.",
       "steps": [
-        "a²+b²=c². Za stranicu 18 cm rastojanje centra do nje je 5 cm. Visina strane je √(144+25)=13 cm. Za stranicu 10 cm rastojanje je 9 cm i visina je √225=15 cm.",
-        "Dva trougla uz duže stranice daju 18·13 cm². Drugi par daje 10·15 cm². Omotač je 384 cm²."
+        "a²+b²=c². Za osnovnu ivicu 18 cm važi s₁²=12²+5²=169, pa je s₁=13 cm. Za osnovnu ivicu 10 cm važi s₂²=12²+9²=225, pa je s₂=15 cm. Obe visine su pozitivne.",
+        "Dva trougla uz duže stranice daju 2·[[frac:18·13|2]]=234 cm². Drugi par daje 2·[[frac:10·15|2]]=150 cm². Omotač je 234+150=384 cm²."
       ]
     }
   ]
@@ -53,12 +53,12 @@ export default unit({
   ["Pravilna četvorostrana piramida ima a=16 cm i H=15 cm. Bočna visina u cm?","17","U osnovi preseka je pola ivice.","a²+b²=c². Katete 8 i 15 daju s²=64+225=289. Zato je s=17 cm."],
   ["Bočna strana pravilne piramide ima osnovicu 10 cm i s=12 cm. Bočna ivica u cm?","13","Visina deli osnovicu na polovine.","a²+b²=c². Katete 5 i 12 daju e²=25+144=169, pa e=13 cm."],
   ["Zatvorena pravilna četvorostrana piramida ima P=384 cm² i a=12 cm. Bočna visina u cm?","10","Oduzmi površinu osnove.","M=384−144=240 cm². Iz 240=48·s:2 dobijaš s=10 cm."],
-  ["Pravougaoni pod meri 6 m puta 8 m. Vrh je 4 m iznad centra. Tačna visina strane uz ivicu 6 m u metrima?","4√2","Izmeri rastojanje centra do ivice duge 6 m.","a²+b²=c². Katete su 4 i 4, s²=32 pa je s=4√2 m."],
+  ["Osnova piramide je pravougaonik 6 m puta 8 m, a vrh je 4 m iznad njenog centra. Kolika je tačna visina bočne strane uz osnovnu ivicu dužine 6 m? Upiši rezultat u metrima, bez jedinice.","4√2","Izmeri rastojanje centra do ivice duge 6 m.","a²+b²=c². Katete su 4 i 4, s²=32 pa je s=4√2 m."],
   ["Šta spaja bočna ivica?",["Vrh i teme osnove","Vrh i centar osnove","Sredine dve ivice"],"Prati granicu dve bočne strane.","Njihova zajednička ivica završava se u temenu osnovnog mnogougla."],
   ["Pravilna trostrana piramida ima obim osnove 30 cm i s=8 cm. Omotač u cm²?","120","Zajednička visina omogućava sabiranje osnovica.","M=O·s:2=30·8:2=120 cm²."],
-  ["Pravilna četvorostrana piramida ima s=13 cm i H=12 cm. Kolika je osnovna ivica u cm?","10","Traži polovinu osnovne ivice.","a²+b²=c². Za polovinu t važi t²+144=169. t²=25 i t=5 cm. Ivica je 10 cm."],
+  ["Pravilna četvorostrana piramida ima s=13 cm i H=12 cm. Kolika je osnovna ivica u cm?","10","Traži polovinu osnovne ivice.","a²+b²=c². Katete su t=a/2 i H, hipotenuza s. t²+H²=s²; t²+12²=13²; t²+144=169; t²=169−144=25. Kako je t>0, t=5 cm. Ivica a=2·5=10 cm."],
   ["Koji deo mreže pravilne četvorostrane piramide je kvadrat?",["Osnova","Omotač","Bočna strana"],"Razlikuj centralni mnogougao od trouglova.","Osnovu okružuju četiri podudarna trougla."],
   ["Pravilna šestostrana piramida ima omotač 90 cm² i osnovnu ivicu 5 cm. Bočna visina u cm?","6","Obim osnove je 30 cm.","90=30·s:2. Množenje sa 2 i deljenje sa 30 daje s=6 cm."],
-  ["Krov nad kvadratom stranice 12 m ima visinu 8 m iznad centra. Kolika je površina krova bez poda u m²?","240","Najpre odredi bočnu visinu.","a²+b²=c². Iz 6²+8²=s² dobija se s=10 m. M=48·10:2=240 m²."]
+  ["Piramidalni krov nad kvadratom stranice 12 m ima vrh 8 m iznad centra. Kolika je površina četiri bočne strane u m²?","240","Najpre odredi bočnu visinu.","a²+b²=c². Iz 6²+8²=s² dobija se s=10 m. M=48·10:2=240 m²."]
 ], ["strane","visina","obim","trougao","omotač","šator","presek","ivica","mreža","pravougaonik"],
-  ["Bočna strana ima krake od 13 cm i osnovicu 24 cm. Visina na osnovicu u cm?","5","Visina prepolovljava osnovicu.","a²+b²=c². Katete su 12 i s, hipotenuza 13. Iz 144+s²=169 sledi s²=25 i s=5 cm."]);
+  ["Bočna strana ima krake od 13 cm i osnovicu 24 cm. Visina na osnovicu u cm?","5","Visina prepolovljava osnovicu.","a²+b²=c². Katete su t=a/2=24:2=12 cm i s, hipotenuza je bočna ivica e=13 cm. t²+s²=e²; 12²+s²=13²; 144+s²=169; s²=169−144=25. Kako je s>0, s=5 cm."]);

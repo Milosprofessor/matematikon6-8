@@ -1,0 +1,25 @@
+{
+  "grade": 8,
+  "independent_keys": 908,
+  "lessons": 39,
+  "browser_regular_task_checks": 780,
+  "browser_retention_and_language_checks": 78,
+  "earlier_area_checks": {
+    "linearne-jednacine": 10,
+    "piramida": 10,
+    "prizma": 10,
+    "slicnost": 10,
+    "tacka-prava-ravan": 10
+  },
+  "spring_checks": 23,
+  "spring_cards": 96,
+  "exams": {
+    "s8-dijagnoza": 10,
+    "s8-simA": 20,
+    "s8-simB": 20,
+    "s8-simC": 20
+  },
+  "exam_extra_subquestions": 3,
+  "user_data": "synthetic only",
+  "production_deploy": false
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "svodjenje-jednacina-1",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-2",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-3",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-4",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-5",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-6",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-7",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-8",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-9",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-10",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 1366,
+    "lesson": "svodjenje-jednacina",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-1",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-2",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-3",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-4",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-5",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-6",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-7",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-8",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-9",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "svodjenje-jednacina-10",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 390,
+    "lesson": "svodjenje-jednacina",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  }
+]

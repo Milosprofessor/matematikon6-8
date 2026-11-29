@@ -1,0 +1,136 @@
+[
+  {
+    "id": "s8-tela-1",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-2",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-3",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-4",
+    "width": 1366,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-5",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-6",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-7",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-8",
+    "width": 1366,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-9",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-10",
+    "width": 1366,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 1366,
+    "lesson": "s8-tela",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-1",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-2",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-3",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-4",
+    "width": 390,
+    "level": "basic",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-5",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-6",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-7",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-8",
+    "width": 390,
+    "level": "medium",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-9",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "id": "s8-tela-10",
+    "width": 390,
+    "level": "advanced",
+    "status": "pass"
+  },
+  {
+    "width": 390,
+    "lesson": "s8-tela",
+    "progress_reload": true,
+    "cyrillic": true,
+    "status": "pass"
+  }
+]

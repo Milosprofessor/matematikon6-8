@@ -51,7 +51,7 @@ export default unit({
   ["Odredi nagib prave 3x+2y=12.","−1,5","Izoluj član sa y.","2y=12−3x pa y=6−1,5x."],
   ["Koji položaj imaju prave 2y=4x−6 i y=2x−3?",["Poklapaju se","Paralelne različite","Seku se u jednoj tački"],"Podeli prvu jednačinu sa 2.","Obe jednačine tada opisuju iste tačke."],
   ["Za koji n je nula funkcije y=−3x+n jednaka nuli funkcije y=5x−20?","12","Najpre odredi zajedničku nulu.","5x−20=0 daje x=4. Potom −3·4+n=0 daje n=12."],
-  ["Usluga A košta 160+12x, a B košta 100+20x dinara. Za koji ceo broj x prvi put A postaje jeftinija?","8","Reši strogu nejednakost.","160+12x<100+20x daje 60<8x, odnosno x>7,5. Prvi ceo broj je 8."],
+  ["Usluga A košta 160+12x, a B košta 100+20x dinara. Za koji najmanji nenegativan ceo broj x usluga A je jeftinija od usluge B?","8","Reši strogu nejednakost.","160+12x<100+20x daje 60<8x, odnosno x>7,5. Prvi ceo broj je 8."],
   ["Kada je grafik y=kx+n vodoravan?",["k=0","n=0","k=1"],"Posmatraj promenu y.","Kada je k=0, sve tačke imaju istu ordinatu n."],
   ["Odredi presek prave 5x−y=15 sa x-osom. Unesi apscisu.","3","Postavi y=0.","5x=15 daje x=3."],
   ["Za koje x je 4−2x<0?",["x>2","x<2","x≥2"],"Pazi na deljenje negativnim brojem.","−2x<−4. Deljenjem sa −2 menja se smer, pa je x>2."],

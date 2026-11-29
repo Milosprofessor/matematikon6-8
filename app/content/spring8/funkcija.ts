@@ -29,7 +29,7 @@ export default unit({
     {
       "question": "Prava prolazi kroz (1; 4) i (3; 10). Odredi pravilo.",
       "steps": [
-        "Porast x je 2, porast y je 6. Zbog toga je k=6:2=3.",
+        "Kada x poraste sa 1 na 3, y poraste sa 4 na 10. Nagib je k=[[frac:10−4|3−1]]=3.",
         "Iz 4=3·1+n dobijaš n=1. Uvrsti x=3 i proveri da y=10."
       ]
     },
@@ -57,6 +57,6 @@ export default unit({
   ["Baterija je na 82% posle jednog sata i na 70% posle tri sata. Uz stalnu potrošnju koliki je početni procenat?","88","Računaj promenu po satu.","Za dva sata gubi 12 procentnih poena, odnosno 6 na sat. Sat pre prvog podatka imala je 88%."],
   ["Za y=4x odredi odsečak n.","0","Izračunaj y za x=0.","y=4·0=0. Grafik prolazi kroz koordinatni početak."],
   ["Prava spaja (−2; 5) i (2; −3). Koliki je k?","−2","Obe razlike računaj u istom smeru.","k=(−3−5):(2+2)=−8:4=−2."],
-  ["Put za 4 minuta raste sa 1,2 km na 2 km. Koliko metara prelazi vozilo u 7 minuta istom brzinom?","1400","Iz razlike položaja odredi brzinu.","0,8 km je 800 m. Brzina je 800:4=200 m po minutu, pa za 7 minuta prelazi 1400 m."]
+  ["Za 4 minuta ukupni pređeni put poraste sa 1,2 km na 2 km. Koliko metara vozilo pređe za narednih 7 minuta ako se kreće istom brzinom?","1400","Iz razlike položaja odredi brzinu.","0,8 km je 800 m. Brzina je 800:4=200 m po minutu, pa za 7 minuta prelazi 1400 m."]
 ], ["odsečak","promena","tabela","promenljiva","obrnuti-račun","nagib","odsečak","tarifa","prava","model"],
   ["Grafik ima nagib 4 i odsečak −3. Ordinata za x=−2?","−11","Uvrsti x u pravilo.","y=4·(−2)−3=−11."]);
