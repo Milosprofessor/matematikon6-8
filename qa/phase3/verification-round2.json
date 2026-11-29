@@ -1,0 +1,37 @@
+{
+  "base": "7be1765b8e4d86cf7e3cc04b9b0644183307ac5d",
+  "units": {
+    "added": 278,
+    "byGrade": {
+      "6": 57,
+      "7": 106,
+      "8": 115
+    },
+    "excluded": 71,
+    "totalAddedInPhase3": 368
+  },
+  "checks": {
+    "programTests": {
+      "passed": 144,
+      "failed": 0
+    },
+    "workerBuild": true,
+    "pagesBuild": true,
+    "typecheck": true,
+    "lint": {
+      "errors": 0,
+      "existingWarnings": 6
+    },
+    "storageRegression": true,
+    "browser": {
+      "engine": "Chromium 145",
+      "desktop": true,
+      "emulatedTouch": true,
+      "physicalDevices": false,
+      "pagesInitialGzipBytes": 65731,
+      "pagesBaseInitialGzipBytes": 372425,
+      "workerInitialGzipBytes": 90713,
+      "courseFetchedOnHome": false
+    }
+  }
+}

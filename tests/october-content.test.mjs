@@ -108,11 +108,12 @@ test("ciljano vežbanje bira različite oktobarske tipove",()=>{
 });
 
 test("postojeći localStorage ključevi ostaju nepromenjeni, a pokušaji su prošireni kompatibilno",async()=>{
-  const source=await readFile(new URL("../app/page.tsx",import.meta.url),"utf8");
+  const source=await readFile(new URL("../app/course.tsx",import.meta.url),"utf8");
   assert.match(source,/matematikon68-progress-v1-\$\{gradeId\}/);
   assert.match(source,/practiceByArea:normalizePracticeByArea\(parsed\.practiceByArea\)/);
-  assert.match(source,/kind:"smart";gradeId:GradeId;areaId:string/);
-  assert.match(source,/`#\/pametno\/\$\{r\.gradeId\}\/\$\{r\.areaId\}`/);
+  const navigation=await readFile(new URL("../app/navigation.ts",import.meta.url),"utf8");
+  assert.match(navigation,/kind:"smart";gradeId:GradeId;areaId:string/);
+  assert.match(navigation,/`#\/pametno\/\$\{r\.gradeId\}\/\$\{r\.areaId\}`/);
   assert.doesNotMatch(source,/className="smart-card"/,"na stranici razreda ne sme ostati zajedničko vežbanje");
   assert.match(source,/attemptCount:result\.attemptCount/);
   assert.match(source,/firstAttemptCorrect:result\.firstCorrect/);

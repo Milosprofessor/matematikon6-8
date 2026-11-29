@@ -7,9 +7,10 @@ import {renderToStaticMarkup} from "react-dom/server";
 
 const root=fileURLToPath(new URL("..",import.meta.url));
 // Test-only exports: production page and component structure stay unchanged.
-const vite=await createServer({appType:"custom",configFile:false,root,resolve:{alias:{"@":root}},plugins:[{name:"lesson-work-test-exports",transform(code,id){if(id.split("?")[0].endsWith("/app/page.tsx"))return code+"\nexport {LessonWorkSequence,LessonPage,TaskDiagramView,parseRoute,routeHash};"}}],server:{middlewareMode:true,hmr:false}});
+const vite=await createServer({appType:"custom",configFile:false,root,resolve:{alias:{"@":root}},plugins:[{name:"lesson-work-test-exports",transform(code,id){if(id.split("?")[0].endsWith("/app/course.tsx"))return code+"\nexport {LessonWorkSequence,LessonPage,TaskDiagramView};"}}],server:{middlewareMode:true,hmr:false}});
 after(()=>vite.close());
-const {LessonWorkSequence,LessonPage,TaskDiagramView,parseRoute,routeHash}=await vite.ssrLoadModule("/app/page.tsx");
+const {LessonWorkSequence,LessonPage,TaskDiagramView}=await vite.ssrLoadModule("/app/course.tsx");
+const {parseRoute,routeHash}=await vite.ssrLoadModule("/app/navigation.ts");
 const {ScriptProvider}=await vite.ssrLoadModule("/app/i18n.tsx");
 const {grades}=await vite.ssrLoadModule("/app/content/index.ts");
 const {tasksForLesson}=await vite.ssrLoadModule("/app/content/enhancements.ts");
@@ -70,4 +71,15 @@ test("geometrijske slike prikazuju paralelnost i projekciju bez odgovora u natpi
  const parallel=render(TaskDiagramView,{diagram:{type:'space',variant:'skew-lines',labels:{relation:'parallel'}}});assert.match(parallel,/M95 230 L345 230 M95 80 L345 80/);assert.doesNotMatch(parallel,/AB ∥ A₁B₁/);
  const normal=render(TaskDiagramView,{diagram:{type:'space',variant:'projection',labels:{relation:'normal'}}});assert.match(normal,/A′=B′/);assert.match(normal,/M200 45 L200 115/);
  const rotated=render(TaskDiagramView,{diagram:{type:'similarity',variant:'rotated'}});assert.doesNotMatch(rotated,/NaN|undefined|\[\[/);assert.match(rotated,/correspondence-1/);
+});
+
+test("neispravno kodirana veština ne blokira otvaranje direktne adrese",()=>{
+ const old=globalThis.window;
+ try{
+  globalThis.window={location:{hash:"#/slaba-tacka/7/s7-podaci/%ZZ"}};
+  assert.deepEqual(parseRoute(),{kind:"focus",gradeId:7,lessonId:"s7-podaci"});
+ }finally{
+  if(old===undefined)delete globalThis.window;
+  else globalThis.window=old;
+ }
 });

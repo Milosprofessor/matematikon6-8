@@ -6,6 +6,9 @@ ROOT=pathlib.Path(__file__).resolve().parents[2]
 fixture=json.loads(subprocess.check_output(['node','qa/phase3/scope-fixture.mjs'],cwd=ROOT,text=True).splitlines()[-1])
 class Silent(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
+    def copyfile(self,source,outputfile):
+        try: super().copyfile(source,outputfile)
+        except (BrokenPipeError,ConnectionResetError): pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=ROOT/'dist/pages'))
 threading.Thread(target=server.serve_forever,daemon=True).start()
 origin=f'http://127.0.0.1:{server.server_port}/'
@@ -87,8 +90,19 @@ with sync_playwright() as pw:
         lab.get_by_role('button',name='Proveri grafik').click()
         expect(lab.get_by_text('Proveri prvo odsečak',exact=False)).to_be_visible()
 
+        k8='matematikon68-progress-v1-8'
+        page.evaluate("""([k,ids])=>{const p=JSON.parse(localStorage.getItem(k)||'{}');p.lessonWork??={};
+        p.lessonWork['s8-kupa']={taskIds:ids,current:ids.indexOf('s8-kupa-6'),tasks:{},run:0};
+        localStorage.setItem(k,JSON.stringify(p));}""",[k8,fixture['exactWork']])
         route(page,'lekcija/8/s8-kupe/s8-kupa')
         lab=page.locator('.e8-lab').filter(has_text='Prostorna laboratorija')
+        exact=page.locator('[data-task-id="s8-kupa-6"]')
+        exact.get_by_role('textbox').fill('314 l')
+        exact.get_by_role('button',name='Proveri',exact=True).click()
+        expect(exact.get_by_text('Nije tačno. Pokušaj ponovo.')).to_be_visible()
+        exact.get_by_role('textbox').fill('100π l')
+        exact.get_by_role('button',name='Proveri',exact=True).click()
+        expect(exact.get_by_text('Tačno! Bravo.')).to_be_visible()
         view=lab.get_by_role('combobox',name='Prikaz')
         expect(lab.get_by_role('slider',name='Okretanje')).to_be_visible()
         view.select_option('mreža')
@@ -98,7 +112,7 @@ with sync_playwright() as pw:
         view.select_option('presek')
         expect(lab.get_by_role('slider',name='Okretanje')).to_be_visible()
         assert not errors,errors
-        print(('touch 390×844' if phone else 'desktop 1366×768')+': jedinice, 10/10 naspram 9/10, istorija rezultata, grafik i ravna mreža OK.')
+        print(('touch 390×844' if phone else 'desktop 1366×768')+': jedinice i tačno π, 10/10 naspram 9/10, istorija rezultata, grafik i ravna mreža OK.')
         page.close()
     browser.close()
 server.shutdown()

@@ -7,7 +7,10 @@
     },
     "workerBuild": true,
     "pagesBuild": true,
-    "typecheck": true,
+    "typecheck": {
+      "verifiedAtThisCheckpoint": false,
+      "note": "TS2737 reproduced with ES2017; corrected and retested in round 2."
+    },
     "lint": {
       "errors": 0,
       "existingWarnings": 6

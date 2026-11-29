@@ -137,7 +137,7 @@ test("geometrijski crteži čuvaju odnos stranica kvadrata i normalnost dijagona
  const equilateral=render({type:'pythagoras',variant:'equilateral',labels:{a:'8'}});assert.match(equilateral,/>8\/2</);assert.match(square,/Шематски цртеж/);
 });
 test("stari ključevi i touch mete ostaju očuvani uz zajednički tok oba meseca",async()=>{
- const source=await readFile(new URL("../app/page.tsx",import.meta.url),"utf8"),css=await readFile(new URL("../app/globals.css",import.meta.url),"utf8");
+ const source=await readFile(new URL("../app/course.tsx",import.meta.url),"utf8"),css=await readFile(new URL("../app/globals.css",import.meta.url),"utf8");
  assert.match(source,/matematikon68-progress-v1-\$\{gradeId\}/);assert.match(source,/\.\.\.emptyProgress,\.\.\.parsed/);assert.match(source,/lessonWork:normalizeLessonWork/);assert.doesNotMatch(source,/localStorage\.clear|localStorage\.removeItem/);
  assert.match(source,/<LessonWorkSequence lesson=\{lesson\}/);assert.equal(octoberDemonstrations.size,7);
  assert.match(source,/inputMode=\{negativeAllowed\|\|task.answer.includes\("\/"\)\|\|.*?\?"text":"decimal"\}/);assert.match(source,/onSnapshot=\{next=>snapshot/);

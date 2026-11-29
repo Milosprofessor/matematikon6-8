@@ -145,7 +145,7 @@ test("visina i odsečci hipotenuze imaju matematički tačan crtež u datoj razm
  assert.ok(Math.abs((C[0]-A[0])/(B[0]-C[0])-25/4)<1e-8);assert.match(html,/>25</);assert.match(html,/>4</);
 });
 test("jedna zajednička komponenta čuva kratku teoriju, rezultate i velike touch tastere",async()=>{
- const page=await readFile(new URL("../app/page.tsx",import.meta.url),"utf8"),css=await readFile(new URL("../app/globals.css",import.meta.url),"utf8");
+ const page=await readFile(new URL("../app/course.tsx",import.meta.url),"utf8"),css=await readFile(new URL("../app/globals.css",import.meta.url),"utf8");
  assert.equal((page.match(/function LessonWorkSequence/g)??[]).length,1);assert.doesNotMatch(page,/OctoberLessonWork|lessonExamples\.map/);
  assert.doesNotMatch(page,/octoberDemonstrations\.has|septemberDemonstrations\.has/);assert.equal(septemberDemonstrations.size,11);
  assert.match(page,/<LessonLearningContent key=\{lesson.id\} lesson=\{lesson\}/);assert.match(page,/firstAttemptCorrect:result.firstCorrect/);assert.match(page,/attemptsCount:result.attemptCount/);

@@ -1,0 +1,1680 @@
+{
+  "approved": [
+    {
+      "id": "6-7j",
+      "unit": "dinara",
+      "grade": 6
+    },
+    {
+      "id": "q-zbir-razlika-10",
+      "unit": "m",
+      "grade": 6
+    },
+    {
+      "id": "q-jednacine-10",
+      "unit": "kg",
+      "grade": 6
+    },
+    {
+      "id": "s6-model-1",
+      "unit": "dinara",
+      "grade": 6
+    },
+    {
+      "id": "s6-model-5",
+      "unit": "m",
+      "grade": 6
+    },
+    {
+      "id": "s6-model-10",
+      "unit": "°C",
+      "grade": 6
+    },
+    {
+      "id": "s6-model-15",
+      "unit": "m",
+      "grade": 6
+    },
+    {
+      "id": "s6-konstrukcije-5",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-konstrukcije-8",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-podudarnost-4",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-podudarnost-8",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-podudarnost-10",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-podudarnost-11",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-konstrukcije-15",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-trouglovi-primena",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-preslikavanja-2",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-preslikavanja-3",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-podaci-5",
+      "unit": "°C",
+      "grade": 6
+    },
+    {
+      "id": "s6-preslikavanja-15",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-podaci-15",
+      "unit": "°C",
+      "grade": 6
+    },
+    {
+      "id": "s6-podaci-16",
+      "unit": "km na sat",
+      "grade": 6
+    },
+    {
+      "id": "s6-uglovi-3",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-uglovi-4",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-uglovi-6",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-trapez-6",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-trapez-8",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-cetiri-stranice-1",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-paralelogram-15",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-merenje-2",
+      "unit": "m²",
+      "grade": 6
+    },
+    {
+      "id": "s6-merenje-5",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-merenje-6",
+      "unit": "m²",
+      "grade": 6
+    },
+    {
+      "id": "s6-merenje-9",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-trougao-trapez-2",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-trougao-trapez-3",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-trougao-trapez-6",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-trougao-trapez-10",
+      "unit": "m²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-1",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-4",
+      "unit": "m²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-6",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-7",
+      "unit": "m²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-8",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-11",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-povrsine-primena",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-merenje-16",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-sinteza-1",
+      "unit": "m",
+      "grade": 6
+    },
+    {
+      "id": "s6-sinteza-2",
+      "unit": "°",
+      "grade": 6
+    },
+    {
+      "id": "s6-sinteza-3",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-podaci-12",
+      "unit": "°C",
+      "grade": 6
+    },
+    {
+      "id": "s6-paralelogram-13",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-trapez-12",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-trougao-trapez-12",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-12",
+      "unit": "cm²",
+      "grade": 6
+    },
+    {
+      "id": "s6-delovi-13",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-polugodiste-5",
+      "unit": "km",
+      "grade": 6
+    },
+    {
+      "id": "s6-izazov-6",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-izazov-7",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "s6-izazov-9",
+      "unit": "cm",
+      "grade": 6
+    },
+    {
+      "id": "dop-direktna-proporcionalnost-1-2",
+      "unit": "dinara",
+      "grade": 7
+    },
+    {
+      "id": "dop-direktna-proporcionalnost-1-3",
+      "unit": "dinara",
+      "grade": 7
+    },
+    {
+      "id": "dop-direktna-proporcionalnost-1-4",
+      "unit": "dinara",
+      "grade": 7
+    },
+    {
+      "id": "o7-pr-9",
+      "unit": "dinara",
+      "grade": 7
+    },
+    {
+      "id": "pitagora-obrat-7",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-uglovi-5",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-uglovi-7",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-uglovi-8",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-uglovi-11",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-pravilni-1",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-pravilni-3",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-pravilni-5",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-pravilni-6",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-1",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-3",
+      "unit": "m²",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-6",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-7",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-9",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-10",
+      "unit": "m",
+      "grade": 7
+    },
+    {
+      "id": "s7-centri-2",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-centri-5",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-centri-9",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-uglovi-15",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-geometrija-primena",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-pravilni-15",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-15",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-16",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-polinomi-7",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-jednacine-9",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-1",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-2",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-3",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-6",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-7",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-8",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-9",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-1",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-2",
+      "unit": "m",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-4",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-5",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-6",
+      "unit": "m",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-7",
+      "unit": "dm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-8",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-9",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-10",
+      "unit": "dm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-11",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-1",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-2",
+      "unit": "m²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-3",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-5",
+      "unit": "dm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-6",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-7",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-8",
+      "unit": "m²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-9",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-10",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-11",
+      "unit": "dm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-rotacija-2",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-rotacija-8",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-rotacija-9",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-15",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-krug-primena",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-16",
+      "unit": "dm",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-15",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-16",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-procena-6",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-procena-7",
+      "unit": "m",
+      "grade": 7
+    },
+    {
+      "id": "s7-procena-9",
+      "unit": "mm",
+      "grade": 7
+    },
+    {
+      "id": "s7-procena-10",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-2",
+      "unit": "m",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-3",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-6",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-7",
+      "unit": "m",
+      "grade": 7
+    },
+    {
+      "id": "s7-zavrsnica-primena",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-procena-16",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-15",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-pravilni-12",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-pravilni-13",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-12",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-13",
+      "unit": "m²",
+      "grade": 7
+    },
+    {
+      "id": "s7-povrsina-14",
+      "unit": "m²",
+      "grade": 7
+    },
+    {
+      "id": "s7-centri-12",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-centri-14",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-jednacine-14",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-12",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-13",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-kruznica-14",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-12",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-13",
+      "unit": "m",
+      "grade": 7
+    },
+    {
+      "id": "s7-luk-14",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-12",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-13",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-isecci-14",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-rotacija-14",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-procena-13",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-procena-14",
+      "unit": "mm",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-12",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-13",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-sinteza-14",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-polugodiste-1",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-polugodiste-4",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-polugodiste-9",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-godisnja-6",
+      "unit": "°",
+      "grade": 7
+    },
+    {
+      "id": "s7-godisnja-9",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-godisnja-10",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "s7-izazov-7",
+      "unit": "cm",
+      "grade": 7
+    },
+    {
+      "id": "s7-izazov-10",
+      "unit": "cm²",
+      "grade": 7
+    },
+    {
+      "id": "8-7a",
+      "unit": "m",
+      "grade": 8
+    },
+    {
+      "id": "8-7d",
+      "unit": "m",
+      "grade": 8
+    },
+    {
+      "id": "t8-10",
+      "unit": "m",
+      "grade": 8
+    },
+    {
+      "id": "prizma-elementi-10",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "prizma-mreza-2",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "prizma-mreza-3",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "prizma-mreza-5",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "prizma-mreza-6",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "prizma-mreza-12",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "prizma-mreza-13",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "prizma-mreza-14",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-1",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-2",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-4",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-5",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-6",
+      "unit": "dm²",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-8",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-9",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "prizma-zapremina-14",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "piramida-elementi-10",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-4",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-5",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-6",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-7",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-8",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-9",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-10",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-vezba",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-15",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-3",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-4",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-5",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-6",
+      "unit": "m²",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-7",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-8",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-9",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-vezba",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-1",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-5",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-6",
+      "unit": "dm",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-7",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-9",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-10",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-vezba",
+      "unit": "m³",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-15",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-16",
+      "unit": "m²",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-15",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-16",
+      "unit": "l",
+      "grade": 8
+    },
+    {
+      "id": "s8-funkcija-8",
+      "unit": "dinara",
+      "grade": 8
+    },
+    {
+      "id": "s8-funkcija-9",
+      "unit": "dinara",
+      "grade": 8
+    },
+    {
+      "id": "s8-model-4",
+      "unit": "dinara",
+      "grade": 8
+    },
+    {
+      "id": "s8-model-5",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-model-8",
+      "unit": "m²",
+      "grade": 8
+    },
+    {
+      "id": "s8-model-vezba",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-1",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-3",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-4",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-5",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-7",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-8",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-9",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-10",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-vezba",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-15",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-16",
+      "unit": "dm",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-3",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-4",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-5",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-6",
+      "unit": "l",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-7",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-9",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-10",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-vezba",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-14",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-15",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-16",
+      "unit": "m²",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-2",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-5",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-6",
+      "unit": "l",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-7",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-8",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-9",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-10",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-vezba",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-15",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-tela-7",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-tela-8",
+      "unit": "l",
+      "grade": 8
+    },
+    {
+      "id": "s8-tela-9",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-tela-10",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-tela-vezba",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-godina-7",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-godina-8",
+      "unit": "dinara",
+      "grade": 8
+    },
+    {
+      "id": "s8-godina-vezba",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-tela-15",
+      "unit": "l",
+      "grade": 8
+    },
+    {
+      "id": "s8-godina-15",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-12",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-prizma-13",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-12",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-piramida-13",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-12",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-zapremina-13",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-model-12",
+      "unit": "dinara",
+      "grade": 8
+    },
+    {
+      "id": "s8-valjak-12",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-12",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-kupa-13",
+      "unit": "°",
+      "grade": 8
+    },
+    {
+      "id": "s8-lopta-13",
+      "unit": "m²",
+      "grade": 8
+    },
+    {
+      "id": "s8-godina-13",
+      "unit": "dinara",
+      "grade": 8
+    },
+    {
+      "id": "s8-polugodiste-3",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-polugodiste-6",
+      "unit": "cm²",
+      "grade": 8
+    },
+    {
+      "id": "s8-polugodiste-7",
+      "unit": "cm³",
+      "grade": 8
+    },
+    {
+      "id": "s8-polugodiste-8",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-godisnja-1",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-godisnja-5",
+      "unit": "cm",
+      "grade": 8
+    },
+    {
+      "id": "s8-godisnja-6",
+      "unit": "dinara",
+      "grade": 8
+    },
+    {
+      "id": "s8-problemska-7",
+      "unit": "cm³",
+      "grade": 8
+    }
+  ],
+  "excluded": [
+    {
+      "id": "s6-konstrukcije-9",
+      "why": "Traži broj mogućnosti, ne dužinu."
+    },
+    {
+      "id": "s7-sinteza-8",
+      "why": "Pomenuti m² pripada površini; odgovor je vrednost x."
+    },
+    {
+      "id": "8r-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8r-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-area-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-area-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-area-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-area-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-area-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-area-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-triangle-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-triangle-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-triangle-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-triangle-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-triangle-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-triangle-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-perimeter-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-perimeter-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-perimeter-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-perimeter-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-perimeter-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-r7-perimeter-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-1i",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-ratio-total-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-ratio-total-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-ratio-total-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-ratio-total-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-ratio-total-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-ratio-total-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-2h",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-4c",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-5h",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-similar-angle-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-similar-angle-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-similar-angle-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-similar-angle-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-similar-angle-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-similar-angle-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-7b",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-7e",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-7f",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-7g",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-7i",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "8-7k",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-apply-shadowreverse-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-apply-shadowreverse-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-apply-shadowreverse-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-apply-shadowreverse-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-apply-shadowreverse-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-apply-shadowreverse-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "o8-sp-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "o8-sp-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-normal-angle-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-normal-angle-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-normal-angle-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-normal-angle-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-normal-angle-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "sw-normal-angle-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "o8-pj-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "o8-pj-7",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "ow-application-price-0",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "ow-application-price-1",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "ow-application-price-2",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "ow-application-price-3",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "ow-application-price-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "ow-application-price-5",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "prizma-mreza-4",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "prizma-mreza-7",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "s8-piramida-10",
+      "why": "Uputstvo traži samo broj ili izričito zabranjuje jedinicu."
+    },
+    {
+      "id": "s8-tela-16",
+      "why": "Traži samo koeficijent uz π."
+    },
+    {
+      "id": "s8-tela-13",
+      "why": "Traži samo koeficijent uz π."
+    }
+  ]
+}

@@ -256,7 +256,7 @@ test("završni testovi ostaju potpuni i matematički povezani sa lekcijama",()=>
 });
 
 test("Pokreni čas je izolovan prikaz lekcije prilagođen dodiru",()=>{
-  const page=readFileSync(new URL("../app/page.tsx",import.meta.url),"utf8");
+  const page=readFileSync(new URL("../app/course.tsx",import.meta.url),"utf8");
   const css=readFileSync(new URL("../app/globals.css",import.meta.url),"utf8");
   assert.match(page,/Pokreni čas/);
   assert.match(page,/Završi čas/);

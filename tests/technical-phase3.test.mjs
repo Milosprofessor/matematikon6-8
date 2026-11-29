@@ -12,6 +12,11 @@ const {assessmentScore,saveAssessmentScore}=await load('assessment-score');
 const {getAreaTest}=await load('content/area-tests');
 const {grades}=await load('content/index');
 const {tasksForLesson}=await load('content/enhancements');
+const springChecksByGrade={
+ 6:(await load('content/spring6/checks')).springChecks,
+ 7:(await load('content/spring7/checks')).checks7,
+ 8:(await load('content/spring8/checks')).checks8,
+};
 await vite.close();
 
 const submit=(value,task)=>submitTask({...emptyTask(),value},task);
@@ -98,4 +103,32 @@ test('G7-008: asks for a fraction only on the explicitly marked task',()=>{
  for(const v of ['21/5','42 / 10'])assert.equal(submit(v,task).feedback,'correct',v);
  for(const v of ['4,2','4.2','4 1/5','21/0','20/5'])assert.equal(submit(v,task).feedback,'wrong',v);
  assert.equal(submit('4,2',{...task,answerForm:undefined}).feedback,'correct');
+});
+
+test('LOG-06: new explicitly requested units across all three grades, with format exclusions',async()=>{
+ const evidence=JSON.parse(await readFile(new URL('../qa/phase3/verified-units-round2.json',import.meta.url),'utf8'));
+ const tasks=new Map(grades.flatMap(g=>[
+  ...g.areas.flatMap(a=>[...a.lessons.flatMap(l=>tasksForLesson(l.id,l.tasks)),...getAreaTest(g.id,a.id)]),
+  ...[...springChecksByGrade[g.id].values()].flatMap(c=>c.items)
+ ]).map(t=>[t.id,t]));
+ assert.equal(new Set(evidence.approved.map(row=>row.id)).size,278);
+ assert.equal(evidence.excluded.length,71);
+ for(const {id,unit} of evidence.approved){
+  const t=tasks.get(id);
+  assert.equal(t?.kind,'input',id);
+  assert.equal(verifiedAnswerUnit(id),unit,id);
+  assert.equal(submit(t.answer,t).result?.firstCorrect,true,id+' original');
+  assert.equal(submit(t.answer+' '+unit,t).result?.firstCorrect,true,id+' with '+unit);
+  assert.equal(submit(t.answer+' wrong',t).feedback,'wrong',id+' invalid unit');
+ }
+ for(const {id} of evidence.excluded)assert.equal(verifiedAnswerUnit(id),undefined,id);
+ const volume=tasks.get('s8-tela-8');
+ for(const value of ['100 l','100000 cm³','0,1 m³','100000ml'])assert.equal(submit(value,volume).feedback,'correct',value);
+ for(const value of ['100 cm³','100 dm²','100l l'])assert.equal(submit(value,volume).feedback,'wrong',value);
+ const pi=tasks.get('s8-kupa-6');
+ for(const value of ['100π l','100*pi l'])assert.equal(submit(value,pi).feedback,'correct',value);
+ for(const value of ['314 l','100π m²'])assert.equal(submit(value,pi).feedback,'wrong',value);
+ const algebra=tasks.get('s7-polinomi-7');
+ assert.equal(submit('4x+5 cm',algebra).feedback,'correct');
+ assert.equal(submit('4x+5 cm²',algebra).feedback,'wrong');
 });

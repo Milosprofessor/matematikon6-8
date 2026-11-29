@@ -70,18 +70,28 @@ export function submitTask(state:TaskSnapshot,task:Pick<Task,"answer"> & Partial
  if(target && value.length<=100){
   // Units follow a numeric token (with or without whitespace). They are
   // comparable only where the task specifies a verified target.
-  const suffix=rational(normalizeAnswer(value))?null:/^(.*?[0-9])\s*((?![eE][+-]?\d)[°\p{L}].*)$/u.exec(value.trim());
+  const suffix=/^(.+?)\s*(°\s*[cц](?:\s+(?:na sat|на сат))?|°|km(?:\s+na sat|\s*\/\s*h)|км\s+на сат|dinara(?:\s+dnevno)?|динара(?:\s+дневно)?|(?:mm|cm|dm|km|m)(?:[²³]|\^[23]|[23])?|kg|g|ml|dl|l|min|h|s)$/iu.exec(value.trim());
   if(suffix){
    const [, quantity, rawUnit]=suffix;
-   const unit=(text:string)=>text.toLowerCase().replace(/\s+/g," ").replace(/^° +/,"°").replace(/²|\^2$/g,"2").replace(/³|\^3$/g,"3");
+   const unit=(text:string)=>text.toLowerCase().replace(/\s+/g," ").replace(/^° +/,"°").replace(/²|\^2$/g,"2").replace(/³|\^3$/g,"3").replace(/^km *\/ *h$/,"km na sat");
    const targetUnit=unit(target), enteredUnit=unit(rawUnit);
    if(enteredUnit===targetUnit || enteredUnit===toCyrillic(targetUnit))value=quantity;
    else{
     const physical=(text:string)=>{
      const length=/^(mm|cm|dm|m|km)([23])?$/.exec(text);
      if(length){
-      const scale:Record<string,bigint>={mm:1n,cm:10n,dm:100n,m:1000n,km:1000000n};
+      const scale:Record<string,bigint>={mm:BigInt(1),cm:BigInt(10),dm:BigInt(100),m:BigInt(1000),km:BigInt(1000000)};
       return {dimension:"length"+(length[2]??"1"),factor:scale[length[1]]**BigInt(length[2]??"1")};
+     }
+     switch(text){
+      case "ml":return {dimension:"length3",factor:BigInt(1000)};
+      case "dl":return {dimension:"length3",factor:BigInt(100000)};
+      case "l":return {dimension:"length3",factor:BigInt(1000000)};
+      case "g":return {dimension:"mass",factor:BigInt(1)};
+      case "kg":return {dimension:"mass",factor:BigInt(1000)};
+      case "s":return {dimension:"time",factor:BigInt(1)};
+      case "min":return {dimension:"time",factor:BigInt(60)};
+      case "h":return {dimension:"time",factor:BigInt(3600)};
      }
     };
     const from=physical(enteredUnit),to=physical(targetUnit);
