@@ -153,3 +153,11 @@ Proverena su 24 zadatka, tri primera i urađen primer. Pravilo za koren količni
 Na desktopu i emuliranom dodiru rešeno je po 10 kartica uz proveru razlomaka, ćirilice i napretka posle osvežavanja. Ostalih 14 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
 
 Ukupno 485/995 zadataka i 21/49 lekcija. Sledeća je jednacine-kvadrat, prvi zadatak o7-jkvr-1.
+
+## Jednačine x²=r u skupu realnih brojeva
+
+Provereno je svih 19 zadataka i oba primera. Razlikovani su nula, negativna desna strana, dva suprotna rešenja i dodatni uslov x<0. Nezavisni ključ proverava racionalne i iracionalne vrednosti, kvadrat pomerenog izraza i svih devet dopunskih zadataka. U urađenom primeru dodata je zamena oba dobijena rešenja u početnu jednačinu. ID-jevi, ključevi i redosled su očuvani.
+
+Po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru, uz ćirilicu i napredak posle osvežavanja; preostalih devet provereno je u banci. Prošlo je svih 127 testova, Worker i Pages build, TypeScript, lint bez grešaka i regresija skladišta sa sintetičkim podacima.
+
+Ukupno 504/995 zadataka i 22/49 lekcija. Sledeća je direktna-proporcionalnost, prvi zadatak o7-dp-1.

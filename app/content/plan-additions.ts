@@ -739,7 +739,7 @@ export const grade7PlanAdditions:Lesson[] = [
     "examples": ["Za x²=0 jedino rešenje je 0, jer svaki drugi realan broj ima pozitivan kvadrat."],
     "solved": {
       "question": "Reši (x−1)²=9 u skupu realnih brojeva.",
-      "steps": ["Broj x−1 može biti 3 ili −3.", "Iz x−1=3 sledi x=4, a iz x−1=−3 sledi x=−2."]
+      "steps": ["Broj x−1 može biti 3 ili −3.", "Iz x−1=3 sledi x=4, a iz x−1=−3 sledi x=−2.", "Provera: (4−1)²=3²=9 i (−2−1)²=(−3)²=9. Oba broja su rešenja."]
     },
     "month": "october",
     "prerequisites": [
