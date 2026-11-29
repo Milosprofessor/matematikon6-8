@@ -50,6 +50,21 @@ with sync_playwright() as pw:
    assert {'A','B','C','3','c'}<=set(svg.locator('text').all_text_contents())
   for id in lesson['work']:
    card=page.locator('.task-card');assert card.get_attribute('data-task-id')==id;t=bank[id]
+   if id=="o7-dp-4":assert "Veličine x i y su direktno proporcionalne" in card.inner_text()
+   if id=="o7-dp-5":assert "Akovažiy=kx" in card.inner_text().replace(" ","")
+   if id in ("o7-fg-1", "o7-fg-8"):
+    diagram=card.locator(".precise-diagram svg")
+    u,v=(3,6) if id=="o7-fg-1" else (2,-4)
+    dot=diagram.locator(".accent-dot")
+    dx=float(dot.get_attribute("cx"))-300
+    dy=150-float(dot.get_attribute("cy"))
+    assert dx>0 and abs(dy/dx-v/u)<1e-8
+    assert f"({u},{v})" in diagram.locator("text").all_text_contents()
+   if id=="o7-fg-6":
+    assert "istoj razmeri" in card.inner_text()
+    assert card.locator(".precise-diagram").count()==0
+   if id=="o7-fg-3":
+    assert "y=−0,5x" in card.locator(".precise-diagram svg text").all_text_contents()
    if id=="7-8i":assert "Upiši samo broj, bez jedinice." in card.inner_text()
    if id=="7-8g":assert "(−9)" in card.locator(".sqrt").first.inner_text()
    if id=="7-7j":

@@ -35,7 +35,7 @@ export const octoberTasks: Record<string,Task[]> = {
   "funkcija-ykx":[
     C("o7-fg-4","Kroz koju tačku mora prolaziti grafik?","y=kx",["(0,0)","(0,1)","(1,0)"],"(0,0)","Uvrsti x=0.","Za x=0 je y=0.","basic","Grafik y=kx",{practiceOnly:true,taskType:"koordinatni-pocetak",errorCategory:"concept"}),
     C("o7-fg-5","Izaberi dve tačke grafika.","y=3x",["(1,3) i (2,6)","(1,2) i (3,6)","(0,3) i (3,0)"],"(1,3) i (2,6)","Proveri y=3x za obe tačke.","Obe tačke prvog para zadovoljavaju funkciju.","medium","Grafik y=kx",{practiceOnly:true,taskType:"izbor-tacaka",errorCategory:"method",diagram:{type:"graph",k:3}}),
-    C("o7-fg-6","Koji grafik je strmiji?","y=4x ili y=1,5x",["y=4x","y=1,5x","Jednako su strmi"],"y=4x","Uporedi apsolutne vrednosti koeficijenata.","4>1,5, pa je y=4x strmiji.","advanced","Grafik y=kx",{practiceOnly:true,taskType:"poredjenje-nagiba",errorCategory:"diagram"}),
+    C("o7-fg-6","Uporedi koeficijente. Koji grafik je strmiji pri istoj razmeri na osama?","y=4x ili y=1,5x",["y=4x","y=1,5x","Jednako su strmi"],"y=4x","Uporedi apsolutne vrednosti koeficijenata.","4>1,5, pa je y=4x strmiji.","advanced","Grafik y=kx",{practiceOnly:true,taskType:"poredjenje-nagiba",errorCategory:"diagram"}),
     C("o7-fg-7","Pronađi grešku.","Tačka (−2,6) pripada grafiku y=2x.",["Treba da je y=−4.","Treba da je x=3.","Nema greške."],"Treba da je y=−4.","Izračunaj 2·(−2).","Za x=−2 dobijamo y=−4.","advanced","Grafik y=kx",{practiceOnly:true,taskType:"pronadji-gresku",errorCategory:"sign"})],
   "proporcije":[
     I("o7-pr-4","Dopuni.","7:21=4:x","12","7x=21·4.","x=84/7=12.","basic","Proporcija",{practiceOnly:true,taskType:"dopuni-proporciju",errorCategory:"calculation"}),

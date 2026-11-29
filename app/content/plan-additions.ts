@@ -1045,7 +1045,7 @@ export const grade7PlanAdditions:Lesson[] = [
       },
       {
         "id": "o7-dp-4",
-        "prompt": "Dopuni tabelu.",
+        "prompt": "Veličine x i y su direktno proporcionalne. Dopuni tabelu.",
         "math": "x: 2, 5; y: 6, ?",
         "kind": "choice",
         "choices": [
@@ -1054,8 +1054,8 @@ export const grade7PlanAdditions:Lesson[] = [
           "30"
         ],
         "answer": "15",
-        "hint": "Najpre odredi k=6/2=3.",
-        "solution": "Za x=5 je y=3·5=15.",
+        "hint": "Najpre podeli 6 sa 2 da odrediš koeficijent k.",
+        "solution": "Pošto je y=kx, k=[[frac:6|2]]=3. Za x=5 je y=3·5=15.",
         "level": "basic",
         "skill": "Direktna proporcionalnost",
         "practiceOnly": true,
@@ -1067,12 +1067,12 @@ export const grade7PlanAdditions:Lesson[] = [
       },
       {
         "id": "o7-dp-5",
-        "prompt": "Odredi k.",
+        "prompt": "Ako važi y=kx, odredi k.",
         "math": "x=8, y=−20",
         "kind": "input",
         "answer": "-2,5",
         "hint": "Koristi k=y/x.",
-        "solution": "k=−20/8=−2,5.",
+        "solution": "Pošto je x=8, k=[[frac:−20|8]]=−2,5.",
         "level": "medium",
         "skill": "Koeficijent proporcionalnosti",
         "practiceOnly": true,
@@ -1321,7 +1321,7 @@ export const grade7PlanAdditions:Lesson[] = [
       },
       {
         "id": "o7-fg-6",
-        "prompt": "Koji grafik je strmiji?",
+        "prompt": "Uporedi koeficijente. Koji grafik je strmiji pri istoj razmeri na osama?",
         "math": "y=4x ili y=1,5x",
         "kind": "choice",
         "choices": [

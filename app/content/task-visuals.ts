@@ -61,7 +61,7 @@ export function taskWithVisual(lessonId:string,original:Task):Task{
   if(/Grešk|grešk|Proveri rezultat|mogu opisati|Da li/.test(task.prompt))diagram=undefined;
   else diagram={type:'pythagoras',variant,labels:l};
  }else if(lessonId==='funkcija-ykx'||lessonId==='direktna-proporcionalnost'){
-  const match=task.math.match(/y=(−?-?\d+(?:[.,]\d+)?)x/);if(match)diagram={type:'graph',k:Number(match[1].replace('−','-').replace(',','.'))};
+  const match=task.math.match(/y=(−?-?\d+(?:[.,]\d+)?)x/);if(task.id==='o7-fg-6')diagram=undefined;else if(match&&!diagram)diagram={type:'graph',k:Number(match[1].replace('−','-').replace(',','.'))};
  }else if(['snalazenje-u-prostoru','tacka-prava-ravan-osnove','odnosi-pravih-ravni','dve-ravni','ortogonalnost','ortogonalna-projekcija','poliedar'].includes(lessonId)){
   if(lessonId==='snalazenje-u-prostoru'||lessonId==='poliedar'&&(/kock|ivica/.test(task.prompt)&&!task.math))diagram={type:'space',variant:'polyhedron',labels:{case:task.id==='sw-space-hidden-0'?'hidden-A':task.id==='sw-space-face-0'?'base-face':task.id==='sw-space-edges-0'||task.id==='o8-ms-4'?'vertex-edges':task.id==='o8-ms-6'?'diagonal':'edges'}};else if(lessonId==='poliedar')diagram=undefined;
   if(lessonId==='tacka-prava-ravan-osnove'&&/A.*p|p.*α|nekolinearne/.test(task.math+' '+task.prompt))diagram={type:'space',variant:'point-line-plane',labels:{case:/nekolinearne/.test(task.prompt)?'three':task.id==='sw-plane-four-0'?'four':'incidence'}};

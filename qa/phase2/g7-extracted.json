@@ -13408,7 +13408,11 @@
    "errorCategory": "diagram",
    "diagram": {
     "type": "graph",
-    "k": 2
+    "k": 2,
+    "point": {
+     "x": 3,
+     "y": 6
+    }
    },
    "prerequisites": [
     "funkcija-ykx"
@@ -13541,7 +13545,7 @@
   },
   {
    "id": "o7-fg-6",
-   "prompt": "Koji grafik je strmiji?",
+   "prompt": "Uporedi koeficijente. Koji grafik je strmiji pri istoj razmeri na osama?",
    "math": "y=4x ili y=1,5x",
    "kind": "choice",
    "choices": [
@@ -13560,10 +13564,6 @@
    "prerequisites": [
     "funkcija-ykx"
    ],
-   "diagram": {
-    "type": "graph",
-    "k": 4
-   },
    "lesson": "funkcija-ykx",
    "area": "direktna-proporcionalnost",
    "sources": [

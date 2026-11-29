@@ -64,7 +64,20 @@ test('nove lekcije ostaju na 10 zadataka, a podaci učenika i algoritam znanja o
 });
 test('baza čuva redosled i crteže uz nezavisno testirane ispravke audita faze 1',()=>{
  const protectedData=all.filter(({lesson:l})=>["september","october"].includes(l.month)).map(({grade:g,area:a,lesson:l})=>({grade:g.id,area:a.id,month:l.month??a.month??'september',id:l.id,pool:tasksForLesson(l.id,l.tasks).filter(t=>!t.id.startsWith('dop-')),work:lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)),visuals:lessonVisuals(l.id)}));
- assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'df49b8aa52e079345ebec64e84fc2385e0ebc36b48a58d09b7072605148f6042');
+ assert.equal(createHash('sha256').update(JSON.stringify(protectedData)).digest('hex'),'561ccc561f00e158ee3182bf6a0960b97bd2d47b784c57b8b57b822709e6319b');
+});
+test('proporcionalnost i grafik prikazuju podatke i uslove stvarnih kartica',()=>{
+ const work=id=>{const {lesson:l}=all.find(x=>x.lesson.id===id);return new Map(lessonWorkTasks(l.id,tasksForLesson(l.id,l.tasks)).map(t=>[t.id,t]));};
+ const proportional=work('direktna-proporcionalnost');
+ assert.match(proportional.get('o7-dp-4').prompt,/direktno proporcionalne/);
+ assert.match(proportional.get('o7-dp-5').prompt,/y=kx/);
+ const graph=work('funkcija-ykx');
+ assert.deepEqual(graph.get('o7-fg-1').diagram,{type:'graph',k:2,point:{x:3,y:6}});
+ assert.match(drawing(graph.get('o7-fg-1').diagram),/\(3,6\)/);
+ assert.match(drawing(graph.get('o7-fg-3').diagram),/y=−0,5x/);
+ assert.equal(graph.get('o7-fg-6').diagram,undefined);
+ assert.match(graph.get('o7-fg-6').prompt,/istoj razmeri/);
+ assert.deepEqual(graph.get('o7-fg-8').diagram.point,{x:2,y:-4});
 });
 test('glavno objašnjenje je kratko, ima jednu napomenu i čuva svaki izbor geometrijskog prikaza',()=>{
  const counts=[];let figures=0;

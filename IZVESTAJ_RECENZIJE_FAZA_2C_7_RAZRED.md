@@ -168,4 +168,17 @@ Provereno je svih 19 zadataka, primer i urađen primer. U zadatku o7-dp-4 sada j
 
 Po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru, sa prikazom razlomaka u postupku, ćirilicom i očuvanjem napretka. Ostalih devet provereno je u banci. Prošlo je svih 127 testova, Worker i Pages build, TypeScript, lint bez grešaka i regresija skladišta sa sintetičkim podacima.
 
+Naknadna ciljna regresija potvrdila je oba izmenjena teksta na stvarnim karticama. Dopuna je usklađena i u plan-additions i u oktobarskoj dopuni, a izvoz banke se poklapa sa izvornim podacima.
+
 Ukupno 523/995 zadataka i 23/49 lekcija. Sledeća je funkcija-ykx, prvi zadatak o7-fg-1.
+
+
+## Funkcija y=kx i njen grafik
+
+Provereno je svih 20 zadataka, uključujući devet dopunskih i jedan iz godišnje provere. Određivanje koeficijenta, vrednosti, preseka i položaja na grafiku provereno je tačnim razlomcima. U kartici o7-fg-1 automatski crtež više ne zamenjuje zadati marker A(3,6); o7-fg-8 ostaje kontrolni primer. U o7-fg-6 uklonjen je nepotpun crtež sa samo jednom pravom; pitanje traži poređenje koeficijenata pri istoj razmeri na osama. Oznaka negativnog decimalnog koeficijenta na crtežu sada ima decimalni zarez.
+
+Na desktopu i emuliranom dodiru provereno je po 10 kartica, uključujući položaj oba markera, oznaku y=−0,5x, odsustvo nepotpunog crteža i čuvanje napretka. Ostalih deset zadataka provereno je u banci. Izvoz iz izvornog koda odgovara svih 995 redova banke; promenjeni su samo nameravani tekstovi i prikazi. Ažuriran je zaštitni snimak i dodat ciljani test za kartice proporcionalnosti i grafika.
+
+Prošlo je svih 128 testova, Worker i Pages build, TypeScript, lint bez grešaka i zasebna regresija skladišta sa sintetičkim podacima. Fizički telefon i školska tabla nisu testirani.
+
+Ukupno 543/995 zadataka i 24/49 lekcija. Sledeća je proporcije, prvi zadatak o7-pr-1.
