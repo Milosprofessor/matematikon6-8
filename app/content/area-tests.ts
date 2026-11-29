@@ -32,7 +32,7 @@ export const areaTests: Record<GradeId,Record<string,AreaTestTask[]>> = {
     L(C("t7-5","Odredi položaj.","−π",["Između −4 i −3","Između −3 i −2","Između 3 i 4"],"Između −4 i −3","Koristi π≈3,14.","Važi −4<−π<−3.","medium","Brojna prava"),"brojna-prava"),
     L(C("t7-6","Izaberi tačan interval.","|x|<6",["(−6,6)","[−6,6]","(0,6)"],"(−6,6)","Rastojanje od nule je manje od 6.","−6<x<6.","medium","Intervali"),"intervali"),
     L(I("t7-7","Odredi.","[[sqrt:225]]","15","Koji pozitivan broj na kvadrat daje 225?","15²=225.","basic","Kvadratni koren"),"kvadratni-koren"),
-    L(C("t7-8","Izaberi tačan odgovor.","[[sqrt:[[frac:64|121]]]]",["[[frac:8|11]]","[[frac:64|11]]","[[frac:4|11]]"],"[[frac:8|11]]","Korenuj brojilac i imenilac.","√64/√121=8/11.","medium","Određivanje korena"),"odredjivanje-korena"),
+    L(C("t7-8","Izaberi tačan odgovor.","[[sqrt:[[frac:64|121]]]]",["[[frac:8|11]]","[[frac:64|11]]","[[frac:4|11]]"],"[[frac:8|11]]","Korenuj brojilac i imenilac.","Pošto je 8²=64 i 11²=121, nenegativan razlomak [[frac:8|11]] na kvadrat daje [[frac:64|121]]. Zato je traženi koren [[frac:8|11]].","medium","Određivanje korena"),"odredjivanje-korena"),
     L(C("t7-9","Pojednostavi.","[[sqrt:75]]",["5√3","15√3","25√3"],"5√3","75=25·3.","√75=5√3.","advanced","Svojstva korena"),"svojstva-korena"),
     L(C("t7-10","Koja jednakost nije tačna?","",["√(16·9)=√16·√9","√(49/4)=√49/√4","√(4+9)=√4+√9"],"√(4+9)=√4+√9","Koren zbira se ne rastavlja.","√13 nije 5.","advanced","Svojstva korena"),"svojstva-korena")
   ],...octoberAreaTests[7]},

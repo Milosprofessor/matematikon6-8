@@ -137,3 +137,11 @@ Provereno je 25 zadataka i pet primera. U kartici 7-8g izraz −9 je grupisan po
 Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka uz proveru prikaza korena, povratne informacije posle greške i napretka posle osvežavanja. Ostalih 15 provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
 
 Ukupno 438/995 zadataka i 19/49 lekcija. Sledeća je odredjivanje-korena, prvi zadatak 7-9a.
+
+## Određivanje kvadratnog korena
+
+Nezavisno su proverena 23 zadatka, tri primera, urađen primer i crtež. Zaokruživanje je provereno poređenjem kvadrata sa tačnom granicom između susednih decimalnih vrednosti. U t7-8 postupak pokazuje zašto je koren razlomka 64/121 jednak 8/11 i koristi horizontalne razlomke. Šest zadataka sw-findroot-compare ima tačan odgovor „<“ jer je potkoreni broj svaki put za jedan manji od kvadrata desnog broja. To ograničava raznovrsnost vežbe. Ključevi i identifikatori su sačuvani.
+
+Na desktopu i emuliranom dodiru rešeno je po 10 redovnih kartica, uz proveru horizontalnih razlomaka, ćirilice i napretka posle osvežavanja. Ostalih 13 zadataka, uključujući t7-8, provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
+
+Ukupno 461/995 zadataka i 20/49 lekcija. Sledeća lekcija je svojstva-korena, prvi zadatak u banci 7-10a.

@@ -12860,7 +12860,7 @@
    ],
    "answer": "[[frac:8|11]]",
    "hint": "Korenuj brojilac i imenilac.",
-   "solution": "√64/√121=8/11.",
+   "solution": "Pošto je 8²=64 i 11²=121, nenegativan razlomak [[frac:8|11]] na kvadrat daje [[frac:64|121]]. Zato je traženi koren [[frac:8|11]].",
    "level": "medium",
    "skill": "Određivanje korena",
    "lessonId": "odredjivanje-korena",
