@@ -145,3 +145,11 @@ Nezavisno su proverena 23 zadatka, tri primera, urađen primer i crtež. Zaokru�
 Na desktopu i emuliranom dodiru rešeno je po 10 redovnih kartica, uz proveru horizontalnih razlomaka, ćirilice i napretka posle osvežavanja. Ostalih 13 zadataka, uključujući t7-8, provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
 
 Ukupno 461/995 zadataka i 20/49 lekcija. Sledeća lekcija je svojstva-korena, prvi zadatak u banci 7-10a.
+
+## Svojstva kvadratnog korena
+
+Proverena su 24 zadatka, tri primera i urađen primer. Pravilo za koren količnika sada navodi oba uslova, nenegativan brojilac i pozitivan imenilac. Primer sa 25/9 ima horizontalan razlomak unutar znaka korena. Ključevi su provereni kvadriranjem, a kod zadataka sa nepoznatom i zamenom u početnu jednakost.
+
+Na desktopu i emuliranom dodiru rešeno je po 10 kartica uz proveru razlomaka, ćirilice i napretka posle osvežavanja. Ostalih 14 zadataka provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
+
+Ukupno 485/995 zadataka i 21/49 lekcija. Sledeća je jednacine-kvadrat, prvi zadatak o7-jkvr-1.
