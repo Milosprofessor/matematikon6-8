@@ -129,3 +129,11 @@ Nezavisno su proverena 23 zadatka i četiri primera, uključujući otvorene i za
 Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka i potvrđen napredak posle osvežavanja. Preostalih 13 provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta. Fizički čitač ekrana i fizički telefon nisu testirani.
 
 Ukupno 413/995 zadataka i 18/49 lekcija. Sledeća lekcija je kvadratni-koren, prvi zadatak 7-8a.
+
+## Kvadratni koren
+
+Provereno je 25 zadataka i pet primera. U kartici 7-8g izraz −9 je grupisan pod korenom, a postupak objašnjava da kvadrat svakog realnog broja mora biti nenegativan. U kartici 7-8i učenik dobija izričit zahtev da upiše broj u centimetrima bez jedinice. Potvrđeno je da kartica prihvata 12.
+
+Na desktopu i emuliranom dodiru rešeno je po 10 redovnih zadataka uz proveru prikaza korena, povratne informacije posle greške i napretka posle osvežavanja. Ostalih 15 provereno je u banci. Prošlo je 127 testova, Pages build, TypeScript, lint i regresija skladišta.
+
+Ukupno 438/995 zadataka i 19/49 lekcija. Sledeća je odredjivanje-korena, prvi zadatak 7-9a.

@@ -141,9 +141,9 @@ export const septemberTasks:Record<string,Task[]>={
   ],
   "kvadratni-koren":[
     P(C("7-8f","Odredi sva rešenja jednačine.","x^2=64",["x=8","x=−8","x=−8 ili x=8"],"x=−8 ili x=8","Jednačina ima dva suprotna rešenja.","Rešenja su −8 i 8, iako je √64=8.","medium","Jednačina x²=a"),"koren-naspram-jednacine","concept"),
-    P(C("7-8g","Da li izraz ima realnu vrednost?","[[sqrt:−9]]",["Da","Ne"],"Ne","U skupu realnih brojeva podkoren izraz ne može biti negativan.","√−9 nije realan broj.","advanced","Definicija korena"),"domen-korena","concept"),
+    P(C("7-8g","Da li izraz ima realnu vrednost?","[[sqrt:(−9)]]",["Da","Ne"],"Ne","Kakav znak može imati kvadrat realnog broja?","Kvadrat svakog realnog broja je nenegativan. Zato ne postoji realan broj x za koji je x²=−9, pa [[sqrt:(−9)]] nema realnu vrednost.","advanced","Definicija korena"),"domen-korena","concept"),
     P(I("7-8h","Izračunaj.","[[sqrt:(−6)^2]]","6","Važi √(a²)=|a|.","[[sqrt:(−6)^2]]=|−6|=6.","medium","Definicija korena"),"koren-kvadrata","rule"),
-    P(I("7-8i","Odredi stranicu kvadrata.","P=144 cm^2","12","Stranica je kvadratni koren površine.","a=√144=12 cm.","advanced","Kvadratni koren"),"geometrijski-kontekst","method"),
+    P(I("7-8i","Odredi dužinu stranice kvadrata u centimetrima. Upiši samo broj, bez jedinice.","P=144 cm^2","12","Stranica je kvadratni koren površine.","a=[[sqrt:144]]=12 cm.","advanced","Kvadratni koren"),"geometrijski-kontekst","method"),
     P(C("7-8j","Pronađi grešku.","[[sqrt:25]]=−5",["Nema greške.","√25 je 5.","√25 je ±5."],"√25 je 5.","Znak √ označava nenegativan koren.","√25=5; jednačina x²=25 ima rešenja ±5.","basic","Definicija korena"),"pronadji-gresku","concept"),
     P(C("7-8k","Izaberi iracionalan broj.","",["[[sqrt:36]]","[[sqrt:12]]","0,25"],"[[sqrt:12]]","Uporedi 12 sa potpunim kvadratima.","Broj 12 nije potpun kvadrat, pa je √12 iracionalan broj.","medium","Koren i vrste brojeva"),"klasifikacija-korena","concept"),
   ],

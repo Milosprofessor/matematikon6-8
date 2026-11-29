@@ -3610,24 +3610,24 @@
       {
         "id": "7-8g",
         "prompt": "Da li izraz ima realnu vrednost?",
-        "math": "[[sqrt:−9]]",
+        "math": "[[sqrt:(−9)]]",
         "choices": [
           "Da",
           "Ne"
         ],
         "answer": "Ne",
-        "hint": "U skupu realnih brojeva podkoren izraz ne može biti negativan.",
-        "solution": "√−9 nije realan broj.",
+        "hint": "Kakav znak može imati kvadrat realnog broja?",
+        "solution": "Kvadrat svakog realnog broja je nenegativan. Zato ne postoji realan broj x za koji je x²=−9, pa [[sqrt:(−9)]] nema realnu vrednost.",
         "level": "medium",
         "skill": "Definicija korena"
       },
       {
         "id": "7-8i",
-        "prompt": "Odredi stranicu kvadrata.",
+        "prompt": "Odredi dužinu stranice kvadrata u centimetrima. Upiši samo broj, bez jedinice.",
         "math": "P=144 cm^2",
         "answer": "12",
         "hint": "Stranica je kvadratni koren površine.",
-        "solution": "a=√144=12 cm.",
+        "solution": "a=[[sqrt:144]]=12 cm.",
         "level": "advanced",
         "skill": "Kvadratni koren"
       },
