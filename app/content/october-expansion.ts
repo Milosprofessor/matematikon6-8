@@ -28,8 +28,8 @@ export const octoberTasks: Record<string,Task[]> = {
     I("o6-nt-7","Odredi najveću prirodnu vrednost x.","Stranice 8, 13 i x","20","Važi x<21.","|13−8|<x<13+8, pa 5<x<21. Najveći prirodan x=20.","advanced","Nejednakost trougla",{practiceOnly:true,taskType:"najveca-vrednost",errorCategory:"method"})],
 
   "direktna-proporcionalnost":[
-    C("o7-dp-4","Dopuni tabelu.","x: 2, 5; y: 6, ?",["9","15","30"],"15","Najpre odredi k=6/2=3.","Za x=5 je y=3·5=15.","basic","Direktna proporcionalnost",{practiceOnly:true,taskType:"dopunjavanje-tabele",errorCategory:"method"}),
-    I("o7-dp-5","Odredi k.","x=8, y=−20","-2,5","Koristi k=y/x.","k=−20/8=−2,5.","medium","Koeficijent proporcionalnosti",{practiceOnly:true,taskType:"koeficijent-iz-podataka",errorCategory:"calculation"}),
+    C("o7-dp-4","Veličine x i y su direktno proporcionalne. Dopuni tabelu.","x: 2, 5; y: 6, ?",["9","15","30"],"15","Najpre podeli 6 sa 2 da odrediš koeficijent k.","Pošto je y=kx, k=[[frac:6|2]]=3. Za x=5 je y=3·5=15.","basic","Direktna proporcionalnost",{practiceOnly:true,taskType:"dopunjavanje-tabele",errorCategory:"method"}),
+    I("o7-dp-5","Ako važi y=kx, odredi k.","x=8, y=−20","-2,5","Koristi k=y/x.","Pošto je x=8, k=[[frac:−20|8]]=−2,5.","medium","Koeficijent proporcionalnosti",{practiceOnly:true,taskType:"koeficijent-iz-podataka",errorCategory:"calculation"}),
     C("o7-dp-6","Tačno ili netačno?","Ako se x udvostruči u y=3x, udvostruči se i y.",["Tačno","Netačno"],"Tačno","Koeficijent ostaje isti.","Direktna proporcionalnost čuva isti faktor promene.","medium","Direktna proporcionalnost",{practiceOnly:true,taskType:"tacno-netacno",errorCategory:"concept"}),
     I("o7-dp-7","Odredi x.","y=−4x, y=28","-7","Podeli y sa −4.","x=28:(−4)=−7.","advanced","Direktna proporcionalnost",{practiceOnly:true,taskType:"resavanje-unazad",errorCategory:"sign"})],
   "funkcija-ykx":[

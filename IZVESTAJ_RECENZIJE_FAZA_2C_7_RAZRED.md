@@ -161,3 +161,11 @@ Provereno je svih 19 zadataka i oba primera. Razlikovani su nula, negativna desn
 Po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru, uz ćirilicu i napredak posle osvežavanja; preostalih devet provereno je u banci. Prošlo je svih 127 testova, Worker i Pages build, TypeScript, lint bez grešaka i regresija skladišta sa sintetičkim podacima.
 
 Ukupno 504/995 zadataka i 22/49 lekcija. Sledeća je direktna-proporcionalnost, prvi zadatak o7-dp-1.
+
+## Direktna proporcionalnost
+
+Provereno je svih 19 zadataka, primer i urađen primer. U zadatku o7-dp-4 sada je izričito zadata direktna proporcionalnost. Bez toga sva tri ponuđena odgovora mogu nastati iz različitih pravila koja prolaze kroz (2,6). Postupak izvodi k=6/2=3 pre zamene x=5. U o7-dp-5 naveden je model y=kx, a količnik je zapisan horizontalnim razlomkom. Tri dopunske varijante obrnutog čitanja tabele matematički su tačne, ali sve daju 7; zadržani su istorijski ključevi i ID-jevi.
+
+Po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru, sa prikazom razlomaka u postupku, ćirilicom i očuvanjem napretka. Ostalih devet provereno je u banci. Prošlo je svih 127 testova, Worker i Pages build, TypeScript, lint bez grešaka i regresija skladišta sa sintetičkim podacima.
+
+Ukupno 523/995 zadataka i 23/49 lekcija. Sledeća je funkcija-ykx, prvi zadatak o7-fg-1.
