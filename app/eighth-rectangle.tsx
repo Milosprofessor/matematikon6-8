@@ -1,6 +1,6 @@
 "use client";
 import {useState} from "react";
-import { Slider } from "./eighth-algebra";
+import { Slider } from "./eighth-graph-controls";
 
 const fmt=(n:number)=>n.toLocaleString("sr-Latn-RS",{maximumFractionDigits:2});
 export function RectangularRoof(){

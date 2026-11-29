@@ -1,0 +1,31 @@
+{
+  "base": "32a8239d9168a67b44f0a7097ad7a19ab91d0faf",
+  "checks": {
+    "programTests": {
+      "passed": 142,
+      "failed": 0
+    },
+    "workerBuild": true,
+    "pagesBuild": true,
+    "typecheck": true,
+    "lint": {
+      "errors": 0,
+      "existingWarnings": 6
+    },
+    "browser": {
+      "engine": "Chromium 145",
+      "desktop": "1366×768",
+      "emulatedTouch": "390×844",
+      "passed": true,
+      "physicalDevices": false
+    },
+    "storageRegression": {
+      "refresh": true,
+      "restart": true,
+      "twoTabsNoLoss": true,
+      "gradeChange": true,
+      "examResume": true,
+      "corruptDataPreserved": true
+    }
+  }
+}

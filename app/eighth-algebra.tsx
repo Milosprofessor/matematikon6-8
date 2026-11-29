@@ -2,7 +2,7 @@
 import { eighthAnswer } from "./eighth-answer";
 import { useState } from "react";
 
-export type Line=[number,number,number];
+import { Graph, Slider, format, type Line } from "./eighth-graph-controls";
 export function intersection([a,b,c]:Line,[d,e,f]:Line) {
   if((!a&&!b&&c)||(!d&&!e&&f))return {kind:"none"} as const;
   const det=a*e-b*d;
@@ -22,36 +22,13 @@ function WithFractions({value}:{value:string}){
     return terms.length===2&&/^-?\d+$/.test(terms[0])?<span key={i} className="frac" aria-label={terms.join(" kroz ")}><span>{terms[0]}</span><span>{terms[1]}</span></span>:part;
   })}</span>;
 }
-const format=(n:number)=>n.toLocaleString("sr-Latn-RS",{maximumFractionDigits:2});
-export function Slider({name,value,set,min,max,step=1}:{name:string;value:number;set:(n:number)=>void;min:number;max:number;step?:number}){
-  return <label className="e8-slider"><span>{name} <b>{format(value)}</b></span><input aria-label={name} type="range" min={min} max={max} step={step} value={value} onChange={e=>set(Number(e.target.value))}/></label>;
-}
-const side=272,mid=136,scale=14;
-const pos=(x:number,y:number)=>[mid+x*scale,mid-y*scale];
-export function Graph({lines,points=[]}:{lines:Line[];points?:number[][]}){
-  const colors=["#3157a6","#b33f22"];
-  return <svg viewBox={`0 0 ${side} ${side}`} role="img" aria-label="Koordinatna mreža, jedan kvadratić predstavlja jednu jedinicu">
-    <rect width={side} height={side} fill="#fff"/>
-    {Array.from({length:19},(_,i)=>i-9).map(t=>{
-      const [x,y]=pos(t,t);
-      return <g key={t} stroke={t?"#dbe1e9":"#27374f"} strokeWidth={t?0.8:2}><path d={`M${x} 0v272 M0 ${y}h272`}/></g>;
-    })}
-    {lines.map(([a,b,c],i)=>{
-      if(!a&&!b)return null;
-      const ends=b?[pos(-12,(c+12*a)/b),pos(12,(c-12*a)/b)]:[pos(c/a,-12),pos(c/a,12)];
-      return <path key={i} d={"M"+ends[0].join(" ")+"L"+ends[1].join(" ")} fill="none" stroke={colors[i]} strokeWidth="3" strokeDasharray={i?"7 3":undefined}/>;
-    })}
-    {points.filter(([x,y])=>Math.abs(x)<=9&&Math.abs(y)<=9).map(([x,y],i)=><circle key={i} cx={pos(x,y)[0]} cy={pos(x,y)[1]} r="4.5" fill="#25334a" stroke="white"/>)}
-    <g fill="#27374f" fontSize="12"><text x="249" y="126">x</text><text x="143" y="26">y</text><text x="124" y="151">0</text><text x="204" y="151">5</text><text x="143" y="68">5</text></g>
-  </svg>;
-}
 const equation=(k:number,n:number)=>"y = "+(k===0?"":k===1?"x":k===-1?"−x":format(k)+"x")+(k&&n?(n>0?" + ":" − ")+Math.abs(n):k?"":String(n));
 export function FunctionLab(){
   const [k,setK]=useState(2),[n,setN]=useState(1),[challenge,setChallenge]=useState(0),[feedback,setFeedback]=useState("");
   const [guessK,setGuessK]=useState(""),[guessN,setGuessN]=useState(""),[guess,setGuess]=useState("");
   const root=k?frac(-n,k):undefined;
   return <section className="spring-lab e8-lab"><h3>Grafik i tabela</h3><Graph lines={[[-k,1,n]]} points={[[0,n],[1,k+n]]}/>
-    <Slider name="Nagib k" min={-4} max={4} value={k} set={setK}/><Slider name="Odsečak n" min={-6} max={6} value={n} set={setN}/>
+    <Slider name="Nagib k" min={-4} max={4} value={k} set={value=>{setK(value);setFeedback("")}}/><Slider name="Odsečak n" min={-6} max={6} value={n} set={value=>{setN(value);setFeedback("")}}/>
     <p><b>{equation(k,n)}</b> · Presek sa y-osom (0; {n}). {k>0?"Raste.":k<0?"Opada.":"Konstantna."}</p>
     <p>{k?<WithFractions value={`Nula je x = ${root}. Levo od nule vrednosti su ${k>0?"negativne":"pozitivne"}, desno ${k>0?"pozitivne":"negativne"}.`}/>:n?`Nema nulu. Svuda je ${n>0?"pozitivna":"negativna"}.`:"Za svako x vrednost je nula."}</p>
     <table><caption>Vrednosti funkcije</caption><tbody><tr><th>x</th>{[-2,-1,0,1,2].map(x=><td key={x}>{x}</td>)}</tr><tr><th>y</th>{[-2,-1,0,1,2].map(x=><td key={x}>{k*x+n}</td>)}</tr></tbody></table>
@@ -59,7 +36,7 @@ export function FunctionLab(){
     <button onClick={()=>setFeedback((challenge%2?k===-1&&n===3:k===3&&n===-2)?"Oba uslova su ispunjena.":"Proveri prvo odsečak, pa promenu y za jedan korak udesno.")}>Proveri grafik</button>
     <button onClick={()=>{setChallenge(challenge+1);setFeedback("")}}>Promeni zadatak</button><p role="status">{feedback}</p>
     <details><summary>Odredi pravilo sa crteža</summary><Graph lines={[[2,1,3]]} points={[[0,3],[2,-1]]}/><p>Očitaj dve označene tačke. Koji koeficijenti daju ovu pravu?</p>
-      <label>Nagib <input inputMode="text" value={guessK} onChange={e=>setGuessK(e.target.value)}/></label><label>Odsečak <input inputMode="text" value={guessN} onChange={e=>setGuessN(e.target.value)}/></label>
+      <label>Nagib <input inputMode="text" value={guessK} onChange={e=>{setGuessK(e.target.value);setGuess("")}}/></label><label>Odsečak <input inputMode="text" value={guessN} onChange={e=>{setGuessN(e.target.value);setGuess("")}}/></label>
       <button onClick={()=>setGuess(eighthAnswer(guessK,"-2")&&eighthAnswer(guessN,"3")?"Tačno. Pravilo je y = −2x + 3.":"Pogledaj ordinatu za x=0. Od prve do druge tačke x poraste za 2, a y opadne za 4.")}>Proveri pravilo</button><p role="status">{guess}</p></details>
   </section>;
 }

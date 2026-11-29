@@ -26,6 +26,7 @@ export type Task = {
   choices?: string[];
   answer: string;
   answerUnit?: string;
+  answerForm?: "fraction";
   hint: string;
   solution: string;
   level: Level;

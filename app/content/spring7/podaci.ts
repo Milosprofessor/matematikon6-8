@@ -18,7 +18,7 @@ export default springLesson({
   ["Merenja su 9, 3, 2 i 10. Kolika je medijana?", "6,0", "Za paran broj uzmi sredinu dva srednja člana.", "Redosled je 2, 3, 9, 10. Sredina srednjih brojeva je (3+9):2."],
   ["Tri rezultata imaju prosek 7. Dva su 3 i 5. Koji nedostaje?", "13", "Vrati zbir iz poznatog proseka.", "Zbir je 21. Oduzimanjem poznatih dobija se 13."],
   ["Na stubičastom dijagramu 3 učenika bira fudbal, a dvostruko više košarku. Za koliko je drugi stubac viši, u učenicima?", "3", "Prvo odredi obe frekvencije.", "Razlika je 6−3=3 učenika."],
-  ["Dve ocene su 3, a tri ocene su 5. Upiši tačnu srednju ocenu kao razlomak.", "21/5", "Uzmi u obzir učestalost.", "Zbir je 2·3+3·5=21, a ocena ima 5. Tačna srednja ocena je [[frac:21|5]]."],
+  ["Dve ocene su 3, a tri ocene su 5. Upiši tačnu srednju ocenu kao razlomak.", "21/5", "Uzmi u obzir učestalost.", "Zbir je 2·3+3·5=21, a ocena ima 5. Tačna srednja ocena je [[frac:21|5]].", "fraction"],
   ["Najvećem od pet različitih rezultata dodamo 5. Za koliko raste prosek?", "1", "Jedino se zbir povećao.", "Porast zbira 5 podeli sa 5. Medijana se pri tome ne menja."],
   ["Četiri učenika imaju prosek 3, a druga dva 9. Koliki je prosek svih šest?", "5", "Vrati zbir svake grupe pa ih objedini.", "Zbirovi su 12 i 18. Podeli njihov zbir sa šest i dobijaš 5."],
   ["Merenja su 9, 4, 2 i 10. Kolika je medijana?", "6,5", "Za paran broj uzmi sredinu dva srednja člana.", "Redosled je 2, 4, 9, 10. Sredina srednjih brojeva je (4+9):2."],

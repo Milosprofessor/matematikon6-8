@@ -28,7 +28,21 @@ const levelWeight:Record<Level,number>={basic:0.9,medium:1.08,advanced:1.18};
 const reasoningWeight:Partial<Record<ErrorCategory,number>>={concept:1.08,rule:1.08,diagram:1.12,method:1.15};
 
 export function appendKnowledgeAttempt(attempts:KnowledgeAttempt[],attempt:KnowledgeAttempt){
-  return [...attempts,attempt].slice(-500);
+  const all=[...attempts,attempt];
+  const recentStart=Math.max(0,all.length-500);
+  if(recentStart===0)return all;
+  // Preserve evidence for each lesson without keeping unbounded history.
+  // Keep the global recent window for adaptive practice as before.
+  const retained=new Set(all.map((_,i)=>i).slice(recentStart));
+  const perLesson=new Map<string,number>();
+  const chronological=all.map((item,index)=>({item,index})).sort((a,b)=>b.item.at-a.item.at||b.index-a.index);
+  for(const {item,index} of chronological){
+    const count=perLesson.get(item.lessonId)??0;
+    if(count>=12)continue;
+    perLesson.set(item.lessonId,count+1);
+    retained.add(index);
+  }
+  return all.filter((_,index)=>retained.has(index));
 }
 
 export function estimateMastery(attempts:KnowledgeAttempt[]):Mastery{

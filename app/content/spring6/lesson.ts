@@ -1,6 +1,6 @@
 import type { Lesson, Level, Month, Task } from "../types";
 
-export type Row = [prompt: string, response: string | string[], hint: string, solution: string];
+export type Row = [prompt: string, response: string | string[], hint: string, solution: string, answerForm?: Task["answerForm"]];
 type Chapter = Pick<Lesson, "id" | "title" | "intro" | "rules" | "formulas"> & {
   month: Month;
   aim: string;
@@ -9,13 +9,14 @@ type Chapter = Pick<Lesson, "id" | "title" | "intro" | "rules" | "formulas"> & {
 };
 
 export function question(id: string, skill: string, level: Level, row: Row, position: number): Task {
-  const [prompt, response, hint, solution] = row;
+  const [prompt, response, hint, solution, answerForm] = row;
   const options = Array.isArray(response) ? response : undefined;
   const offset = options ? position % options.length : 0;
   return {
     id, skill, level, prompt, math: "", hint, solution,
     kind: options ? "choice" : "input",
     answer: options ? options[0] : String(response),
+    ...(answerForm?{answerForm}:{}),
     choices: options && [...options.slice(offset), ...options.slice(0, offset)],
   };
 }

@@ -1,5 +1,7 @@
 import { eighthAnswer } from "./eighth-answer";
 import { algebraAnswer } from "./polynomial-answer";
+import { verifiedAnswerUnit } from "./content/verified-answer-units";
+import { toCyrillic } from "./transliteration";
 import type { Task } from "./content/types";
 import type { KnowledgeAttempt } from "./knowledge";
 
@@ -59,27 +61,42 @@ export function sameAnswer(entered:string,answer:string){
  if(left && right) return left[0]*right[1]===right[0]*left[1];
  return false;
 }
-export function submitTask(state:TaskSnapshot,task:Pick<Task,"answer"> & Partial<Pick<Task,"kind"|"id"|"prompt"|"answerUnit">>):TaskSnapshot{
+export function submitTask(state:TaskSnapshot,task:Pick<Task,"answer"> & Partial<Pick<Task,"kind"|"id"|"prompt"|"answerUnit"|"answerForm">>):TaskSnapshot{
  if(state.result||!state.value.trim())return state;
  const attempts=state.attempts+1;
  let value=state.value;
- if(task.answerUnit&&task.kind==="input"){
-  const unit=/\s+([a-zA-Z]+(?:[²³]|\^[23])?)\s*$/.exec(value);
-  if(unit){
-   value=value.slice(0,unit.index);
-   if(unit[1]!==task.answerUnit){
-    const scales:Record<string,bigint>={mm:BigInt(1),cm:BigInt(10),dm:BigInt(100),m:BigInt(1000),km:BigInt(1000000)};
-    const from=scales[unit[1]],to=scales[task.answerUnit];
-    const number=rational(normalizeAnswer(value));
-    if(!from||!to||!number)return {...state,attempts,feedback:"wrong"};
-    value=(number[0]*from)+"/"+(number[1]*to);
+ const target=task.kind==="input"?(task.answerUnit??verifiedAnswerUnit(task.id)):undefined;
+ let convertedCorrect:boolean|undefined;
+ if(target && value.length<=100){
+  // Units follow a numeric token (with or without whitespace). They are
+  // comparable only where the task specifies a verified target.
+  const suffix=rational(normalizeAnswer(value))?null:/^(.*?[0-9])\s*((?![eE][+-]?\d)[°\p{L}].*)$/u.exec(value.trim());
+  if(suffix){
+   const [, quantity, rawUnit]=suffix;
+   const unit=(text:string)=>text.toLowerCase().replace(/\s+/g," ").replace(/^° +/,"°").replace(/²|\^2$/g,"2").replace(/³|\^3$/g,"3");
+   const targetUnit=unit(target), enteredUnit=unit(rawUnit);
+   if(enteredUnit===targetUnit || enteredUnit===toCyrillic(targetUnit))value=quantity;
+   else{
+    const physical=(text:string)=>{
+     const length=/^(mm|cm|dm|m|km)([23])?$/.exec(text);
+     if(length){
+      const scale:Record<string,bigint>={mm:1n,cm:10n,dm:100n,m:1000n,km:1000000n};
+      return {dimension:"length"+(length[2]??"1"),factor:scale[length[1]]**BigInt(length[2]??"1")};
+     }
+    };
+    const from=physical(enteredUnit),to=physical(targetUnit);
+    // Do not let normalization turn malformed "1 2 cm" into 12.
+    const number=/[0-9]\s+[0-9]/.test(quantity)?undefined:rational(normalizeAnswer(quantity));
+    const expected=rational(normalizeAnswer(task.answer));
+    convertedCorrect=Boolean(from&&to&&from.dimension===to.dimension&&number&&expected&&number[0]*from.factor*expected[1]===expected[0]*to.factor*number[1]);
    }
   }
  }
+ if(task.kind==="input"&&task.answerForm==="fraction"&&!/^[+−-]?\d+\s*\/\s*\d+$/.test(value.trim()))return {...state,attempts,feedback:"wrong"};
  const symbolic=task.id?.startsWith("s7-")&&task.kind==="input"&&/[xπ]/.test(task.answer);
  const form=task.answer.includes("(")?(task.answer.endsWith("^2")?"square":"product"):/razvij|sredi|sređen/i.test(task.prompt??"")?"expanded":"value";
  const eighth = task.id?.startsWith("s8-") && task.kind==="input";
- if(!(eighth?eighthAnswer(value,task.answer):symbolic?algebraAnswer(value,task.answer,form):sameAnswer(value,task.answer)))return {...state,attempts,feedback:"wrong"};
+ if(!(convertedCorrect??(eighth?eighthAnswer(value,task.answer):symbolic?algebraAnswer(value,task.answer,form):sameAnswer(value,task.answer))))return {...state,attempts,feedback:"wrong"};
  return {...state,attempts,feedback:"correct",result:{firstCorrect:state.attempts===0&&!state.solution,usedSolution:state.solution,attemptCount:attempts,finalCorrect:true}};
 }
 export function acceptProcedure(state:TaskSnapshot):TaskSnapshot{

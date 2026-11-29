@@ -1,4 +1,4 @@
-import { Graph } from "./eighth-algebra";
+import { Graph } from "./eighth-graph-controls";
 type Cut={shape:"kvadar"|"piramida"|"valjak"|"kupa"|"lopta"|"osnova kvadra"|"bočna strana"; labels:[string,string,string]; caption:string};
 const cuts:Record<string,Cut>={};
 function cut(shape:Cut["shape"],caption:string,items:Record<string,Cut["labels"]>){

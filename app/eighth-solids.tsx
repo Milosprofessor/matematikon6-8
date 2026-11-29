@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState} from "react";
 import { RectangularRoof } from "./eighth-rectangle";
-import { Slider } from "./eighth-algebra";
+import { Slider } from "./eighth-graph-controls";
 
 type Kind="prizma"|"piramida"|"valjak"|"kupa"|"lopta";
 type Point=[number,number,number];
@@ -151,21 +151,22 @@ export function SolidLab({id}:{id:string}){
   const rad=kind==="lopta"?m.section:pointed?(kind==="piramida"&&part==="bočna visina"?m.apothem:r):poly?2*r*Math.sin(Math.floor(n/2)*Math.PI/n):2*r;
   const vert=kind==="lopta"?d:h;
   const profileScale=110/Math.max(rad,vert,1);
+  const flatNet=mode==="mreža"&&!poly;
   return <section className="spring-lab e8-lab"><h3>Prostorna laboratorija</h3>
     <label>Telo <select aria-label="Telo" value={kind} onChange={e=>{setKind(e.target.value as Kind);setPart("osnova");setMode("telo");reset()}}>{["prizma","piramida","valjak","kupa","lopta"].map(s=><option key={s}>{s}</option>)}</select></label>
     {poly&&<label>Osnova <select aria-label="Osnova" value={n} onChange={e=>setN(+e.target.value)}><option value={3}>Jednakostranični trougao</option><option value={4}>Kvadrat</option><option value={6}>Pravilni šestougao</option></select></label>}
     <label>Prikaz <select aria-label="Prikaz" value={mode} onChange={e=>{setMode(e.target.value);setPlay(false);setPhase(100);if(e.target.value==="mreža"&&poly||e.target.value==="razvijanje omotača"&&kind==="kupa")setPitch(75)}}>{["telo","presek",...(kind!=="lopta"?["mreža"]:[]),...(!poly?["rotacija"]:[]),...(!poly&&kind!=="lopta"?["razvijanje omotača"]:[])].map(s=><option key={s}>{s}</option>)}</select></label>
     {kind!=="lopta"&&<label>Istakni <select aria-label="Istakni" value={part} onChange={e=>setPart(e.target.value)}>{["osnova","omotač","visina",...(kind==="piramida"?["bočna visina","bočna ivica"]:[])].map(s=><option key={s}>{s}</option>)}</select></label>}
     {kind==="lopta"&&(mode==="rotacija"||mode==="presek")&&<label><input type="checkbox" checked={shell} onChange={e=>setShell(e.target.checked)}/> {mode==="rotacija"?"Rotiraj samo polukružnicu (sfera)":"Presek sfere (kružnica)"}</label>}
-    {mode==="mreža"&&!poly?<FlatNet {...{kind,r,h,n}}/>:<svg viewBox="0 0 320 220" role="img" aria-label="Prostorni model prema izabranim dimenzijama">
+    {flatNet?<FlatNet {...{kind,r,h,n}}/>:<svg viewBox="0 0 320 220" role="img" aria-label="Prostorni model prema izabranim dimenzijama">
     {projected.map((face,i)=><polygon key={i} points={face.pts.map(screen).join(" ")} fill={face.tag===part?"#80c9bd":face.tag==="osnova"?"#acc6e9":"#dce8f3"} fillOpacity={transparent?.18:1} stroke="#45627d" strokeWidth={closedPoly?0:poly?1.4:.45} strokeDasharray={transparent&&face.pts.reduce((s,p)=>s+p[2],0)<0?"3 3":undefined}/>)}
     {closedPoly&&[...edges.entries()].filter(([,e])=>e.visible||transparent).map(([k,e])=><polyline key={k} points={points([e.a,e.b])} stroke={e.visible?"#243d56":"#617385"} strokeWidth="1.5" strokeDasharray={e.visible?undefined:"4 3"}/>)}
     {mode==="presek"&&<><polygon points={points(outline)} fill={kind==="lopta"&&shell?"none":"#ffc56c"} fillOpacity=".65" stroke="#924807"/><polygon points={points(tri)} fill="#fff0ae" stroke="#8c3808" strokeWidth="2"/></>}
     {!fold&&!unroll&&kind!=="lopta"&&["visina","bočna visina","bočna ivica"].includes(part)&&<polyline points={points(part==="visina"?[[0,0,0],[0,h,0]]:[tri[0],tri[2]])} fill="none" stroke="#a73c18" strokeWidth="3"/>}
     {mode==="rotacija"&&<polyline points={points(kind==="lopta"?Array.from({length:33},(_,i)=>[r*Math.cos(Math.PI*(i/32-.5)),r*Math.sin(Math.PI*(i/32-.5)),0] as Point):kind==="kupa"?[[0,0,0],[r,0,0],[0,h,0],[0,0,0]]:[[0,0,0],[r,0,0],[r,h,0],[0,h,0],[0,0,0]])} fill={kind==="lopta"&&!shell?"#ffd180":"none"} fillOpacity=".8" stroke="#b54222" strokeWidth="2"/>}</svg>}
     <div className="e8-controls"><Slider name={poly?"Poluprečnik opisane kružnice (cm)":"Poluprečnik (cm)"} min={1} max={8} value={r} set={setR}/>{kind!=="lopta"&&<Slider name="Visina (cm)" min={1} max={12} value={h} set={setH}/>}
-    <Slider name="Okretanje" min={-180} max={180} value={yaw} set={setYaw}/><Slider name="Nagib pogleda" min={-80} max={80} value={pitch} set={setPitch}/><Slider name="Uvećanje (%)" min={65} max={115} value={zoom} set={setZoom}/></div>
-    <label><input type="checkbox" checked={transparent} onChange={e=>setTransparent(e.target.checked)}/> Providne strane</label><button onClick={reset}>Početni pogled</button>
+    {!flatNet&&<><Slider name="Okretanje" min={-180} max={180} value={yaw} set={setYaw}/><Slider name="Nagib pogleda" min={-80} max={80} value={pitch} set={setPitch}/><Slider name="Uvećanje (%)" min={65} max={115} value={zoom} set={setZoom}/></>}</div>
+    {!flatNet&&<><label><input type="checkbox" checked={transparent} onChange={e=>setTransparent(e.target.checked)}/> Providne strane</label><button onClick={reset}>Početni pogled</button></>}
     {(mode==="rotacija"||unroll||mode==="mreža"&&poly)&&<><Slider name="Tok animacije (%)" min={0} max={100} value={phase} set={v=>{setPlay(false);setPhase(v)}}/><button onClick={run}>Ponovi animaciju</button></>}
     {kind==="lopta"&&mode==="presek"&&<Slider name="Rastojanje ravni (% poluprečnika)" min={0} max={100} value={section} set={setSection}/>}
     {mode==="presek"&&<><h4>Trougao u ravni preseka</h4><svg viewBox="0 0 220 150" role="img" aria-label="Katete su vodoravna i uspravna duž"><polygon points={`38,125 ${38+rad*profileScale},125 38,${125-vert*profileScale}`} fill="#fff0ae" stroke="#874315" strokeWidth="2"/><text x="38" y="144">{fmt(rad)} cm</text><text x="1" y="80">{fmt(vert)}</text></svg><p>{kind==="lopta"?"Katete su poluprečnik preseka i rastojanje ravni od centra. Hipotenuza je R.":pointed?"Uspravna kateta je H. Druga kateta spaja centar sa odgovarajućom tačkom na granici osnove.":"Uspravna kateta je H. Druga je raspon prikazanog preseka."} {kind==="lopta"&&(m.section===0?"Presek je jedna tačka.":shell?"Presek sfere je kružnica.":"Presek lopte je krug.")} {(!rad||!vert)&&"Na ovoj granici trougao se svodi na duž."}</p></>}
