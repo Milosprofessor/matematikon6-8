@@ -216,3 +216,11 @@ Pregledano je 85 zadataka: dijagonale 14, uglovi i konveksnost 19, pravilni mnog
 Sve redovne kartice (po 10 za svaku lekciju) prošle su na desktopu i emuliranom dodiru, uz ćirilicu i obnavljanje napretka. Ostali zadaci provereni su u banci. Prošlo je svih 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zasebna regresija skladišta.
 
 Ukupno 763/995 zadataka i 36/49 lekcija. Sledeća je s7-monomi, prvi zadatak s7-monomi-1.
+
+## Celi algebarski izrazi i jednačine
+
+Pregledana su 104 zadatka i 18 urađenih primera: monomi 18, polinomi 16, proizvod 18, identiteti 17, činioci 17 i jednačine 18. SymPy je nezavisno proverio ekvivalentne polinome, koeficijente, stepene, rastavljanje i rešenja. Provereni su i identitet, nemoguća jednačina, nulto rešenje i geometrijski modeli kvadrata. U lekciji o činiocima imenovan je NZD koeficijenata i izdvajanje je prikazano kao množenje, tako da važi i za x=0. U s7-jednacine-10 dodat je postupak x(x−3)=0 koji zadržava nulu.
+
+Za svaku od šest lekcija po 10 redovnih kartica prošlo je na desktopu i emuliranom dodiru. Provereni su ćirilica, obnavljanje napretka, razvijeni i faktorisani odgovori. Ostali zadaci provereni su u banci. Izvoz iz koda se poklapa sa svih 995 zapisa; postojeći ID-jevi i ključevi su sačuvani. Prošlo je svih 129 testova, Worker i Pages build, TypeScript, lint bez grešaka i zasebna regresija skladišta.
+
+Ukupno 867/995 zadataka i 42/49 lekcija. Sledeća je s7-kruznica, prvi zadatak s7-kruznica-1.

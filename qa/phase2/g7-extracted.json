@@ -4762,7 +4762,7 @@
     {
      "question": "Izdvoji zajednički činilac iz 8x²+12x.",
      "steps": [
-      "Zajednički broj je 4, a najmanji zajednički stepen je x. Podeli oba člana sa 4x kao monome.",
+      "Najveći zajednički delilac koeficijenata 8 i 12 je 4. Oba člana sadrže bar jedan činilac x: 8x²=4x·2x i 12x=4x·3.",
       "Dobijaš 4x(2x+3). Množenje vraća i 8x² i 12x."
      ]
     },
@@ -4785,7 +4785,7 @@
    "solved": {
     "question": "Izdvoji zajednički činilac iz 8x²+12x.",
     "steps": [
-     "Zajednički broj je 4, a najmanji zajednički stepen je x. Podeli oba člana sa 4x kao monome.",
+     "Najveći zajednički delilac koeficijenata 8 i 12 je 4. Oba člana sadrže bar jedan činilac x: 8x²=4x·2x i 12x=4x·3.",
      "Dobijaš 4x(2x+3). Množenje vraća i 8x² i 12x."
     ]
    },
@@ -24803,7 +24803,7 @@
    "id": "s7-cinioci-1",
    "skill": "Rastavljanje polinoma na činioce",
    "level": "basic",
-   "prompt": "Koji najveći pozitivan ceo broj deli koeficijente 12x i 18?",
+   "prompt": "Koji je najveći zajednički delilac koeficijenata monoma 12x i 18?",
    "math": "",
    "hint": "Nabroj zajedničke delioce brojeva.",
    "solution": "Delioci oba broja su 1, 2, 3 i 6. Najveći je 6.",
@@ -25198,7 +25198,7 @@
    "prompt": "Učenik skrati jednačinu x²=3x sa x i dobije samo 3. Koje je rešenje izgubio?",
    "math": "",
    "hint": "Proveri vrednost kojom je zabranjeno deliti.",
-   "solution": "Za x=0 obe strane su nula. Deljenje sa x podrazumevalo bi x≠0.",
+   "solution": "Deljenje sa x podrazumeva x≠0, pa bi izostavilo nulu. Prebaci sve na levu stranu: x²−3x=x(x−3)=0. Zato je x=0 ili x=3.",
    "kind": "input",
    "answer": "0",
    "taskType": "gubitak",

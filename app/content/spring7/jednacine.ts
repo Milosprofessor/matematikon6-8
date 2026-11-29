@@ -20,7 +20,7 @@ export default springLesson({
   ["Koliko rešenja ima (x−1)(x+1)=x²+1?", "0", "Primeni razliku kvadrata.", "Dobije se x²−1=x²+1, odnosno −1=1. Takvog x nema."],
   ["Reši (x+1)(x+4)=x(x+3)+10.", "3", "Prikaži oba unakrsna proizvoda.", "x²+5x+4=x²+3x+10, pa je 2x=6 i x=3."],
   ["Kvadratu je stranica produžena za 3 cm i površina je povećana za 45 cm². Početna stranica u cm?", "6", "Razliku površina izjednači sa 45.", "(x+3)²−x²=45 daje 6x+9=45. Dobijamo x=6 cm i provera je 81−36=45."],
-  ["Učenik skrati jednačinu x²=3x sa x i dobije samo 3. Koje je rešenje izgubio?", "0", "Proveri vrednost kojom je zabranjeno deliti.", "Za x=0 obe strane su nula. Deljenje sa x podrazumevalo bi x≠0."],
+  ["Učenik skrati jednačinu x²=3x sa x i dobije samo 3. Koje je rešenje izgubio?", "0", "Proveri vrednost kojom je zabranjeno deliti.", "Deljenje sa x podrazumeva x≠0, pa bi izostavilo nulu. Prebaci sve na levu stranu: x²−3x=x(x−3)=0. Zato je x=0 ili x=3."],
   ["Reši (x+1)²−(x−1)²=28.", "7", "Kvadratni i slobodni članovi se ponište.", "Ostaje 4x=28, pa je x=7."],
   ["Reši x(x−4)−x²=12.", "-3", "Razvij levu stranu.", "−4x=12, pa x=−3."],
   ["Reši (x+5)²=x²+55.", "3", "Sa obe strane oduzmi x².", "10x+25=55, pa 10x=30 i x=3."],
