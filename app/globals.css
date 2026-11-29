@@ -234,3 +234,31 @@ footer{display:flex;align-items:center;justify-content:space-between;min-height:
 .e8-lab svg text,.e8-figure svg text {font:12px system-ui,sans-serif;stroke:none}
 .e8-exam input[type="radio"] {display:inline;min-height:0;width:1.2em;height:1.2em;margin:.6em;vertical-align:middle}
 .e8-exam td,.e8-exam th {border:1px solid #bdc9d6;padding:.4rem .65rem}
+
+.geometry-lab{display:grid;gap:14px;padding:clamp(12px,3vw,24px);border:1px solid #a8bad2;border-radius:18px;background:#f5f8fc;color:#162d49}
+.geometry-lab h3,.geometry-lab p,.geometry-lab ol{margin:0}
+.geometry-lab h3{line-height:1.25}
+.geometry-lab svg{display:block;width:100%;max-width:620px;margin-inline:auto;background:#fff;border:1px solid #a8bad2;border-radius:12px}
+.geometry-lab svg text{font:700 22px system-ui,sans-serif;fill:#112844;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.geometry-lab svg circle{fill:#112844}
+.geometry-lab .geometry-triangle{fill:#ecf4ff;stroke:#173b68;stroke-width:2.5;stroke-linejoin:round}
+.geometry-lab .geometry-inner{fill:#a9dbd0;stroke:#205e54;stroke-width:2}
+.geometry-lab .geometry-angle{fill:none;stroke:#983d12;stroke-width:3}
+.geometry-lab .geometry-square{stroke:#243750;stroke-width:2;stroke-linejoin:round}
+.geometry-lab .square-0{fill:#bcd8fa}.geometry-lab .square-1{fill:#f9cd96}.geometry-lab .square-2{fill:#abdfd2}
+.geometry-lab .geometry-parallel{stroke:#943711;stroke-width:4;stroke-linecap:round}
+.geometry-lab .geometry-parallel-mark{fill:#fff;stroke:#943711;stroke-width:3}
+.geometry-controls,.geometry-buttons{display:flex;flex-wrap:wrap;gap:12px}
+.geometry-controls>*{flex:1 1 175px;min-width:0}
+.geometry-control{display:grid;gap:0 8px;grid-template-columns:minmax(0,1fr) auto;align-items:center;font-weight:650}
+.geometry-control input{grid-column:1/-1;width:100%;min-height:48px;margin:0;accent-color:#2352a0}
+.geometry-equation{font-size:clamp(1rem,2.5vw,1.35rem);font-weight:750;line-height:1.5}
+.geometry-lab button{min-height:48px;justify-self:start;padding:8px 14px;border:1px solid #567195;border-radius:9px;background:#fff;color:#163955;font-weight:700}
+.geometry-lab button:disabled{opacity:.56}
+.geometry-lab button:focus-visible,.geometry-control input:focus-visible{outline:3px solid #2352a0;outline-offset:2px}
+.geometry-steps li{margin-block:5px}
+.lesson-page.class-mode .geometry-lab{font-size:clamp(1.15rem,2vw,1.55rem)}
+.lesson-page.class-mode .geometry-lab button,.lesson-page.class-mode .geometry-control input{min-height:56px}
+.geometry-lab h3{font-weight:800;font-size:clamp(1.18rem,2.4vw,1.7rem)}
+.geometry-steps .math{font-size:clamp(1.08rem,2.5vw,1.42rem)}
+.geometry-lab :is(button,input){scroll-margin-block-start:96px}
